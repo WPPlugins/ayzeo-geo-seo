@@ -4,7 +4,7 @@ Tags: ai-seo, ai-visibility, geo, generative-engine-optimization, seo-analytics
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -101,6 +101,9 @@ Yes, but each site needs its own project and API key in Ayzeo. Install the plugi
 
 == Changelog ==
 
+= 1.1.1 =
+* Fixed a "414 Request-URI Too Large" error when saving long content on the LLMs.txt page (for example, after using "Generate from Analysis"). The LLMs.txt content is now always submitted via POST instead of being placed in the URL, so saving works reliably regardless of content length or server configuration.
+
 = 1.1.0 =
 * Added LLMs.txt management with live preview editor and auto-generation from analysis.
 * Improved database query caching for recent analyses, AI queries, and content pages.
@@ -119,6 +122,9 @@ Yes, but each site needs its own project and API key in Ayzeo. Install the plugi
 * Settings page with API key management and connection testing.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+Fixes a "414 Request-URI Too Large" error when saving long LLMs.txt content. Recommended update for all users.
 
 = 1.1.0 =
 Adds LLMs.txt management, improved caching, and enhanced data sanitization. Recommended update for all users.

@@ -3,7 +3,7 @@
  * Plugin Name: Ayzeo GEO + SEO
  * Plugin URI: https://ayzeo.com/wordpress
  * Description: WordPress integration for Ayzeo GEO + SEO platform. Analyze your website for traditional SEO and AI readiness, run AI visibility queries, and generate optimized content pages.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Author: Ayzeo
  * Author URI: https://ayzeo.com
  * License: GPL v2 or later
@@ -23,7 +23,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Plugin constants
-define('AYZEO_PLUGIN_VERSION', '1.1.0');
+define('AYZEO_PLUGIN_VERSION', '1.1.1');
 define('AYZEO_PLUGIN_FILE', __FILE__);
 define('AYZEO_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('AYZEO_PLUGIN_URL', plugin_dir_url(__FILE__));
@@ -570,7 +570,7 @@ if (!class_exists('Ayzeo_LlmsTxt')) {
                 <h1>LLMS.txt</h1>
                 <div style="display:flex;gap:32px;align-items:flex-start;">
                     <div style="flex:1;min-width:320px;">
-                        <form id="ayzeo-llms-form">
+                        <form id="ayzeo-llms-form" method="post">
                             <textarea id="ayzeo-llms-raw" name="llms_txt" rows="20" style="width:100%;font-family:monospace;font-size:15px;">' . esc_textarea($llms_txt) . '</textarea>
                             <input type="hidden" name="nonce" value="' . esc_attr($nonce) . '" />
                             <div style="margin-top:12px;display:flex;gap:10px;">

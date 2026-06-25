@@ -1,7 +1,7 @@
 # Ayzeo GEO + SEO
 
 Tested up to: 6.9
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 
 WordPress plugin for Ayzeo GEO + SEO. Analyze SEO and AI readiness, run AI visibility queries, and generate optimized content pages.
@@ -202,6 +202,9 @@ If you find bugs or have feature requests:
 3. Include WordPress version, PHP version, and plugin version
 
 ## Changelog
+
+### Version 1.1.1
+- Fixed a "414 Request-URI Too Large" error when saving long LLMS.txt content (e.g. after "Generate from Analysis"). The LLMS.txt form now uses `method="post"`, so content is never sent through the URL query string.
 
 ### Version 1.1.0
 - Added LLMS.txt management with live preview editor and auto-generation from analysis
