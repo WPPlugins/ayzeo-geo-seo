@@ -1,45 +1,36 @@
 # Ayzeo GEO + SEO
 
-Tested up to: 6.9
-Stable tag: 1.1.1
+Tested up to: 7.1
+Requires at least: 6.5
+Requires PHP: 7.4
+Stable tag: 1.2.0
 License: GPLv2 or later
 
 WordPress plugin for Ayzeo GEO + SEO. Analyze SEO and AI readiness, run AI visibility queries, and generate optimized content pages.
 
 ## Features
 
-### 🔍 **Advanced Website Analysis**
-- Complete SEO and AI readiness analysis
-- Real-time scoring and recommendations
-- Comprehensive insights into your website's optimization
+The plugin has two halves. Everything in the first half runs on your own server without an Ayzeo account; the second half needs a project on [ayzeo.com](https://ayzeo.com).
 
-### 🤖 **AI Visibility Queries**
-- Test how often your website is referenced in AI-generated answers
-- Track your AI visibility across different search queries
-- Limited to 5 queries per day per project
+### Without an account
 
-### ✍️ **AI-Powered Content Generation**
-- Generate SEO and AI-optimized content pages
-- Get actionable advice and recommendations
-- Create WordPress posts directly from generated content
-- Limited to 3 content pages per day per project
+- **Site Audit**: a local, algorithmic scan of your most important pages with the Ayzeo rulebook (titles and meta descriptions, headings, canonical tags, structured data, Open Graph, author attribution, freshness, image alt coverage, mixed content, render blocking) plus site checks (robots.txt, AI crawler access, sitemaps, HTTPS, security headers, redirects). No AI service is called.
+- **One click fixes**: JSON-LD from your own content, meta description and Open Graph fallbacks when no SEO plugin provides them, and an alt text helper. Fixes are previewed and revertible.
+- **IndexNow**: automatic submission of new, updated, unpublished and deleted URLs to Bing and the other IndexNow engines, with key file handling, a background queue with retries, a submission log and coexistence detection for Yoast, Rank Math, AIOSEO, SEOPress and the Microsoft IndexNow plugin.
+- **AI crawler policy**: an explicit robots.txt policy for the 18 AI crawlers Ayzeo tracks, or a paste block when a physical robots.txt exists.
+- **llms.txt**: editor with live preview, served at `/llms.txt` exactly as written.
 
-### 📊 **Dashboard & Analytics**
-- View recent analyses and AI queries
-- Embedded iFrame results from Ayzeo dashboard
-- Track your optimization progress over time
+### With an Ayzeo project
 
-### 📄 **LLMS.txt Management**
-- Generate and manage your site's LLMS.txt file
-- Live markdown preview editor
-- Auto-generate content from website analysis
-- Served automatically at `/llms.txt`
+- Deep scans with AI specific checks and suggested meta tags, JSON-LD and llms.txt content to apply in one click.
+- AI visibility queries: ask a question and see how an AI engine answers it and which sources it opened.
+- Content pages optimised for AI answers, published into WordPress as drafts.
 
-### 🔗 **WordPress Integration**
-- Seamless integration with WordPress admin
-- Create posts/pages directly from generated content
-- Store SEO metadata and optimization data
-- Modern, responsive admin interface
+### With an Ayzeo Pro plan
+
+- GEO overview inside WordPress: visibility share, mention rate, citation rate, average mention position and sentiment against the previous period, a trend chart, competitor ranking, prompt status and a dashboard widget.
+
+The wp.org listing text lives in `readme.txt`; this file is the developer facing documentation. Keep the feature list and the version in both files in step.
 
 ## Installation
 
@@ -76,7 +67,7 @@ WordPress plugin for Ayzeo GEO + SEO. Analyze SEO and AI readiness, run AI visib
 
 ### Step 1: Create Ayzeo Account
 1. Visit [ayzeo.com](https://ayzeo.com)
-2. Sign up for a free account
+2. Create an account (connecting the plugin needs a paid plan or the free trial)
 3. Create a new project for your website
 
 ### Step 2: Generate API Token
@@ -86,79 +77,34 @@ WordPress plugin for Ayzeo GEO + SEO. Analyze SEO and AI readiness, run AI visib
 4. Copy the token (you'll need it for the next step)
 
 ### Step 3: Configure Plugin
-1. In WordPress admin, go to **Ayzeo GEO + SEO > Settings**
+1. In WordPress admin, go to **Ayzeo > Settings**
 2. Paste your API token in the **API Token** field
 3. Click **Test Token** to verify the connection
 4. Click **Save Settings**
 
 ## Usage
 
-### Website Analysis
+The plugin adds an **Ayzeo** menu with six screens:
 
-1. **Navigate to Dashboard**
-   - Go to **Ayzeo GEO + SEO > Dashboard**
+- **Overview**: connection state, technical score of the latest platform scan, site audit and IndexNow status, and the GEO KPIs on Pro plans.
+- **Site Audit**: run the local audit, read page reports and apply fixes.
+- **Indexing and Crawlers**: IndexNow, the AI crawler policy and the llms.txt editor as tabs.
+- **AI Content**: AI visibility queries, content generation and post creation (connected projects).
+- **Settings**: API token, plan and daily limits, preferences, diagnostics with a copyable debug report.
+- **Help**: getting started, the external services the plugin talks to, and support contacts.
 
-2. **Run Analysis**
-   - Enter your website URL (defaults to your site's home URL)
-   - Click **Run Analysis**
-   - View results in the embedded iFrame or dashboard
+Posts and Pages list tables get a "Scan with Ayzeo" row action and the Ayzeo and IndexNow columns.
 
-3. **View Results**
-   - Results are stored and displayed in the "Recent Analyses" section
-   - Click **View Results** to see detailed analysis in a modal
+## Limits
 
-### AI Visibility Queries
-
-1. **Run AI Query**
-   - In the dashboard, use the "AI Visibility Query" form
-   - Enter a search query related to your industry/niche
-   - Click **Run AI Query**
-
-2. **Review Results**
-   - See how often your website is cited in AI responses
-   - View search results and AI-generated content
-   - Track your AI visibility over time
-
-### Content Generation
-
-1. **Navigate to Content Generator**
-   - Go to **Ayzeo GEO + SEO > Content Pages**
-
-2. **Generate Content**
-   - Enter your content topic or keywords
-   - Click **Generate Content**
-   - Wait for AI to create optimized content
-
-3. **Use Generated Content**
-   - **View Details**: See full content with SEO tags and advice
-   - **Copy Markdown**: Copy the content to use elsewhere
-   - **Create Post**: Automatically create a WordPress post
-
-### Creating WordPress Posts
-
-1. **From Generated Content**
-   - Click **Create Post** on any generated content
-   - Configure post title, status, and type
-   - Choose whether to include SEO meta tags
-   - Click **Create Post**
-
-2. **Post Options**
-   - **Title**: Customize the post title
-   - **Status**: Choose Draft or Publish
-   - **Type**: Select Post or Page
-   - **SEO Tags**: Include generated SEO metadata
-
-## API Limits
-
-- **AI Visibility Queries**: 5 per day per project
-- **Content Generation**: 3 per day per project
-- **Website Analysis**: No daily limit
+Daily limits for AI queries and platform scans depend on the plan of the connected project and are shown under Ayzeo, Settings. Content generation is limited to 3 pages per day. The plugin keeps all screens together under 90 platform requests per 5 minutes.
 
 ## WordPress Compatibility
 
-- **WordPress Version**: 5.0 or higher
-- **PHP Version**: 7.4 or higher
-- **Tested up to**: WordPress 6.9
+- **WordPress Version**: 6.5 or higher
+- **PHP Version**: 7.4 or higher (tested on 7.4 to 8.4)
+- **Tested up to**: WordPress 7.1
+- **Multisite**: single-site only
 
 ## Security Features
 
@@ -201,7 +147,27 @@ If you find bugs or have feature requests:
 2. Create a detailed bug report with steps to reproduce
 3. Include WordPress version, PHP version, and plugin version
 
+## Development
+
+```bash
+composer install                 # PHPCS (WordPress-Extra), PHPUnit
+composer lint && composer phpcs  # syntax + coding standards
+npx @wordpress/env start         # local WordPress on http://localhost:8888 (admin / password)
+npx @wordpress/env run tests-cli --env-cwd=wp-content/plugins/ayzeo-geo-seo vendor/bin/phpunit
+bash zip-plugin.sh               # build the distributable zip
+```
+
+The plugin is organised in modules (`includes/Modules/*`) on top of a small foundation (`includes/Plugin.php`, `includes/Admin`, `includes/Api`). `CLAUDE.md` documents the module and screen contracts.
+
 ## Changelog
+
+### Version 1.2.0
+- New foundation: namespaced, module based architecture (`Ayzeo\WP`), one API client with caching, error mapping and a request budget, admin screens Overview, Site Audit, Indexing and Crawlers, AI Content, Settings and Help.
+- New admin design system that mirrors the Ayzeo platform, with no inline scripts or styles.
+- Settings: connection card with plan and deep links, token test, preferences, diagnostics with loopback and cron checks and a copy-to-clipboard debug report.
+- llms.txt editor moved to the Indexing and Crawlers screen; the file is served unescaped as text/plain with nosniff.
+- The old "Dashboard" menu slug redirects to the new Overview.
+- Requires WordPress 6.5 and PHP 7.4; uninstall removes every option, table, transient, cron event and post meta of the plugin.
 
 ### Version 1.1.1
 - Fixed a "414 Request-URI Too Large" error when saving long LLMS.txt content (e.g. after "Generate from Analysis"). The LLMS.txt form now uses `method="post"`, so content is never sent through the URL query string.
@@ -224,7 +190,7 @@ If you find bugs or have feature requests:
 
 ## External services
 
-This plugin connects to the [Ayzeo](https://ayzeo.com) API to provide SEO analysis, AI visibility testing, and content generation features. Ayzeo is a service provided by Fyrma.
+This plugin connects to the [Ayzeo](https://ayzeo.com) API to provide SEO analysis, AI visibility testing, and content generation features. Ayzeo is a service provided by Fyrma Inc.
 
 **Service endpoint:** `https://ayzeo.com/api`
 

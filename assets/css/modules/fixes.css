@@ -1,0 +1,67 @@
+/* Fix engine styles. Tokens and components come from ayzeo-admin.css. */
+
+.ayzeo-wrap .ayzeo-fix__summary {
+	margin: 0 0 var(--ayzeo-space-3);
+	font-size: 14px;
+}
+
+.ayzeo-wrap .ayzeo-fix__advice p {
+	margin: 0 0 var(--ayzeo-space-3);
+	line-height: 1.6;
+}
+
+.ayzeo-wrap .ayzeo-fix__diff {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: var(--ayzeo-space-3);
+	margin: var(--ayzeo-space-3) 0;
+}
+
+@media (min-width: 900px) {
+	.ayzeo-wrap .ayzeo-fix__diff {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+.ayzeo-wrap .ayzeo-fix__column {
+	min-width: 0;
+}
+
+.ayzeo-wrap .ayzeo-fix__block {
+	margin: var(--ayzeo-space-1) 0 0;
+	padding: var(--ayzeo-space-3);
+	max-height: 320px;
+	overflow: auto;
+	border-radius: var(--ayzeo-radius-sm);
+	border: 1px solid var(--app-border);
+	background: var(--app-glass-bg);
+	font-family: var(--ayzeo-mono);
+	font-size: 12px;
+	line-height: 1.5;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	color: var(--app-text);
+}
+
+.ayzeo-wrap .ayzeo-fix__block--before {
+	border-left: 3px solid var(--ayzeo-status-warn);
+}
+
+.ayzeo-wrap .ayzeo-fix__block--after {
+	border-left: 3px solid var(--ayzeo-status-good);
+}
+
+.ayzeo-wrap .ayzeo-fix__notes {
+	margin: var(--ayzeo-space-3) 0;
+	padding-left: var(--ayzeo-space-5);
+	list-style: disc;
+	color: var(--app-text-secondary);
+	font-size: 12px;
+}
+
+.ayzeo-wrap .ayzeo-fix__links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--ayzeo-space-2);
+	margin: var(--ayzeo-space-3) 0 0;
+}

@@ -1,0 +1,79 @@
+/*
+ * AI crawler helper styles. Only design-system tokens from ayzeo-admin.css;
+ * loaded on the "AI crawlers" tab of Indexing and Crawlers.
+ */
+
+.ayzeo-wrap .ayzeo-robots-toggle {
+	font-size: 14px;
+}
+
+.ayzeo-wrap .ayzeo-bot-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: var(--ayzeo-space-2);
+	margin-bottom: var(--ayzeo-space-4);
+}
+
+@media (max-width: 782px) {
+	.ayzeo-wrap .ayzeo-bot-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.ayzeo-wrap .ayzeo-bot {
+	display: flex;
+	align-items: flex-start;
+	gap: var(--ayzeo-space-2);
+	padding: var(--ayzeo-space-2) var(--ayzeo-space-3);
+	border: 1px solid var(--app-border);
+	border-radius: var(--ayzeo-radius-sm);
+	background: var(--app-bg);
+	cursor: pointer;
+	transition: border-color 120ms ease, opacity 120ms ease;
+}
+
+.ayzeo-wrap .ayzeo-bot:hover {
+	border-color: var(--app-accent-light);
+}
+
+.ayzeo-wrap .ayzeo-bot.is-off {
+	background: var(--app-glass-bg);
+}
+
+.ayzeo-wrap .ayzeo-bot.is-off .ayzeo-bot__token {
+	text-decoration: line-through;
+	color: var(--app-text-secondary);
+}
+
+.ayzeo-wrap .ayzeo-bot input[type="checkbox"] {
+	margin: 3px 0 0;
+	accent-color: var(--app-accent);
+}
+
+.ayzeo-wrap .ayzeo-bot__body {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px var(--ayzeo-space-2);
+	min-width: 0;
+}
+
+.ayzeo-wrap .ayzeo-bot__token {
+	font-family: var(--ayzeo-mono);
+	font-size: 12.5px;
+	font-weight: 600;
+}
+
+.ayzeo-wrap .ayzeo-bot__vendor {
+	color: var(--app-text-secondary);
+	font-size: 12px;
+}
+
+.ayzeo-wrap .ayzeo-bot__status {
+	flex-basis: 100%;
+	font-size: 11px;
+}
+
+.ayzeo-wrap #ayzeo-robots-block {
+	min-height: 260px;
+}

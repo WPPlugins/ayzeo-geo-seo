@@ -1,0 +1,233 @@
+/* Site Audit module styles. Tokens and components come from ayzeo-admin.css. */
+
+.ayzeo-wrap .ayzeo-audit-progress {
+	margin-bottom: var(--ayzeo-space-4);
+}
+
+.ayzeo-wrap .ayzeo-audit-progress__bar {
+	display: block;
+	width: 100%;
+	height: 8px;
+	border: 0;
+	border-radius: 999px;
+	overflow: hidden;
+	background: var(--app-glass-bg);
+	appearance: none;
+	-webkit-appearance: none;
+}
+
+.ayzeo-wrap .ayzeo-audit-progress__bar::-webkit-progress-bar {
+	background: var(--app-glass-bg);
+	border-radius: 999px;
+}
+
+.ayzeo-wrap .ayzeo-audit-progress__bar::-webkit-progress-value {
+	background: var(--app-accent);
+	border-radius: 999px;
+	transition: width 0.3s ease;
+}
+
+.ayzeo-wrap .ayzeo-audit-progress__bar::-moz-progress-bar {
+	background: var(--app-accent);
+	border-radius: 999px;
+}
+
+.ayzeo-wrap .ayzeo-audit-progress__text {
+	display: flex;
+	align-items: center;
+	gap: var(--ayzeo-space-2);
+	margin: var(--ayzeo-space-2) 0 0;
+}
+
+.ayzeo-wrap .ayzeo-audit-kpis {
+	gap: var(--ayzeo-space-4);
+}
+
+/* Beats the (0,2,1) shared `.ayzeo-wrap :is(.ayzeo-card, ...) p { margin: 0 0 ... }`
+   reset in ayzeo-admin.css, which zeroes margin-top via the shorthand. */
+.ayzeo-wrap .ayzeo-card p.ayzeo-audit-top-issues {
+	margin-top: var(--ayzeo-space-4);
+}
+
+.ayzeo-wrap .ayzeo-kpi__value--small {
+	font-size: 15px;
+	line-height: 1.3;
+}
+
+.ayzeo-wrap .ayzeo-audit-severities {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.ayzeo-wrap .ayzeo-audit-table-wrap {
+	max-height: none;
+}
+
+.ayzeo-wrap .ayzeo-audit-table__title {
+	background: none;
+	border: 0;
+	padding: 0;
+	margin: 0;
+	font: inherit;
+	font-weight: 600;
+	color: var(--app-accent);
+	cursor: pointer;
+	text-align: left;
+}
+
+.ayzeo-wrap .ayzeo-audit-table__title:hover,
+.ayzeo-wrap .ayzeo-audit-table__title:focus {
+	color: var(--app-accent-hover);
+	text-decoration: underline;
+}
+
+.ayzeo-wrap .ayzeo-audit-table__meta {
+	display: block;
+	margin-top: 2px;
+}
+
+.ayzeo-wrap .ayzeo-audit-table__actions {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	justify-content: flex-end;
+}
+
+.ayzeo-wrap .ayzeo-audit-table td [data-ayzeo-cell="issues"] .ayzeo-chip,
+.ayzeo-wrap .ayzeo-audit-table td .ayzeo-chip + .ayzeo-chip {
+	margin-left: 2px;
+}
+
+.ayzeo-wrap .ayzeo-audit-recommendation {
+	margin-top: 4px;
+	color: var(--app-text);
+}
+
+.ayzeo-wrap .ayzeo-audit-reflist {
+	margin: 0 0 var(--ayzeo-space-2);
+}
+
+.ayzeo-wrap .ayzeo-audit-reflist li {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--ayzeo-space-2);
+	padding: 4px 0;
+	border-bottom: 1px solid var(--app-glass-border);
+}
+
+.ayzeo-wrap .ayzeo-audit-reflist:empty {
+	display: none;
+}
+
+/* Report drawer */
+
+.ayzeo-wrap .ayzeo-audit-report__head {
+	display: flex;
+	align-items: flex-start;
+	gap: var(--ayzeo-space-3);
+	margin-bottom: var(--ayzeo-space-3);
+}
+
+.ayzeo-wrap .ayzeo-audit-report__score {
+	font-size: 14px;
+	padding: 4px 12px;
+}
+
+.ayzeo-wrap .ayzeo-audit-report__meta {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 0;
+}
+
+.ayzeo-wrap .ayzeo-audit-report__url {
+	overflow-wrap: anywhere;
+}
+
+.ayzeo-wrap .ayzeo-audit-report__actions {
+	margin-bottom: var(--ayzeo-space-4);
+}
+
+.ayzeo-wrap .ayzeo-audit-group {
+	margin-top: var(--ayzeo-space-6);
+}
+
+.ayzeo-wrap .ayzeo-audit-group__title {
+	display: flex;
+	align-items: center;
+	gap: var(--ayzeo-space-2);
+}
+
+.ayzeo-wrap .ayzeo-audit-platform {
+	padding: var(--ayzeo-space-4);
+	border-radius: var(--ayzeo-radius-sm);
+	background: var(--app-accent-bg);
+}
+
+.ayzeo-wrap .ayzeo-audit-rec {
+	padding: var(--ayzeo-space-2) 0;
+	border-top: 1px solid var(--app-glass-border);
+}
+
+.ayzeo-wrap .ayzeo-audit-rec__summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.ayzeo-wrap .ayzeo-list-bulleted {
+	list-style: disc;
+	padding-left: var(--ayzeo-space-6);
+	margin: var(--ayzeo-space-2) 0;
+}
+
+.ayzeo-wrap .ayzeo-audit-history li {
+	display: flex;
+	align-items: center;
+	gap: var(--ayzeo-space-2);
+	padding: 4px 0;
+}
+
+/* Meta box and list cells */
+
+.ayzeo-wrap.ayzeo-audit-metabox {
+	font-size: 13px;
+}
+
+.ayzeo-wrap .ayzeo-audit-metabox__score {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: var(--ayzeo-space-2);
+}
+
+.ayzeo-wrap .ayzeo-audit-metabox__issues {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin: var(--ayzeo-space-2) 0 0;
+}
+
+.ayzeo-wrap .ayzeo-audit-metabox__flags {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.ayzeo-wrap .ayzeo-audit-cell {
+	display: inline-flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.ayzeo-wrap .ayzeo-audit-cell__chip {
+	border: 0;
+	cursor: pointer;
+}
+
+.ayzeo-wrap .ayzeo-audit-cell__chip:hover,
+.ayzeo-wrap .ayzeo-audit-cell__chip:focus {
+	filter: brightness(0.95);
+}

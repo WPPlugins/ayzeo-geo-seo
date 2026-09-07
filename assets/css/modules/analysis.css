@@ -1,0 +1,169 @@
+/*
+ * Analysis module: deep scan results drawer and technical score card.
+ * Tokens only (see assets/css/ayzeo-admin.css); scoped under .ayzeo-wrap.
+ */
+
+.ayzeo-wrap .ayzeo-drawer__heading {
+	min-width: 0;
+	flex: 1 1 auto;
+}
+
+.ayzeo-wrap .ayzeo-drawer__subtitle {
+	margin: 2px 0 0;
+	color: var(--app-text-secondary);
+	font-size: 12px;
+	overflow-wrap: anywhere;
+}
+
+.ayzeo-wrap .ayzeo-analysis__summary {
+	display: flex;
+	align-items: center;
+	gap: var(--ayzeo-space-4);
+}
+
+.ayzeo-wrap .ayzeo-analysis__meta {
+	min-width: 0;
+	flex: 1 1 auto;
+}
+
+.ayzeo-wrap .ayzeo-analysis__url {
+	margin: 0 0 var(--ayzeo-space-1);
+	font-weight: 500;
+	overflow-wrap: anywhere;
+}
+
+.ayzeo-wrap .ayzeo-analysis__counts {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--ayzeo-space-2);
+	margin-top: var(--ayzeo-space-2);
+}
+
+.ayzeo-wrap .ayzeo-analysis__screenshot {
+	margin: var(--ayzeo-space-4) 0 0;
+	border: 1px solid var(--app-border);
+	border-radius: var(--ayzeo-radius-sm);
+	overflow: hidden;
+	background: var(--app-glass-bg);
+	max-height: 260px;
+}
+
+.ayzeo-wrap .ayzeo-analysis__screenshot img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.ayzeo-wrap .ayzeo-analysis__group {
+	margin-top: var(--ayzeo-space-6);
+}
+
+.ayzeo-wrap .ayzeo-analysis__group-head {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--ayzeo-space-3);
+}
+
+.ayzeo-wrap .ayzeo-analysis__group-head .ayzeo-card__subtitle {
+	margin: 0 0 var(--ayzeo-space-2);
+}
+
+.ayzeo-wrap .ayzeo-analysis__perf {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+	gap: var(--ayzeo-space-2);
+}
+
+.ayzeo-wrap .ayzeo-analysis__perf-item {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	padding: var(--ayzeo-space-2) var(--ayzeo-space-3);
+	border: 1px solid var(--app-glass-border);
+	border-radius: var(--ayzeo-radius-sm);
+	background: var(--app-glass-bg);
+}
+
+.ayzeo-wrap .ayzeo-analysis__perf-label {
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: var(--app-text-secondary);
+}
+
+.ayzeo-wrap .ayzeo-analysis__perf-value {
+	font-size: 15px;
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+}
+
+.ayzeo-wrap .ayzeo-analysis__perf-item--pass .ayzeo-analysis__perf-value {
+	color: var(--ayzeo-status-good);
+}
+
+.ayzeo-wrap .ayzeo-analysis__perf-item--warn .ayzeo-analysis__perf-value {
+	color: var(--ayzeo-status-warn);
+}
+
+.ayzeo-wrap .ayzeo-analysis__perf-item--fail .ayzeo-analysis__perf-value {
+	color: var(--ayzeo-status-bad);
+}
+
+.ayzeo-wrap .ayzeo-reco {
+	padding: var(--ayzeo-space-3) 0;
+	border-top: 1px solid var(--app-glass-border);
+}
+
+.ayzeo-wrap .ayzeo-reco:first-child {
+	border-top: 0;
+	padding-top: 0;
+}
+
+.ayzeo-wrap .ayzeo-reco__title {
+	font-weight: 600;
+	margin: var(--ayzeo-space-1) 0;
+}
+
+.ayzeo-wrap .ayzeo-reco__list {
+	margin: var(--ayzeo-space-1) 0 0 var(--ayzeo-space-4);
+	padding: 0;
+	list-style: disc;
+	color: var(--app-text-secondary);
+}
+
+.ayzeo-wrap .ayzeo-reco__list li {
+	margin-bottom: 2px;
+}
+
+.ayzeo-wrap .ayzeo-snippet {
+	margin-top: var(--ayzeo-space-3);
+}
+
+.ayzeo-wrap .ayzeo-snippet__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--ayzeo-space-2);
+	margin-bottom: var(--ayzeo-space-1);
+}
+
+.ayzeo-wrap .ayzeo-snippet__label {
+	font-weight: 600;
+}
+
+.ayzeo-wrap .ayzeo-snippet__actions {
+	display: inline-flex;
+	gap: var(--ayzeo-space-1);
+}
+
+.ayzeo-wrap .ayzeo-snippet .ayzeo-code-block {
+	max-height: 240px;
+}
+
+.ayzeo-deep-scan-link[aria-busy="true"] {
+	pointer-events: none;
+	opacity: 0.7;
+}

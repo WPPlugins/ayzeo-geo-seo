@@ -1,133 +1,141 @@
-=== Ayzeo GEO + SEO ===
+=== AI Visibility, GEO and AEO Plugin for WordPress: Ayzeo ===
 Contributors: ayzeo
-Tags: ai-seo, ai-visibility, geo, generative-engine-optimization, seo-analytics
-Requires at least: 5.8
-Tested up to: 6.7
+Tags: ai visibility, answer engine optimization, generative engine optimization, chatgpt, ai search
+Requires at least: 6.5
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.1
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Track how ChatGPT, Claude, Perplexity, and Gemini mention your brand. The analytics layer for AI-era search, built for WordPress.
+AI visibility for WordPress: track whether ChatGPT, Claude, Perplexity and Gemini mention your brand. llms.txt, JSON-LD, IndexNow. AEO and GEO.
 
 == Description ==
 
-Ayzeo tracks how AI search engines — ChatGPT, Claude, Perplexity, Gemini — mention, cite, and recommend your brand. This plugin connects your WordPress site to the [Ayzeo platform](https://ayzeo.com), giving you visibility into how your content performs in the age of AI-powered search.
+Yes, this is a WordPress plugin for AI visibility: Ayzeo covers answer engine optimization (AEO) and generative engine optimization (GEO) by auditing how ready your pages are for AI search and by tracking whether ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews actually mention and cite your site.
 
-**AI Visibility Score Tracking**
+Everything in this section works without an Ayzeo account, on your own server, with no AI service involved:
 
-Monitor your brand's visibility across the four major AI engines. Ayzeo queries each engine, analyzes the responses, and calculates a visibility score so you can see where you stand — and how that changes over time.
+**Site Audit, run locally**
 
-**Brand Mention & Citation Monitoring**
+Ayzeo picks your most important pages, fetches each one the way a crawler sees it, and checks them with the same rulebook the Ayzeo platform uses: titles and meta descriptions, heading structure, canonical tags, structured data validity, Open Graph, author attribution, content freshness, image alt coverage, mixed content and render blocking. Site level checks cover robots.txt, AI crawler access, sitemaps, HTTPS, security headers and redirects. Every check is a plain algorithm running in PHP on your server. No page content is sent anywhere and no AI model is called.
 
-See exactly when and how AI engines mention your brand, link to your content, or recommend your products and services. Know which pages get cited and which ones don't.
+**One click fixes**
 
-**Sentiment Analysis**
+Where a check fails, Ayzeo offers the fix: JSON-LD structured data generated from your own WordPress content, meta description and Open Graph fallbacks when no SEO plugin provides them, and an alt text helper for images. Every fix is previewed before it is applied and can be reverted.
 
-Understand the tone of AI-generated mentions. Ayzeo classifies each mention as positive, neutral, or negative, helping you spot reputation issues before they spread.
+**IndexNow for Bing and ChatGPT**
 
-**Competitor Share-of-Voice Benchmarking**
+ChatGPT search runs on Bing's index, so getting into Bing quickly is the most under served lever in GEO. Ayzeo submits new, updated and removed URLs to IndexNow automatically, through a queue processed in the background with retries and a readable log. It generates and serves the key file for you, never submits noindex, draft, private, password protected or robots.txt blocked URLs, and detects Yoast, Rank Math, AIOSEO, SEOPress and Microsoft's IndexNow plugin so two integrations never fight over one key.
 
-Compare your AI visibility against competitors. See who dominates the conversation in your niche and identify opportunities to close the gap.
+**AI crawler access**
 
-**Content Optimization Recommendations**
+One setting writes an explicit robots.txt policy for the 18 AI crawlers Ayzeo tracks, grouped by what they are for: search, assistants and training. If your site has a physical robots.txt file, Ayzeo shows you the exact block to paste instead of editing the file behind your back.
 
-Get actionable suggestions to improve how AI engines understand and reference your content. Recommendations are based on analysis of your site structure, content quality, and technical SEO factors.
+**llms.txt**
 
-**LLMs.txt & JSON-LD Schema Generation**
+Write and preview your llms.txt in WordPress and serve it at yoursite.com/llms.txt.
 
-Generate and manage an `llms.txt` file that helps AI crawlers understand your site. The built-in editor lets you customize content or auto-generate it from your latest analysis. JSON-LD structured data support helps search engines and AI models parse your content accurately.
+= With an Ayzeo project =
 
-**White-Label Reports**
+Connect the plugin to a project on [ayzeo.com](https://ayzeo.com) and it adds the parts that need the platform:
 
-Agency accounts can generate white-label reports for client presentations, with your own branding and customized insights.
+* Deep scans that add AI specific checks and generate suggested meta tags, JSON-LD and llms.txt content you can apply in one click
+* AI visibility queries: ask a question and see how an AI engine answers it and which sources it considered
+* Content pages optimised for AI answers, published straight into WordPress as a draft
 
-**Simple Setup**
+= With an Ayzeo Pro plan =
 
-Connect your WordPress site in minutes. Install the plugin, enter your Ayzeo API key, and start tracking. No complex configuration required.
-
-= External Services =
-
-This plugin connects to the Ayzeo platform API to provide its functionality. All analysis, AI visibility queries, and content generation are processed through the Ayzeo servers.
-
-**Service:** Ayzeo API
-**API Base URL:** [https://ayzeo.com/api](https://ayzeo.com/api)
-**Website:** [https://ayzeo.com](https://ayzeo.com)
-**Terms of Service:** [https://ayzeo.com/terms](https://ayzeo.com/terms)
-**Privacy Policy:** [https://ayzeo.com/privacy](https://ayzeo.com/privacy)
-
-Data sent to the Ayzeo API includes your site URL (for analysis), search queries (for AI visibility checks), and content prompts (for content generation). An API key is required and is transmitted as a Bearer token with each request. No personal user data is collected or shared beyond what is necessary for the plugin's functionality.
+A GEO overview inside WordPress: visibility share, mention rate, citation rate, and average mention position, each with the change against the previous seven days once there is enough data, plus sentiment, a trend chart, your competitors ranked next to your own brand, and your top tracked prompts by visibility. Anything deeper links straight through to the full analysis on ayzeo.com.
 
 == Installation ==
 
-1. Upload the `ayzeo-geo-seo` folder to the `/wp-content/plugins/` directory, or install directly through the WordPress plugin screen.
-2. Activate the plugin through the "Plugins" screen in WordPress.
-3. Go to **Ayzeo GEO+SEO → Settings** and enter your Ayzeo API key.
-4. Click "Test Connection" to verify your API key works.
-5. Navigate to the Dashboard to run your first analysis.
-
-To get an API key, create an account at [ayzeo.com](https://ayzeo.com) and set up a project for your website.
+1. Install the plugin through Plugins, Add New, or upload the `ayzeo-geo-seo` folder to `/wp-content/plugins/`.
+2. Activate the plugin.
+3. Open Ayzeo, Site Audit and run your first audit. No account is needed for this.
+4. Open Ayzeo, Indexing and Crawlers to switch on IndexNow and review the AI crawler policy.
+5. To add AI visibility tracking, create a project at [ayzeo.com](https://ayzeo.com), generate an API token in Project settings, API tokens, and paste it under Ayzeo, Settings.
 
 == Frequently Asked Questions ==
 
-= Do I need an Ayzeo account to use this plugin? =
+= Is there a WordPress plugin for AI visibility? =
 
-Yes. The plugin requires an API key from [ayzeo.com](https://ayzeo.com). Create an account and add your website as a project to get your key.
+Yes. Ayzeo tracks whether AI engines mention and cite your site, and audits your pages for the things those engines rely on. The audit, the IndexNow submission, the AI crawler policy and llms.txt run without an account. Visibility tracking across engines needs a free trial or a paid plan on ayzeo.com.
 
-= Which AI engines does Ayzeo track? =
+= Does the plugin submit pages to Bing via IndexNow? =
 
-Ayzeo tracks visibility across ChatGPT (OpenAI), Claude (Anthropic), Perplexity, and Gemini (Google).
+Yes. Switch IndexNow on and Ayzeo submits every new and updated URL, and tells the engines when a URL is unpublished or deleted. It generates the key, serves the key file, batches submissions in the background and logs the result of each one in plain language. IndexNow reaches Bing, Yandex, Seznam, Naver and Yep. Google does not participate.
 
-= Does the plugin slow down my site? =
+= Do I need an Ayzeo account? =
 
-No. All analysis runs in the WordPress admin area and communicates with the Ayzeo API on demand. Nothing is added to your site's front-end that would affect page load times. The only front-end addition is the optional `llms.txt` endpoint.
+Not for the Site Audit, the local fixes, IndexNow, the AI crawler robots.txt policy or llms.txt. Those work on a plain WordPress install. An account adds deep scans with AI checks, AI visibility queries and content generation, and a Pro plan adds the GEO dashboard.
 
-= What is LLMs.txt? =
+= Which AI engines are tracked? =
 
-LLMs.txt is a proposed standard (similar to robots.txt) that helps AI models understand your website's content and structure. The plugin lets you generate, edit, and serve this file automatically at `yoursite.com/llms.txt`.
+ChatGPT, Google AI Overviews, Gemini, Perplexity, Claude, Grok and DeepSeek. Which engines a project tracks depends on its plan and settings on ayzeo.com.
 
-= Can I use this plugin on multiple sites? =
+= Will the audit slow down my site? =
 
-Yes, but each site needs its own project and API key in Ayzeo. Install the plugin on each site and configure it with the corresponding key.
+No. The audit runs in the background, on demand or once a week if you switch the weekly audit on, and fetches your pages the same way any visitor would. Nothing is added to your front end except the llms.txt endpoint, the IndexNow key file, the AI crawler policy in robots.txt and any structured data or meta tags you explicitly asked Ayzeo to output.
+
+= Does it conflict with Yoast, Rank Math, AIOSEO or SEOPress? =
+
+No. Ayzeo detects them and steps back. If one of them already submits to IndexNow, Ayzeo shows a notice and stays off so you never end up with two keys. Meta description and Open Graph fallbacks only output when no SEO plugin is providing them, and applying a suggested title or description writes into your SEO plugin's own fields.
+
+= Can I use it on more than one site? =
+
+Yes. Each site needs its own project and API token on ayzeo.com if you want the connected features. The local audit and indexing tools work on any number of sites without an account.
+
+== External services ==
+
+This plugin connects to two external services. Neither is contacted before you switch the corresponding feature on.
+
+**Ayzeo (ayzeo.com)**
+
+Used only after you save an API token. The plugin sends your token, your site address, the URL of the page you ask it to scan, the question you type into an AI visibility query or a content request and the AI model you pick for it, the number of pages a Site Audit asks for when it ranks your pages, the time window for the GEO overview, and the plugin version. It receives your project details, analysis results and screenshots, suggested content, your top pages from Search Console, your tracked prompts, competitor logos, the current AI crawler list and your analytics. Service provided by Fyrma Inc. See the [terms](https://ayzeo.com/terms) and the [privacy policy](https://ayzeo.com/privacy).
+
+**IndexNow (api.indexnow.org)**
+
+Used only after you switch IndexNow on. The plugin sends the URLs you publish, update, unpublish or delete, your site host and the IndexNow key it generated for your site. It receives an HTTP status. The endpoint is operated by Microsoft and shares submissions with the participating search engines. See the [IndexNow documentation](https://www.indexnow.org/documentation) and Microsoft's [privacy statement](https://privacy.microsoft.com/privacystatement).
 
 == Screenshots ==
 
-1. Dashboard — Overview of your AI visibility scores and recent analyses.
-2. Analysis Results — Detailed breakdown of how AI engines reference your content.
-3. AI Visibility Query — Test specific queries to see how AI engines respond about your brand.
-4. Content Generation — Create AI-optimized content pages directly from WordPress.
-5. LLMs.txt Editor — Manage your llms.txt file with live preview.
-6. Settings — Simple API key configuration and connection testing.
+1. GEO overview: visibility share, mention rate, citation rate, average position and sentiment, with a trend chart and your competitors.
+2. Site Audit: technical readiness score, the pages that were scanned and the issues found on each.
+3. Page report: every check with its evidence, the recommendation and a one click fix.
+4. IndexNow: submission settings, key verification and the submission log.
+5. AI crawlers: explicit robots.txt policy for the crawlers behind ChatGPT, Claude, Perplexity and Gemini.
+6. llms.txt editor with live preview.
+7. AI Content: ask an AI engine a question and see the answer and the sources it considered.
+8. Settings: connection, daily limits and diagnostics.
 
 == Changelog ==
 
+= 1.2.0 =
+* New: Site Audit. A local, fully algorithmic scan of your most important pages using the Ayzeo rulebook, with per page scores, evidence and recommendations. No account and no AI service required.
+* New: one click fixes for structured data, meta descriptions, Open Graph tags and image alt text, each previewed before it is applied and revertible.
+* New: IndexNow. Automatic submission of new, updated, unpublished and deleted URLs to Bing and the other IndexNow engines, with key file handling, a background queue with retries, a submission log, a post list column and bulk submission. Detects Yoast, Rank Math, AIOSEO, SEOPress and the Microsoft IndexNow plugin and stays off when one of them is already submitting.
+* New: AI crawler robots.txt policy for 18 crawlers, grouped by purpose, with a paste block for sites that have a physical robots.txt file.
+* New: GEO overview for Pro projects with visibility share, mention rate, citation rate, average mention position, sentiment, a trend chart, competitor ranking and prompt status, plus a WordPress dashboard widget.
+* New: deep scans now run in the background, so large pages no longer time out, and results are shown inside WordPress with the suggested meta tags, JSON-LD and llms.txt ready to apply.
+* Changed: complete rebuild of the plugin architecture and admin interface, with a consistent Ayzeo design system, a proper module structure and full translation support.
+* Changed: AI visibility queries now run through the current Ayzeo engine instead of the legacy pipeline.
+* Changed: analysis results are no longer stored with a screenshot, which keeps the plugin's database tables small.
+* Fixed: llms.txt is now served exactly as you wrote it. Ampersands and angle brackets were previously escaped.
+
 = 1.1.1 =
-* Fixed a "414 Request-URI Too Large" error when saving long content on the LLMs.txt page (for example, after using "Generate from Analysis"). The LLMs.txt content is now always submitted via POST instead of being placed in the URL, so saving works reliably regardless of content length or server configuration.
+* Fixed a "414 Request-URI Too Large" error when saving long content on the LLMs.txt page.
 
 = 1.1.0 =
 * Added LLMs.txt management with live preview editor and auto-generation from analysis.
 * Improved database query caching for recent analyses, AI queries, and content pages.
 * Enhanced data sanitization across all input fields.
 * Added external services documentation for WordPress.org compliance.
-* Tested up to WordPress 6.9.
 
 = 1.0.0 =
 * Initial release.
-* AI visibility score tracking across ChatGPT, Claude, Perplexity, and Gemini.
-* Brand mention and citation monitoring.
-* Sentiment analysis for AI-generated mentions.
-* Competitor share-of-voice benchmarking.
-* Content optimization recommendations.
-* Content page generation with WordPress post creation.
-* Settings page with API key management and connection testing.
 
 == Upgrade Notice ==
 
-= 1.1.1 =
-Fixes a "414 Request-URI Too Large" error when saving long LLMs.txt content. Recommended update for all users.
-
-= 1.1.0 =
-Adds LLMs.txt management, improved caching, and enhanced data sanitization. Recommended update for all users.
-
-= 1.0.0 =
-Initial release.
+= 1.2.0 =
+Adds a local Site Audit, one click fixes, automatic IndexNow submission to Bing, an AI crawler robots.txt policy and a GEO dashboard for Pro projects. The audit and the indexing tools work without an Ayzeo account.

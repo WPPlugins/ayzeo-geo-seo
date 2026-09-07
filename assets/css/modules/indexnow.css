@@ -1,0 +1,128 @@
+/*
+ * IndexNow module styles. Only design-system tokens from ayzeo-admin.css;
+ * loaded on the Indexing tab, the Overview, list tables and the dashboard.
+ */
+
+.ayzeo-wrap .ayzeo-indexnow-toggle {
+	font-size: 14px;
+}
+
+.ayzeo-wrap .ayzeo-indexnow-type {
+	display: flex;
+	margin: var(--ayzeo-space-1) 0;
+}
+
+.ayzeo-wrap .ayzeo-indexnow-type code {
+	font-size: 11px;
+}
+
+.ayzeo-wrap .ayzeo-indexnow-conflict {
+	display: inline-block;
+	margin: 2px var(--ayzeo-space-2) 2px 0;
+	font-weight: 600;
+}
+
+.ayzeo-wrap .ayzeo-indexnow-key {
+	display: inline-block;
+	font-family: var(--ayzeo-mono);
+	font-size: 12.5px;
+	word-break: break-all;
+}
+
+.ayzeo-wrap .ayzeo-indexnow-location {
+	word-break: break-all;
+}
+
+.ayzeo-wrap .ayzeo-indexnow-stats {
+	margin-top: 0;
+	margin-bottom: var(--ayzeo-space-4);
+}
+
+.ayzeo-wrap .ayzeo-indexnow-stats .ayzeo-kpi {
+	padding: var(--ayzeo-space-3) var(--ayzeo-space-4);
+	box-shadow: none;
+}
+
+.ayzeo-wrap .ayzeo-kpi__value--text {
+	font-size: 15px;
+	font-weight: 600;
+	letter-spacing: 0;
+}
+
+.ayzeo-wrap .ayzeo-indexnow-filters {
+	margin-bottom: var(--ayzeo-space-3);
+}
+
+.ayzeo-wrap .ayzeo-indexnow-filters .ayzeo-label {
+	margin: 0;
+}
+
+.ayzeo-wrap .ayzeo-indexnow-table {
+	max-height: 520px;
+}
+
+.ayzeo-wrap .ayzeo-indexnow-table.is-loading,
+.ayzeo-wrap .ayzeo-indexnow-table .is-loading {
+	opacity: 0.6;
+}
+
+.ayzeo-wrap .ayzeo-indexnow-explain {
+	display: block;
+	margin-top: 2px;
+	white-space: normal;
+}
+
+.ayzeo-wrap .ayzeo-indexnow-legend summary {
+	cursor: pointer;
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.ayzeo-wrap #ayzeo-indexnow-paused .ayzeo-btn {
+	margin-top: var(--ayzeo-space-2);
+}
+
+/* Dashboard widget */
+
+.ayzeo-wrap.ayzeo-widget {
+	max-width: none;
+}
+
+.ayzeo-wrap .ayzeo-widget__rows {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.ayzeo-wrap .ayzeo-widget__row {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: var(--ayzeo-space-3);
+	padding: var(--ayzeo-space-2) 0;
+	border-bottom: 1px solid var(--app-glass-border);
+	font-size: 13px;
+}
+
+.ayzeo-wrap .ayzeo-widget__row:last-child {
+	border-bottom: 0;
+}
+
+.ayzeo-wrap .ayzeo-widget__label {
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.ayzeo-wrap .ayzeo-widget__value {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+	align-items: center;
+	gap: 6px;
+	text-align: right;
+}
+
+.ayzeo-wrap .ayzeo-widget__footer {
+	margin: var(--ayzeo-space-2) 0 0;
+	font-size: 12px;
+}

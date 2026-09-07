@@ -1,0 +1,412 @@
+/*
+ * Overview module: Pro GEO section (KPI tiles, sentiment, trend chart,
+ * competitors, prompt snapshot) and the Dashboard widget rows.
+ * Tokens only (see assets/css/ayzeo-admin.css); scoped under .ayzeo-wrap.
+ *
+ * The vendored chart-defaults.js emits the platform's Tailwind class names
+ * for the pill legend and the stacked sentiment bar; the small compatibility
+ * block at the end maps exactly those names onto the tokens, scoped to
+ * .ayzeo-legend and .ayzeo-sentiment so they never leak.
+ */
+
+/* ---------- Section frame ---------- */
+
+.ayzeo-wrap .ayzeo-geo {
+	margin-top: var(--ayzeo-space-4);
+}
+
+.ayzeo-wrap .ayzeo-geo__head {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: var(--ayzeo-space-4);
+	flex-wrap: wrap;
+	margin-bottom: var(--ayzeo-space-3);
+}
+
+.ayzeo-wrap .ayzeo-geo__heading {
+	min-width: 0;
+}
+
+.ayzeo-wrap .ayzeo-geo__title {
+	margin: 0;
+	padding: 0;
+	font-family: var(--ayzeo-font);
+	font-size: 17px;
+	font-weight: 700;
+	line-height: 1.3;
+	color: var(--app-text);
+}
+
+.ayzeo-wrap .ayzeo-geo__meta {
+	margin: 2px 0 0;
+	font-size: 12px;
+}
+
+.ayzeo-wrap .ayzeo-geo__controls {
+	display: flex;
+	align-items: center;
+	gap: var(--ayzeo-space-2);
+	flex-wrap: wrap;
+}
+
+.ayzeo-wrap .ayzeo-geo__ranges {
+	display: inline-flex;
+	border: 1px solid var(--app-border);
+	border-radius: var(--ayzeo-radius-sm);
+	overflow: hidden;
+}
+
+.ayzeo-wrap .ayzeo-geo__ranges .ayzeo-btn {
+	border: 0;
+	border-radius: 0;
+	border-right: 1px solid var(--app-border);
+}
+
+.ayzeo-wrap .ayzeo-geo__ranges .ayzeo-btn:last-child {
+	border-right: 0;
+}
+
+.ayzeo-wrap .ayzeo-geo__ranges .ayzeo-btn.is-active {
+	background: var(--app-accent);
+	color: var(--app-accent-text);
+}
+
+.ayzeo-wrap .ayzeo-geo > .ayzeo-notice {
+	margin: 0 0 var(--ayzeo-space-3);
+}
+
+.ayzeo-wrap .ayzeo-geo .ayzeo-upgrade {
+	margin-bottom: var(--ayzeo-space-4);
+}
+
+/* ---------- KPI tiles ---------- */
+
+.ayzeo-wrap .ayzeo-geo__kpis {
+	display: grid;
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+	gap: var(--ayzeo-space-4);
+}
+
+@media (max-width: 1200px) {
+	.ayzeo-wrap .ayzeo-geo__kpis {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 782px) {
+	.ayzeo-wrap .ayzeo-geo__kpis {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 480px) {
+	.ayzeo-wrap .ayzeo-geo__kpis {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.ayzeo-wrap .ayzeo-kpi__value.is-empty {
+	font-size: 15px;
+	font-weight: 600;
+	color: var(--app-text-secondary);
+	line-height: 1.3;
+	min-height: 31px;
+	display: flex;
+	align-items: center;
+}
+
+.ayzeo-wrap .ayzeo-kpi__value .ayzeo-skeleton--title {
+	width: 60%;
+	height: 24px;
+	margin: 3px 0;
+}
+
+.ayzeo-wrap .ayzeo-kpi__delta--good {
+	background: var(--ayzeo-status-good-bg);
+	color: var(--ayzeo-status-good);
+}
+
+.ayzeo-wrap .ayzeo-kpi__delta--bad {
+	background: var(--ayzeo-status-bad-bg);
+	color: var(--ayzeo-status-bad);
+}
+
+.ayzeo-wrap .ayzeo-kpi__foot {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--ayzeo-space-2);
+	align-items: center;
+}
+
+.ayzeo-wrap .ayzeo-kpi__foot .ayzeo-skeleton--text {
+	width: 70%;
+	margin: 2px 0;
+}
+
+.ayzeo-wrap .ayzeo-kpi--sentiment .ayzeo-sentiment {
+	margin-top: var(--ayzeo-space-2);
+}
+
+/* ---------- Trend, competitors, prompts ---------- */
+
+.ayzeo-wrap .ayzeo-geo__grid {
+	margin-top: var(--ayzeo-space-4);
+}
+
+.ayzeo-wrap .ayzeo-geo__basis {
+	margin: 0 0 var(--ayzeo-space-3);
+}
+
+.ayzeo-wrap .ayzeo-geo__prompts {
+	margin-top: var(--ayzeo-space-4);
+}
+
+.ayzeo-wrap .ayzeo-chart {
+	position: relative;
+	height: 288px;
+}
+
+.ayzeo-wrap .ayzeo-chart canvas {
+	display: block;
+}
+
+.ayzeo-wrap .ayzeo-legend {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: var(--ayzeo-space-2);
+	margin-top: var(--ayzeo-space-3);
+}
+
+.ayzeo-wrap .ayzeo-geo__table-wrap {
+	max-height: none;
+}
+
+.ayzeo-wrap .ayzeo-geo__table th,
+.ayzeo-wrap .ayzeo-geo__table td {
+	white-space: nowrap;
+}
+
+.ayzeo-wrap .ayzeo-geo__table th:nth-child(2),
+.ayzeo-wrap .ayzeo-geo__table td:nth-child(2) {
+	width: 40%;
+	white-space: normal;
+}
+
+.ayzeo-wrap .ayzeo-geo__table td {
+	vertical-align: middle;
+}
+
+.ayzeo-wrap .ayzeo-geo__table .ayzeo-sentiment {
+	min-width: 72px;
+}
+
+.ayzeo-wrap .ayzeo-brand {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--ayzeo-space-2);
+	min-width: 0;
+	max-width: 100%;
+}
+
+.ayzeo-wrap .ayzeo-brand__icon,
+.ayzeo-wrap .ayzeo-brand__letter {
+	width: 18px;
+	height: 18px;
+	border-radius: 4px;
+	flex: 0 0 auto;
+}
+
+.ayzeo-wrap .ayzeo-brand__icon {
+	object-fit: contain;
+	background: var(--app-glass-bg);
+}
+
+.ayzeo-wrap .ayzeo-brand__letter {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 10px;
+	font-weight: 700;
+	background: var(--app-accent-bg);
+	color: var(--app-accent);
+}
+
+.ayzeo-wrap .ayzeo-brand__text {
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+}
+
+.ayzeo-wrap .ayzeo-brand__name {
+	font-weight: 600;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	max-width: 220px;
+}
+
+.ayzeo-wrap .ayzeo-brand__domain {
+	font-size: 11px;
+	font-weight: 400;
+	color: var(--app-text-secondary);
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	max-width: 220px;
+}
+
+.ayzeo-wrap .ayzeo-geo__prompt-list .ayzeo-list__title {
+	font-weight: 500;
+}
+
+.ayzeo-wrap .ayzeo-geo__prompt-list .ayzeo-list__actions {
+	flex-wrap: wrap;
+	justify-content: flex-end;
+}
+
+/* ---------- Dashboard widget rows (the row frame comes from the shared widget CSS) ---------- */
+
+.ayzeo-wrap .ayzeo-widget__meta {
+	color: var(--app-text-secondary);
+	font-size: 12px;
+}
+
+.ayzeo-wrap .ayzeo-widget__kpi-value {
+	font-weight: 700;
+	font-variant-numeric: tabular-nums;
+}
+
+.ayzeo-wrap .ayzeo-widget__kpi-value.is-empty {
+	font-weight: 500;
+	color: var(--app-text-secondary);
+}
+
+.ayzeo-wrap .ayzeo-widget__skeleton {
+	display: inline-block;
+	width: 48px;
+	margin: 0;
+}
+
+.ayzeo-wrap .ayzeo-widget__kpi-delta {
+	display: inline-flex;
+	align-items: center;
+	padding: 1px 6px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 600;
+	background: var(--app-glass-bg);
+	color: var(--app-text-secondary);
+}
+
+.ayzeo-wrap .ayzeo-widget__kpi-delta--good {
+	background: var(--ayzeo-status-good-bg);
+	color: var(--ayzeo-status-good);
+}
+
+.ayzeo-wrap .ayzeo-widget__kpi-delta--bad {
+	background: var(--ayzeo-status-bad-bg);
+	color: var(--ayzeo-status-bad);
+}
+
+/* ---------- chart-defaults.js compatibility (pill legend, sentiment bar) ---------- */
+
+.ayzeo-wrap .ayzeo-legend .legend-item {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--ayzeo-space-2);
+	padding: 5px 12px;
+	border-radius: var(--ayzeo-radius-sm);
+	border: 1px solid var(--app-border);
+	background: var(--app-glass-bg);
+	color: var(--app-text-secondary);
+	font-size: 12px;
+	cursor: pointer;
+	transition: background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+	max-width: 100%;
+}
+
+.ayzeo-wrap .ayzeo-legend .legend-item:hover {
+	box-shadow: var(--ayzeo-shadow);
+}
+
+.ayzeo-wrap .ayzeo-legend .legend-item.bg-primary-50 {
+	background: var(--app-accent-bg);
+	border-color: var(--app-accent-light);
+}
+
+.ayzeo-wrap .ayzeo-legend .legend-item.opacity-50 {
+	opacity: 0.5;
+}
+
+.ayzeo-wrap .ayzeo-legend .legend-item .w-4,
+.ayzeo-wrap .ayzeo-legend .legend-item .w-3 {
+	display: inline-block;
+	height: 3px;
+	border-radius: 2px;
+	flex: 0 0 auto;
+}
+
+.ayzeo-wrap .ayzeo-legend .legend-item .w-4 {
+	width: 16px;
+}
+
+.ayzeo-wrap .ayzeo-legend .legend-item .w-3 {
+	width: 12px;
+}
+
+.ayzeo-wrap .ayzeo-legend .legend-item span {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	max-width: 160px;
+}
+
+.ayzeo-wrap .ayzeo-legend .legend-item .text-sm {
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.ayzeo-wrap .ayzeo-legend .legend-item .text-xs {
+	font-size: 11px;
+}
+
+.ayzeo-wrap .ayzeo-legend .legend-item .text-primary-700 {
+	color: var(--app-accent);
+	font-weight: 600;
+}
+
+.ayzeo-wrap .ayzeo-legend .legend-item .text-slate-600 {
+	color: var(--app-text);
+}
+
+.ayzeo-wrap .ayzeo-legend .legend-item .line-through {
+	text-decoration: line-through;
+	color: var(--app-text-secondary);
+}
+
+.ayzeo-wrap .ayzeo-sentiment .flex {
+	display: flex;
+	height: 6px;
+	width: 100%;
+	border-radius: 999px;
+	overflow: hidden;
+	background: var(--app-glass-bg);
+}
+
+.ayzeo-wrap .ayzeo-sentiment .flex > div {
+	height: 100%;
+}
+
+.ayzeo-wrap .ayzeo-sentiment .bg-emerald-500 {
+	background: var(--ayzeo-status-good);
+}
+
+.ayzeo-wrap .ayzeo-sentiment .bg-slate-300 {
+	background: var(--app-border);
+}
+
+.ayzeo-wrap .ayzeo-sentiment .bg-rose-400 {
+	background: var(--ayzeo-status-bad-light);
+}
