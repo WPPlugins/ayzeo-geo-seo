@@ -314,6 +314,7 @@ final class Report {
 			// evidence would contradict itself.
 			'recommendation' => in_array( $status, array( 'fail', 'warn' ), true ) ? $def['recommendation'] : '',
 			'description'    => in_array( $status, array( 'fail', 'warn' ), true ) ? $def['description'] : '',
+			'learn_more'     => in_array( $status, array( 'fail', 'warn' ), true ) && ! empty( $def['learn_more'] ) ? $def['learn_more'] : null,
 			'fix'            => $fix,
 			'platform'       => (bool) $is_platform,
 		);
@@ -564,6 +565,22 @@ final class Report {
 				}
 				/* translators: %s: reason */
 				return sprintf( __( 'No llms.txt (%s)', 'ayzeo-geo-seo' ), ! empty( $e['reason'] ) ? $e['reason'] : __( 'not found', 'ayzeo-geo-seo' ) );
+			case 'has_ai_instructions_page':
+				// Deliberate exception to the "every user-facing string is translatable" rule: the reason
+				// ('HTTP 404', 'marked noindex', ...) is the platform's own untranslated string, shown verbatim
+				// inside the translated sentence so the plugin report and the platform report read the same
+				// (AYZEO-1144 acceptance), exactly like the has_ai_llmstxt reason above.
+				$reason = ! empty( $e['details'] ) && is_string( $e['details'] ) ? $e['details'] : '';
+				if ( true === $value ) {
+					/* translators: %s: URL of the AI instructions page */
+					return sprintf( __( 'Found at %s', 'ayzeo-geo-seo' ), ! empty( $e['finalUrl'] ) ? (string) $e['finalUrl'] : ( isset( $e['candidateUrl'] ) ? (string) $e['candidateUrl'] : '' ) );
+				}
+				if ( null === $value ) {
+					/* translators: %s: reason the probe could not be measured */
+					return '' !== $reason ? sprintf( __( 'Could not be checked (%s)', 'ayzeo-geo-seo' ), $reason ) : __( 'Could not be checked.', 'ayzeo-geo-seo' );
+				}
+				/* translators: %s: reason */
+				return sprintf( __( 'No AI instructions page (%s)', 'ayzeo-geo-seo' ), '' !== $reason ? $reason : __( 'not found', 'ayzeo-geo-seo' ) );
 			case 'perf_rating':
 				return is_string( $value ) && '' !== $value ? $value : '';
 			default:

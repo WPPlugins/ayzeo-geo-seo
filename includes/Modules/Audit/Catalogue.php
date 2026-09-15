@@ -31,6 +31,11 @@ final class Catalogue {
 	const GROUP_AI         = 'ai';
 	const GROUP_TECHNICAL  = 'technical';
 
+	/**
+	 * Platform help article of the AI instructions page check (config/analysisChecks.js learnMore).
+	 */
+	const AI_INSTRUCTIONS_HELP_URL = 'https://ayzeo.com/help/seo-concepts/ai-instructions-page';
+
 	const SEVERITY_CRITICAL  = 'critical';
 	const SEVERITY_IMPORTANT = 'important';
 	const SEVERITY_MINOR     = 'minor';
@@ -65,6 +70,7 @@ final class Catalogue {
 		'has_no_broken_links',
 		'has_ai_llmstxt',
 		'ai_files',
+		'has_ai_instructions_page',
 	);
 
 	/**
@@ -104,7 +110,7 @@ final class Catalogue {
 	/**
 	 * All definitions keyed by check id.
 	 *
-	 * @return array id => array( label, group, severity, recommendation, description, fix, platform_only, site )
+	 * @return array id => array( label, group, severity, recommendation, description, fixes, site, platform_only, learn_more )
 	 */
 	public static function all() {
 		if ( null !== self::$cache ) {
@@ -143,6 +149,20 @@ final class Catalogue {
 		$d['has_ai_llmstxt']             = self::def( __( 'llms.txt Present', 'ayzeo-geo-seo' ), self::GROUP_AI, self::SEVERITY_IMPORTANT, __( 'Publish an llms.txt', 'ayzeo-geo-seo' ), __( 'Serve a plain-text llms.txt at the site root that summarises what the site offers and links the most useful pages.', 'ayzeo-geo-seo' ), array( 'apply_llms_txt', 'llms_txt_advice' ), true );
 		$d['ai_files']                   = self::def( __( 'AI Files Present', 'ayzeo-geo-seo' ), self::GROUP_AI, self::SEVERITY_IMPORTANT, __( 'Add AI Support Files', 'ayzeo-geo-seo' ), __( 'Create a valid llms.txt and address AI crawlers in robots.txt so assistants know how to read the site.', 'ayzeo-geo-seo' ), array( 'apply_llms_txt', 'llms_txt_advice' ), true );
 		$d['is_llmstxt_valid']           = self::def( __( 'llms.txt Valid', 'ayzeo-geo-seo' ), self::GROUP_AI, self::SEVERITY_IMPORTANT, __( 'Improve the llms.txt', 'ayzeo-geo-seo' ), __( 'Ayzeo found the llms.txt but it does not follow the format: a title line, a short summary and grouped links with descriptions.', 'ayzeo-geo-seo' ), array( 'apply_llms_txt' ), true, true );
+		$d['has_ai_instructions_page']   = self::def(
+			__( 'AI Instructions Page', 'ayzeo-geo-seo' ),
+			self::GROUP_AI,
+			self::SEVERITY_IMPORTANT,
+			__( 'Publish an AI Instructions Page', 'ayzeo-geo-seo' ),
+			__( 'No public page states the brand facts an AI assistant needs: what the company does, who it is for, what it costs, and how to describe it. Publish one at /ai-instructions in short declarative sentences, keep it indexable, add it to the sitemap and link it from the footer and from llms.txt.', 'ayzeo-geo-seo' ),
+			array( 'ai_instructions_advice' ),
+			true,
+			false,
+			array(
+				'label' => __( 'AI instructions pages explained', 'ayzeo-geo-seo' ),
+				'url'   => self::AI_INSTRUCTIONS_HELP_URL,
+			)
+		);
 		$d['has_ai_links']               = self::def( __( 'GEO Content Links', 'ayzeo-geo-seo' ), self::GROUP_AI, self::SEVERITY_CRITICAL, __( 'Add AI Citation Content', 'ayzeo-geo-seo' ), __( 'Ayzeo found no content written for AI citation. Create an answer-first page for the questions your customers ask.', 'ayzeo-geo-seo' ), array(), false, true );
 		$d['has_author_attribution']     = self::def( __( 'Author Attribution', 'ayzeo-geo-seo' ), self::GROUP_AI, self::SEVERITY_IMPORTANT, __( 'Add Author Attribution', 'ayzeo-geo-seo' ), __( 'Add a visible byline and Person schema with the author so AI systems can judge who stands behind the content.', 'ayzeo-geo-seo' ), array( 'structured_data_fallback', 'author_advice' ) );
 		$d['has_content_freshness']      = self::def( __( 'Content Freshness', 'ayzeo-geo-seo' ), self::GROUP_AI, self::SEVERITY_IMPORTANT, __( 'Update Content Dates', 'ayzeo-geo-seo' ), __( 'The page carries no modified date from the last 180 days. Update the content and expose dateModified in JSON-LD or a time element.', 'ayzeo-geo-seo' ), array( 'structured_data_fallback', 'freshness_advice' ) );
@@ -332,9 +352,10 @@ final class Catalogue {
 	 * @param string[] $fixes          Fix ids in priority order.
 	 * @param bool     $site           Site-level check.
 	 * @param bool     $platform_only  Only the platform computes it.
+	 * @param array    $learn_more     Optional array( label, url ) of the platform help article.
 	 * @return array
 	 */
-	private static function def( $label, $group, $severity, $recommendation, $description, array $fixes, $site = false, $platform_only = false ) {
+	private static function def( $label, $group, $severity, $recommendation, $description, array $fixes, $site = false, $platform_only = false, $learn_more = null ) {
 		return array(
 			'label'          => $label,
 			'group'          => $group,
@@ -344,6 +365,7 @@ final class Catalogue {
 			'fixes'          => $fixes,
 			'site'           => (bool) $site,
 			'platform_only'  => (bool) $platform_only,
+			'learn_more'     => is_array( $learn_more ) && ! empty( $learn_more['url'] ) && ! empty( $learn_more['label'] ) ? $learn_more : null,
 		);
 	}
 }

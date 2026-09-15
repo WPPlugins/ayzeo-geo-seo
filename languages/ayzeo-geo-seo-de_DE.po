@@ -3,7 +3,7 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ayzeo GEO + SEO 1.2.0\n"
+"Project-Id-Version: Ayzeo GEO + SEO 1.2.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ayzeo-wordpress-plugin\n"
 "Last-Translator: Ayzeo <support@ayzeo.com>\n"
 "Language-Team: Deutsch <de@li.org>\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "POT-Creation-Date: 2026-09-07T06:22:26+00:00\n"
-"PO-Revision-Date: 2026-09-07 09:00+0000\n"
+"PO-Revision-Date: 2026-09-15 12:00+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: ayzeo-geo-seo\n"
 
@@ -2920,8 +2920,8 @@ msgid "Site checks"
 msgstr "Website-Prüfungen"
 
 #: includes/Modules/Audit/views/audit-screen.php:241
-msgid "robots.txt, sitemap, llms.txt, https, security headers and redirects are checked once per run."
-msgstr "robots.txt, Sitemap, llms.txt, https, Security-Header und Weiterleitungen werden einmal pro Lauf geprüft."
+msgid "robots.txt, sitemap, llms.txt, the AI instructions page, https, security headers and redirects are checked once per run."
+msgstr "robots.txt, Sitemap, llms.txt, die KI-Anweisungsseite, https, Security-Header und Weiterleitungen werden einmal pro Lauf geprüft."
 
 #: includes/Modules/Audit/views/audit-screen.php:273
 msgid "Audit settings"
@@ -5204,3 +5204,52 @@ msgstr "Kopieren fehlgeschlagen. Markieren Sie den Text und kopieren Sie ihn man
 #: assets/js/shared/ui.js:454
 msgid "Something went wrong."
 msgstr "Es ist ein Fehler aufgetreten."
+
+#: includes/Modules/Audit/Catalogue.php:153
+msgid "AI Instructions Page"
+msgstr "KI-Anweisungsseite"
+
+#: includes/Modules/Audit/Catalogue.php:156
+msgid "Publish an AI Instructions Page"
+msgstr "Eine KI-Anweisungsseite veröffentlichen"
+
+#: includes/Modules/Audit/Catalogue.php:157
+msgid "No public page states the brand facts an AI assistant needs: what the company does, who it is for, what it costs, and how to describe it. Publish one at /ai-instructions in short declarative sentences, keep it indexable, add it to the sitemap and link it from the footer and from llms.txt."
+msgstr "Keine öffentliche Seite nennt die Markenfakten, die ein KI-Assistent braucht: was das Unternehmen tut, für wen es gedacht ist, was es kostet und wie es beschrieben werden soll. Veröffentlichen Sie eine solche Seite unter /ai-instructions in kurzen, klaren Aussagesätzen, halten Sie sie indexierbar, nehmen Sie sie in die Sitemap auf und verlinken Sie sie aus dem Footer und aus der llms.txt."
+
+#: includes/Modules/Audit/Catalogue.php:162
+#: includes/Modules/Fixes/Registry.php:359
+msgid "AI instructions pages explained"
+msgstr "KI-Anweisungsseiten erklärt"
+
+#: includes/Modules/Audit/Report.php:521
+#: includes/Modules/Audit/Report.php:576
+#, php-format
+msgid "Found at %s"
+msgstr "Gefunden unter %s"
+
+#: includes/Modules/Audit/Report.php:580
+#, php-format
+msgid "Could not be checked (%s)"
+msgstr "Konnte nicht geprüft werden (%s)"
+
+#: includes/Modules/Audit/Report.php:580
+msgid "Could not be checked."
+msgstr "Konnte nicht geprüft werden."
+
+#: includes/Modules/Audit/Report.php:583
+#, php-format
+msgid "No AI instructions page (%s)"
+msgstr "Keine KI-Anweisungsseite (%s)"
+
+#: includes/Modules/Fixes/Registry.php:355
+msgid "Publish an AI instructions page at /ai-instructions."
+msgstr "Veröffentlichen Sie eine KI-Anweisungsseite unter /ai-instructions."
+
+#: includes/Modules/Fixes/Registry.php:356
+msgid "Create a page with the slug ai-instructions that states in short declarative sentences what the company does, who it is for, what it costs and how it should be described. Keep it public and indexable (no noindex, not blocked in robots.txt), add it to the sitemap and link it from the footer and from llms.txt. When Ayzeo is connected, a deep scan of the home page drafts the page for you; fill in every bracketed placeholder before publishing."
+msgstr "Erstellen Sie eine Seite mit dem Slug ai-instructions, die in kurzen, klaren Aussagesätzen beschreibt, was das Unternehmen tut, für wen es gedacht ist, was es kostet und wie es beschrieben werden soll. Halten Sie die Seite öffentlich und indexierbar (kein noindex, nicht in der robots.txt gesperrt), nehmen Sie sie in die Sitemap auf und verlinken Sie sie aus dem Footer und aus der llms.txt. Wenn Ayzeo verbunden ist, entwirft ein Tiefen-Scan der Startseite die Seite für Sie; füllen Sie vor der Veröffentlichung jeden Platzhalter in eckigen Klammern aus."
+
+#: includes/Modules/Fixes/Registry.php:358
+msgid "Add a page"
+msgstr "Seite hinzufügen"

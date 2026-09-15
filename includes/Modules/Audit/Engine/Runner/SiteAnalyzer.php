@@ -10,6 +10,7 @@ declare( strict_types=1 );
 namespace Ayzeo\WP\Modules\Audit\Engine\Runner;
 
 use Ayzeo\WP\Modules\Audit\Engine\Rules;
+use Ayzeo\WP\Modules\Audit\Engine\SiteChecks\AiInstructionsPageCheck;
 use Ayzeo\WP\Modules\Audit\Engine\SiteChecks\BrokenLinksCheck;
 use Ayzeo\WP\Modules\Audit\Engine\SiteChecks\CleanRedirectsCheck;
 use Ayzeo\WP\Modules\Audit\Engine\SiteChecks\HttpsEnforcedCheck;
@@ -54,6 +55,7 @@ final class SiteAnalyzer {
 	 *     @type int|null    $linkTotal      Total internal link candidates (evidence only).
 	 *     @type array|null  $llmsTxt        { statusCode, body } of GET https://host/llms.txt.
 	 *     @type bool|null   $llmsTxtValid   Platform is_llmstxt_valid verdict when known (sets ai_files).
+	 *     @type array|null  $aiInstructionsPage AiInstructionsPageCheck probe (SiteContext::ai_instructions_page()).
 	 * }
 	 * @return SiteResult
 	 */
@@ -69,20 +71,22 @@ final class SiteAnalyzer {
 		$redir   = CleanRedirectsCheck::evaluate( $get( 'redirects' ), $this->rules );
 		$links   = BrokenLinksCheck::evaluate( $get( 'linkStatuses' ), $this->rules, $get( 'linkTotal' ) );
 		$llms    = LlmsTxtCheck::evaluate( $get( 'llmsTxt' ), is_bool( $get( 'llmsTxtValid' ) ) ? $get( 'llmsTxtValid' ) : null );
+		$aiPage  = AiInstructionsPageCheck::evaluate( $get( 'aiInstructionsPage' ), $robots['robots'] );
 
-		$checks                    = array_merge( $robots['checks'], $sitemap['checks'], $https['checks'], $headers['checks'], $redir['checks'], $links['checks'], $llms['checks'] );
+		$checks                    = array_merge( $robots['checks'], $sitemap['checks'], $https['checks'], $headers['checks'], $redir['checks'], $links['checks'], $llms['checks'], $aiPage['checks'] );
 		$evidence                  = array_merge(
 			$robots['evidence'],
 			$sitemap['evidence'],
 			array(
-				'https_enforced'       => $https['evidence'],
-				'has_security_headers' => $headers['evidence'],
-				'has_clean_redirects'  => $redir['evidence'],
-				'has_no_broken_links'  => $links['evidence'],
-				'has_ai_llmstxt'       => $llms['evidence'],
+				'https_enforced'           => $https['evidence'],
+				'has_security_headers'     => $headers['evidence'],
+				'has_clean_redirects'      => $redir['evidence'],
+				'has_no_broken_links'      => $links['evidence'],
+				'has_ai_llmstxt'           => $llms['evidence'],
+				'has_ai_instructions_page' => $aiPage['evidence'],
 			)
 		);
-		$details                   = array_merge( $robots['details'], $sitemap['details'], $https['details'], $headers['details'], $redir['details'], $links['details'], $llms['details'] );
+		$details                   = array_merge( $robots['details'], $sitemap['details'], $https['details'], $headers['details'], $redir['details'], $links['details'], $llms['details'], $aiPage['details'] );
 		$details['llmsTxtContent'] = $llms['content'];
 
 		return new SiteResult( $checks, $evidence, $details, $robots['analysis'] );

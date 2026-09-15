@@ -22,7 +22,7 @@ final class RobotsCheck {
 	 *
 	 * @param string|null $robotsContent Raw robots.txt ('' when the site has none); null = not fetched.
 	 * @param Rules       $rules         Rules.
-	 * @return array { checks: array, evidence: array, details: array, analysis: array|null }
+	 * @return array { checks: array, evidence: array, details: array, analysis: array|null, robots: RobotsTxt|null }
 	 */
 	public static function evaluate( $robotsContent, Rules $rules ): array {
 		if ( ! is_string( $robotsContent ) ) {
@@ -35,6 +35,7 @@ final class RobotsCheck {
 				'evidence' => array(),
 				'details'  => array( 'robots' => null ),
 				'analysis' => null,
+				'robots'   => null,
 			);
 		}
 		$robots   = new RobotsTxt( $robotsContent, $rules );
@@ -76,6 +77,8 @@ final class RobotsCheck {
 				'aiBotDeclarations' => $decl,
 			),
 			'analysis' => $analysis,
+			// The parsed file, so path-level checks (AiInstructionsPageCheck) do not parse it a second time.
+			'robots'   => $robots,
 		);
 	}
 }

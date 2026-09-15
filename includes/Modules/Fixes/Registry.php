@@ -8,6 +8,7 @@
 namespace Ayzeo\WP\Modules\Fixes;
 
 use Ayzeo\WP\Admin\Menu;
+use Ayzeo\WP\Modules\Audit\Catalogue;
 use Ayzeo\WP\Modules\Audit\PlatformResults;
 use Ayzeo\WP\Modules\Fixes\Connected\ApplyLlmsTxt;
 use Ayzeo\WP\Modules\Fixes\Connected\ApplySuggestedJsonLd;
@@ -344,6 +345,19 @@ final class Registry {
 						'summary' => __( 'Serve an llms.txt at the site root.', 'ayzeo-geo-seo' ),
 						'advice'  => __( 'Write the file under Indexing and Crawlers, llms.txt: a title line, a short summary of what the site offers and grouped links with one-line descriptions. When Ayzeo is connected, a deep scan of the home page generates a draft.', 'ayzeo-geo-seo' ),
 						'links'   => array( __( 'llms.txt editor', 'ayzeo-geo-seo' ) => $indexing( 'llms' ) ),
+					);
+				},
+			),
+			'ai_instructions_advice'  => array(
+				'checks'  => array( 'has_ai_instructions_page' ),
+				'builder' => static function () {
+					return array(
+						'summary' => __( 'Publish an AI instructions page at /ai-instructions.', 'ayzeo-geo-seo' ),
+						'advice'  => __( 'Create a page with the slug ai-instructions that states in short declarative sentences what the company does, who it is for, what it costs and how it should be described. Keep it public and indexable (no noindex, not blocked in robots.txt), add it to the sitemap and link it from the footer and from llms.txt. When Ayzeo is connected, a deep scan of the home page drafts the page for you; fill in every bracketed placeholder before publishing.', 'ayzeo-geo-seo' ),
+						'links'   => array(
+							__( 'Add a page', 'ayzeo-geo-seo' )                       => admin_url( 'post-new.php?post_type=page' ),
+							__( 'AI instructions pages explained', 'ayzeo-geo-seo' ) => Catalogue::AI_INSTRUCTIONS_HELP_URL,
+						),
 					);
 				},
 			),

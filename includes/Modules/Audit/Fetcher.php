@@ -62,7 +62,7 @@ final class Fetcher {
 	 *
 	 * @param string $url  URL.
 	 * @param array  $args Overrides: timeout, redirection, method.
-	 * @return array status (int), final_url, headers (lowercase name => value), body, error (string), duration_ms, is_html
+	 * @return array status (int), final_url, headers (lowercase name => value), headers_multi (lowercase name => string[]), body, error (string), duration_ms, is_html
 	 */
 	public function fetch( $url, array $args = array() ) {
 		$started = microtime( true );
@@ -324,24 +324,33 @@ final class Fetcher {
 		$elapsed = (int) round( ( microtime( true ) - $started ) * 1000 );
 		if ( is_wp_error( $response ) ) {
 			return array(
-				'status'      => 0,
-				'final_url'   => $url,
-				'headers'     => array(),
-				'body'        => '',
-				'error'       => $response->get_error_message(),
-				'duration_ms' => $elapsed,
-				'is_html'     => false,
-				'truncated'   => false,
-				'too_large'   => false,
+				'status'        => 0,
+				'final_url'     => $url,
+				'headers'       => array(),
+				'headers_multi' => array(),
+				'body'          => '',
+				'error'         => $response->get_error_message(),
+				'duration_ms'   => $elapsed,
+				'is_html'       => false,
+				'truncated'     => false,
+				'too_large'     => false,
 			);
 		}
 		$headers = array();
+		$multi   = array();
 		$raw     = wp_remote_retrieve_headers( $response );
 		if ( is_object( $raw ) && method_exists( $raw, 'getAll' ) ) {
+			// Core's WP_HTTP_Requests_Response::get_headers() hands back a
+			// WpOrg\Requests\Utility\CaseInsensitiveDictionary (legacy Requests_Utility_CaseInsensitiveDictionary):
+			// a single header is a string, a repeated one an array of its values. getAll() returns that map;
+			// the loop below keeps both shapes (string or list) as a list in headers_multi.
 			$raw = $raw->getAll();
 		}
 		foreach ( (array) $raw as $name => $value ) {
-			$headers[ strtolower( (string) $name ) ] = is_array( $value ) ? implode( ', ', array_map( 'strval', $value ) ) : (string) $value;
+			$key             = strtolower( (string) $name );
+			$values          = array_map( 'strval', is_array( $value ) ? array_values( $value ) : array( $value ) );
+			$headers[ $key ] = implode( ', ', $values );
+			$multi[ $key ]   = $values;
 		}
 		$final = $url;
 		if ( isset( $response['http_response'] ) && is_object( $response['http_response'] ) && method_exists( $response['http_response'], 'get_response_object' ) ) {
@@ -362,15 +371,16 @@ final class Fetcher {
 		}
 		$length = isset( $headers['content-length'] ) && is_numeric( $headers['content-length'] ) ? (int) $headers['content-length'] : 0;
 		return array(
-			'status'      => (int) wp_remote_retrieve_response_code( $response ),
-			'final_url'   => $final,
-			'headers'     => $headers,
-			'body'        => $body,
-			'error'       => '',
-			'duration_ms' => $elapsed,
-			'is_html'     => $is_html,
-			'truncated'   => $truncated,
-			'too_large'   => $length > self::MAX_BODY_BYTES,
+			'status'        => (int) wp_remote_retrieve_response_code( $response ),
+			'final_url'     => $final,
+			'headers'       => $headers,
+			'headers_multi' => $multi,
+			'body'          => $body,
+			'error'         => '',
+			'duration_ms'   => $elapsed,
+			'is_html'       => $is_html,
+			'truncated'     => $truncated,
+			'too_large'     => $length > self::MAX_BODY_BYTES,
 		);
 	}
 }

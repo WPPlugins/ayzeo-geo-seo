@@ -134,6 +134,9 @@ $chip_for = static function ( $severity ) {
 							<?php if ( '' !== $item['recommendation'] && 'na' !== $item['status'] ) : ?>
 								<div class="ayzeo-check__evidence ayzeo-audit-recommendation"><strong><?php echo esc_html( $item['recommendation'] ); ?></strong> <?php echo esc_html( $item['description'] ); ?></div>
 							<?php endif; ?>
+							<?php if ( ! empty( $item['learn_more'] ) ) : ?>
+								<div class="ayzeo-check__evidence"><a class="ayzeo-link ayzeo-link--external" href="<?php echo esc_url( $item['learn_more']['url'] ); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html( $item['learn_more']['label'] ); ?> <?php Icons::render( 'external' ); ?></a></div>
+							<?php endif; ?>
 						</div>
 						<?php if ( ! empty( $item['fix'] ) ) : ?>
 							<div class="ayzeo-check__action">

@@ -107,7 +107,7 @@ final class Rules {
 	}
 
 	/**
-	 * Built-in defaults: the values in the platform code as of 2026-09-06.
+	 * Built-in defaults: the values in the platform code as of 2026-09-14 (AYZEO-1133 metric table).
 	 *
 	 * @return array
 	 */
@@ -116,22 +116,28 @@ final class Rules {
 			'version'               => 'builtin',
 			'generatedAt'           => null,
 			'thresholds'            => array(
-				'titleMin'                  => 30,
-				'titleMax'                  => 60,
-				'descriptionMax'            => 160,
-				'altCoverageMinPercent'     => 80,
-				'freshnessDays'             => 180,
-				'securityHeadersMin'        => 4,
-				'securityHeadersTotal'      => 6,
-				'maxRedirectHops'           => 2,
-				'brokenLinksMax'            => 0,
-				'productSchemaMinPercent'   => 75,
-				'aiCrawlerMajorsBlockedMax' => 1,
-				'explicitPolicyMinKeyBots'  => 3,
-				'sitemapFreshnessDays'      => 180,
-				'maxBrokenLinkCandidates'   => 50,
-				'mixedContentMaxUrls'       => 20,
-				'productCompletenessChecks' => 8,
+				'titleMin'                   => 30,
+				'titleMax'                   => 60,
+				'descriptionMax'             => 160,
+				'altCoverageMinPercent'      => 80,
+				'freshnessDays'              => 180,
+				'securityHeadersMin'         => 4,
+				'securityHeadersTotal'       => 6,
+				'maxRedirectHops'            => 2,
+				'brokenLinksMax'             => 0,
+				'productSchemaMinPercent'    => 75,
+				'aiCrawlerMajorsBlockedMax'  => 1,
+				'explicitPolicyMinKeyBots'   => 3,
+				'sitemapFreshnessDays'       => 180,
+				// Platform-only: the cross-host sitemap ownership rule (a robots-declared sitemap on
+				// another host is accepted when enough of its <loc> entries are on the analyzed
+				// domain). The local audit never fetches an off-domain sitemap (SitemapCheck), so
+				// these two thresholds are carried for rulebook completeness and read by nothing.
+				'sitemapOwnDomainLocPercent' => 80,
+				'sitemapMaxSampledLocs'      => 200,
+				'maxBrokenLinkCandidates'    => 50,
+				'mixedContentMaxUrls'        => 20,
+				'productCompletenessChecks'  => 8,
 			),
 			'partialCredit'         => 0.7,
 			'scoring'               => array(
@@ -196,6 +202,12 @@ final class Rules {
 				array(
 					'field'        => 'has_valid_heading_hierarchy',
 					'weight'       => 10,
+					'tier'         => 'medium',
+					'advancedOnly' => true,
+				),
+				array(
+					'field'        => 'has_ai_instructions_page',
+					'weight'       => 5,
 					'tier'         => 'medium',
 					'advancedOnly' => true,
 				),

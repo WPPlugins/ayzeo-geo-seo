@@ -3,7 +3,7 @@
 Tested up to: 7.1
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 
 WordPress plugin for Ayzeo GEO + SEO. Analyze SEO and AI readiness, run AI visibility queries, and generate optimized content pages.
@@ -14,7 +14,7 @@ The plugin has two halves. Everything in the first half runs on your own server 
 
 ### Without an account
 
-- **Site Audit**: a local, algorithmic scan of your most important pages with the Ayzeo rulebook (titles and meta descriptions, headings, canonical tags, structured data, Open Graph, author attribution, freshness, image alt coverage, mixed content, render blocking) plus site checks (robots.txt, AI crawler access, sitemaps, HTTPS, security headers, redirects). No AI service is called.
+- **Site Audit**: a local, algorithmic scan of your most important pages with the Ayzeo rulebook (titles and meta descriptions, headings, canonical tags, structured data, Open Graph, author attribution, freshness, image alt coverage, mixed content, render blocking) plus site checks (robots.txt, AI crawler access, sitemaps, llms.txt, the AI instructions page, HTTPS, security headers, redirects). No AI service is called.
 - **One click fixes**: JSON-LD from your own content, meta description and Open Graph fallbacks when no SEO plugin provides them, and an alt text helper. Fixes are previewed and revertible.
 - **IndexNow**: automatic submission of new, updated, unpublished and deleted URLs to Bing and the other IndexNow engines, with key file handling, a background queue with retries, a submission log and coexistence detection for Yoast, Rank Math, AIOSEO, SEOPress and the Microsoft IndexNow plugin.
 - **AI crawler policy**: an explicit robots.txt policy for the 18 AI crawlers Ayzeo tracks, or a paste block when a physical robots.txt exists.
@@ -160,6 +160,10 @@ bash zip-plugin.sh               # build the distributable zip
 The plugin is organised in modules (`includes/Modules/*`) on top of a small foundation (`includes/Plugin.php`, `includes/Admin`, `includes/Api`). `CLAUDE.md` documents the module and screen contracts.
 
 ## Changelog
+
+### Version 1.2.1
+- Site Audit: new site check for a public, indexable AI instructions page (`/ai-instructions`, or a published page with that slug) with the same rule, reason texts and weight (5) as the Ayzeo platform, plus a fix card that explains how to publish one.
+- Site Audit: robots.txt path rules are matched with a linear-time pattern walk, so a Disallow line with many wildcards can no longer stall a scan.
 
 ### Version 1.2.0
 - New foundation: namespaced, module based architecture (`Ayzeo\WP`), one API client with caching, error mapping and a request budget, admin screens Overview, Site Audit, Indexing and Crawlers, AI Content, Settings and Help.

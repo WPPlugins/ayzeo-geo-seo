@@ -609,7 +609,17 @@ final class RobotsTxt {
 	}
 
 	/**
-	 * Match a robots.txt path pattern against a path.
+	 * Match a robots.txt path pattern against a path (both already lowercased).
+	 *
+	 * "*" matches any run of characters, a trailing "$" pins the end of the path,
+	 * everything else is literal, and an unanchored pattern matches a prefix.
+	 *
+	 * A glob walk with one backtrack point (O(pattern x path)), never a regex
+	 * built from the rule: turning "*" into ".*" gives "^/a.*a.*a.*z", and the
+	 * scanned site controls both the Disallow line and, through its own redirect,
+	 * the path. Eight stars against a 60 character path backtracked for 32 s per
+	 * call on the platform (AYZEO-1133). Port of robotsPatternMatches in
+	 * utils/robotsChecker.js.
 	 *
 	 * @param string $pattern Pattern (may contain "*" and a trailing "$").
 	 * @param string $path    Path.
@@ -617,10 +627,32 @@ final class RobotsTxt {
 	 */
 	private static function patternMatches( string $pattern, string $path ): bool {
 		$anchored = Str::endsWith( $pattern, '$' );
-		if ( $anchored ) {
-			$pattern = substr( $pattern, 0, -1 );
+		$pattern  = $anchored ? (string) substr( $pattern, 0, -1 ) : $pattern . '*';
+		$plen     = strlen( $pattern );
+		$slen     = strlen( $path );
+		$p        = 0;
+		$s        = 0;
+		$star_p   = -1;
+		$star_s   = -1;
+		while ( $s < $slen ) {
+			if ( $p < $plen && '*' === $pattern[ $p ] ) {
+				$star_p = $p;
+				$star_s = $s;
+				++$p;
+			} elseif ( $p < $plen && $pattern[ $p ] === $path[ $s ] ) {
+				++$p;
+				++$s;
+			} elseif ( -1 !== $star_p ) {
+				++$star_s;
+				$s = $star_s;
+				$p = $star_p + 1;
+			} else {
+				return false;
+			}
 		}
-		$regex = '#^' . str_replace( '\*', '.*', preg_quote( $pattern, '#' ) ) . ( $anchored ? '$' : '' ) . '#';
-		return 1 === preg_match( $regex, $path );
+		while ( $p < $plen && '*' === $pattern[ $p ] ) {
+			++$p;
+		}
+		return $p === $plen;
 	}
 }

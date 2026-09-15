@@ -4,7 +4,7 @@ Tags: ai visibility, answer engine optimization, generative engine optimization,
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -18,7 +18,7 @@ Everything in this section works without an Ayzeo account, on your own server, w
 
 **Site Audit, run locally**
 
-Ayzeo picks your most important pages, fetches each one the way a crawler sees it, and checks them with the same rulebook the Ayzeo platform uses: titles and meta descriptions, heading structure, canonical tags, structured data validity, Open Graph, author attribution, content freshness, image alt coverage, mixed content and render blocking. Site level checks cover robots.txt, AI crawler access, sitemaps, HTTPS, security headers and redirects. Every check is a plain algorithm running in PHP on your server. No page content is sent anywhere and no AI model is called.
+Ayzeo picks your most important pages, fetches each one the way a crawler sees it, and checks them with the same rulebook the Ayzeo platform uses: titles and meta descriptions, heading structure, canonical tags, structured data validity, Open Graph, author attribution, content freshness, image alt coverage, mixed content and render blocking. Site level checks cover robots.txt, AI crawler access, sitemaps, llms.txt, the AI instructions page, HTTPS, security headers and redirects. Every check is a plain algorithm running in PHP on your server. No page content is sent anywhere and no AI model is called.
 
 **One click fixes**
 
@@ -111,6 +111,10 @@ Used only after you switch IndexNow on. The plugin sends the URLs you publish, u
 
 == Changelog ==
 
+= 1.2.1 =
+* New: the Site Audit checks for a public, indexable AI instructions page (/ai-instructions, or a published page with that slug) with the same rule and weight as the Ayzeo platform, and explains how to publish one.
+* Fixed: a robots.txt Disallow line with many wildcards could stall the Site Audit.
+
 = 1.2.0 =
 * New: Site Audit. A local, fully algorithmic scan of your most important pages using the Ayzeo rulebook, with per page scores, evidence and recommendations. No account and no AI service required.
 * New: one click fixes for structured data, meta descriptions, Open Graph tags and image alt text, each previewed before it is applied and revertible.
@@ -136,6 +140,9 @@ Used only after you switch IndexNow on. The plugin sends the URLs you publish, u
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.2.1 =
+Adds the AI instructions page check to the Site Audit, with the same rule and score weight as the Ayzeo platform.
 
 = 1.2.0 =
 Adds a local Site Audit, one click fixes, automatic IndexNow submission to Bing, an AI crawler robots.txt policy and a GEO dashboard for Pro projects. The audit and the indexing tools work without an Ayzeo account.

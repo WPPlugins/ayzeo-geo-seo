@@ -238,7 +238,7 @@ $icon_for = static function ( $status ) {
 					<?php endif; ?>
 				</div>
 				<?php if ( empty( $data['site_items'] ) ) : ?>
-					<p class="ayzeo-text-muted"><?php esc_html_e( 'robots.txt, sitemap, llms.txt, https, security headers and redirects are checked once per run.', 'ayzeo-geo-seo' ); ?></p>
+					<p class="ayzeo-text-muted"><?php esc_html_e( 'robots.txt, sitemap, llms.txt, the AI instructions page, https, security headers and redirects are checked once per run.', 'ayzeo-geo-seo' ); ?></p>
 				<?php else : ?>
 					<div class="ayzeo-checklist">
 						<?php foreach ( $data['site_items'] as $item ) : ?>
@@ -255,6 +255,9 @@ $icon_for = static function ( $status ) {
 									<?php endif; ?>
 									<?php if ( '' !== $item['description'] ) : ?>
 										<div class="ayzeo-check__evidence ayzeo-audit-recommendation"><strong><?php echo esc_html( $item['recommendation'] ); ?></strong> <?php echo esc_html( $item['description'] ); ?></div>
+									<?php endif; ?>
+									<?php if ( ! empty( $item['learn_more'] ) ) : ?>
+										<div class="ayzeo-check__evidence"><a class="ayzeo-link ayzeo-link--external" href="<?php echo esc_url( $item['learn_more']['url'] ); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html( $item['learn_more']['label'] ); ?> <?php Icons::render( 'external' ); ?></a></div>
 									<?php endif; ?>
 								</div>
 								<?php if ( ! empty( $item['fix'] ) ) : ?>
