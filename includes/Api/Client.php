@@ -421,21 +421,6 @@ final class Client {
 	}
 
 	/**
-	 * POST /ai-visibility/calculate-citations. Answers 202 with a job id.
-	 *
-	 * @return Response
-	 */
-	public function trigger_citation_calculation() {
-		$response = $this->request( 'POST', '/ai-visibility/calculate-citations', array() );
-		if ( $response->ok ) {
-			$this->cache->forget_prefix( 'summary' );
-			$this->cache->forget_prefix( 'history' );
-			$this->cache->forget_prefix( 'prompts' );
-		}
-		return $response;
-	}
-
-	/**
 	 * Runs a GET through the cache.
 	 *
 	 * @param string $key  Cache key.

@@ -4,7 +4,7 @@ Tags: ai visibility, answer engine optimization, generative engine optimization,
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.1
+Stable tag: 1.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -111,6 +111,9 @@ Used only after you switch IndexNow on. The plugin sends the URLs you publish, u
 
 == Changelog ==
 
+= 1.2.2 =
+* Removed: the "Run all prompts" button on the Overview. Ayzeo runs your prompts on its own schedule, which depends on your plan, so a full run can no longer be started from WordPress.
+
 = 1.2.1 =
 * New: the Site Audit checks for a public, indexable AI instructions page (/ai-instructions, or a published page with that slug) with the same rule and weight as the Ayzeo platform, and explains how to publish one.
 * Fixed: a robots.txt Disallow line with many wildcards could stall the Site Audit.
@@ -140,6 +143,9 @@ Used only after you switch IndexNow on. The plugin sends the URLs you publish, u
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.2.2 =
+Removes the "Run all prompts" button from the Overview. Prompt runs are scheduled by Ayzeo and can no longer be started from WordPress.
 
 = 1.2.1 =
 Adds the AI instructions page check to the Site Audit, with the same rule and score weight as the Ayzeo platform.

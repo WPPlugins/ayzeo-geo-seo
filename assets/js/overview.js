@@ -1,8 +1,9 @@
 /**
  * Overview screen and Dashboard widget: the Pro GEO section (KPI tiles with
- * 7-day deltas, sentiment bar, trend chart, top competitors, prompt snapshot,
- * "Run all prompts") loaded through the plugin's AJAX proxies, refreshed every
- * refresh interval while the tab is visible. Charts go through the vendored
+ * 7-day deltas, sentiment bar, trend chart, top competitors, prompt snapshot)
+ * loaded through the plugin's AJAX proxies, refreshed every refresh interval
+ * while the tab is visible. Prompt runs are scheduled by the platform, the
+ * plugin never starts one. Charts go through the vendored
  * AyzeoCharts helpers (canvas in a fixed-height wrapper, destroyed before a
  * re-render). Deep scans live in assets/js/analysis.js.
  */
@@ -672,111 +673,6 @@
 		ui.busy( button, true );
 		load( { fresh: true } ).then( function () {
 			ui.busy( button, false );
-		} );
-	} );
-
-	/* ---------- Run all prompts ---------- */
-
-	var pollConfig = config.poll || {};
-	var BASE_INTERVAL = pollConfig.jobIntervalMs || 10000;
-	var MAX_INTERVAL = pollConfig.jobMaxIntervalMs || 30000;
-
-	function wait( ms ) {
-		return new Promise( function ( resolve ) {
-			window.setTimeout( resolve, ms );
-		} );
-	}
-
-	function pollGenericJob( jobId, onStatus ) {
-		var interval = BASE_INTERVAL;
-		var deadline = Date.now() + 600000;
-		var failedPolls = 0;
-		var transportErrors = 0;
-		function tick() {
-			return api.post( 'ayzeo_job_status', { job_id: jobId }, { retry: true } ).then( function ( payload ) {
-				transportErrors = 0;
-				var job = payload.job || {};
-				if ( typeof onStatus === 'function' ) {
-					onStatus( job );
-				}
-				if ( job.status === 'completed' ) {
-					return payload;
-				}
-				if ( job.status === 'failed' ) {
-					failedPolls++;
-					if ( failedPolls >= 3 ) {
-						throw new api.ApiError( 'upstream', __( 'Ayzeo could not finish running the prompts. Try again in a few minutes.' ), 0 );
-					}
-				} else if ( job.status === 'queued' || job.status === 'running' ) {
-					failedPolls = 0;
-				} else {
-					// Skipped or any other terminal state the platform may add.
-					throw new api.ApiError( 'upstream', __( 'Ayzeo stopped running the prompts. Try again in a few minutes.' ), 0 );
-				}
-				if ( Date.now() > deadline ) {
-					throw new api.ApiError( 'timeout', __( 'Running the prompts is taking longer than ten minutes. The numbers refresh once Ayzeo is done.' ), 0 );
-				}
-				var current = interval;
-				interval = Math.min( MAX_INTERVAL, Math.round( interval * 1.5 ) );
-				if ( typeof payload.budgetRemaining === 'number' && payload.budgetRemaining < LOW_BUDGET ) {
-					current = MAX_INTERVAL;
-					interval = MAX_INTERVAL;
-				}
-				return wait( current ).then( tick );
-			}, function ( error ) {
-				if ( error && ( error.code === 'not_found' || error.code === 'forbidden' || error.code === 'no_token' || error.code === 'plan_required' ) ) {
-					throw error;
-				}
-				transportErrors++;
-				if ( transportErrors >= 3 ) {
-					throw error;
-				}
-				return wait( MAX_INTERVAL ).then( tick );
-			} );
-		}
-		return tick();
-	}
-
-	ui.on( '[data-ayzeo-action="run-all-prompts"]', 'click', function ( event, button ) {
-		event.preventDefault();
-		var progress = q( '[data-ayzeo-run-all-progress]' );
-		var status = q( '[data-ayzeo-run-all-status]' );
-		ui.busy( button, true );
-		if ( progress ) {
-			progress.hidden = false;
-		}
-		api.post( 'ayzeo_overview_run_all', {} ).then( function ( data ) {
-			ui.toast( data.message || __( 'All prompts are queued on Ayzeo.' ), 'success' );
-			if ( ! data.jobId ) {
-				return null;
-			}
-			return pollGenericJob( data.jobId, function ( job ) {
-				if ( ! status ) {
-					return;
-				}
-				var progressInfo = job.progress || {};
-				if ( typeof progressInfo.processed === 'number' && typeof progressInfo.total === 'number' && progressInfo.total > 0 ) {
-					/* translators: 1: prompts processed, 2: prompts total */
-					status.textContent = sprintf( __( 'Running prompts on Ayzeo: %1$s of %2$s done.' ), formatNumber( progressInfo.processed, 0 ), formatNumber( progressInfo.total, 0 ) );
-				} else if ( job.status === 'queued' ) {
-					status.textContent = __( 'Queued on Ayzeo. This takes a few minutes.' );
-				} else {
-					status.textContent = __( 'Running all prompts on Ayzeo. This takes a few minutes.' );
-				}
-			} );
-		} ).then( function ( payload ) {
-			if ( payload ) {
-				ui.toast( __( 'All prompts were run. Refreshing the numbers.' ), 'success' );
-				return load( { fresh: true } );
-			}
-			return null;
-		} ).catch( function ( error ) {
-			ui.errorToast( error );
-		} ).then( function () {
-			ui.busy( button, false );
-			if ( progress ) {
-				progress.hidden = true;
-			}
 		} );
 	} );
 

@@ -111,10 +111,7 @@ $links = $data['deep_links'];
 		<div class="ayzeo-card ayzeo-geo__prompts">
 			<div class="ayzeo-card__header">
 				<h3 class="ayzeo-card__title"><?php esc_html_e( 'Prompt snapshot', 'ayzeo-geo-seo' ); ?></h3>
-				<div class="ayzeo-row">
-					<button type="button" class="ayzeo-btn ayzeo-btn--secondary ayzeo-btn--sm" data-ayzeo-action="run-all-prompts"><?php esc_html_e( 'Run all prompts', 'ayzeo-geo-seo' ); ?></button>
-					<a class="ayzeo-link ayzeo-link--external" href="<?php echo esc_url( $links['prompts'] ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Manage prompts', 'ayzeo-geo-seo' ); ?> <?php Icons::render( 'external' ); ?></a>
-				</div>
+				<a class="ayzeo-link ayzeo-link--external" href="<?php echo esc_url( $links['prompts'] ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Manage prompts', 'ayzeo-geo-seo' ); ?> <?php Icons::render( 'external' ); ?></a>
 			</div>
 			<p class="ayzeo-text-muted ayzeo-text-small" data-ayzeo-prompts-meta>
 				<?php
@@ -127,7 +124,6 @@ $links = $data['deep_links'];
 				<div class="ayzeo-skeleton ayzeo-skeleton--text"></div>
 				<div class="ayzeo-skeleton ayzeo-skeleton--text"></div>
 			</div>
-			<p class="ayzeo-progress ayzeo-text-muted" role="status" data-ayzeo-run-all-progress hidden><span class="ayzeo-spinner" aria-hidden="true"></span> <span data-ayzeo-run-all-status><?php esc_html_e( 'Running all prompts on Ayzeo. This takes a few minutes.', 'ayzeo-geo-seo' ); ?></span></p>
 		</div>
 	</div>
 </section>

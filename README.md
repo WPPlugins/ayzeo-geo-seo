@@ -3,7 +3,7 @@
 Tested up to: 7.1
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 1.2.1
+Stable tag: 1.2.2
 License: GPLv2 or later
 
 WordPress plugin for Ayzeo GEO + SEO. Analyze SEO and AI readiness, run AI visibility queries, and generate optimized content pages.
@@ -160,6 +160,9 @@ bash zip-plugin.sh               # build the distributable zip
 The plugin is organised in modules (`includes/Modules/*`) on top of a small foundation (`includes/Plugin.php`, `includes/Admin`, `includes/Api`). `CLAUDE.md` documents the module and screen contracts.
 
 ## Changelog
+
+### Version 1.2.2
+- Overview: the "Run all prompts" button is gone. Ayzeo runs your prompts on its own schedule, which depends on your plan; the plugin no longer calls `POST /api/ai-visibility/calculate-citations` and the `ayzeo_overview_run_all` AJAX action and `Client::trigger_citation_calculation()` were removed.
 
 ### Version 1.2.1
 - Site Audit: new site check for a public, indexable AI instructions page (`/ai-instructions`, or a published page with that slug) with the same rule, reason texts and weight (5) as the Ayzeo platform, plus a fix card that explains how to publish one.

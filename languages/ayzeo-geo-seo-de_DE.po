@@ -3,7 +3,7 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ayzeo GEO + SEO 1.2.1\n"
+"Project-Id-Version: Ayzeo GEO + SEO 1.2.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ayzeo-wordpress-plugin\n"
 "Last-Translator: Ayzeo <support@ayzeo.com>\n"
 "Language-Team: Deutsch <de@li.org>\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "POT-Creation-Date: 2026-09-07T06:22:26+00:00\n"
-"PO-Revision-Date: 2026-09-15 12:00+0000\n"
+"PO-Revision-Date: 2026-10-31 12:00+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: ayzeo-geo-seo\n"
 
@@ -4276,10 +4276,6 @@ msgstr "30 Tage"
 msgid "90 days"
 msgstr "90 Tage"
 
-#: includes/Modules/Overview/OverviewModule.php:213
-msgid "All prompts are queued on Ayzeo. This takes a few minutes."
-msgstr "Alle Prompts stehen auf Ayzeo in der Warteschlange. Das dauert ein paar Minuten."
-
 #: includes/Modules/Overview/Summary.php:38
 msgid "Brand ranking on Ayzeo"
 msgstr "Marken-Ranking auf Ayzeo"
@@ -4403,10 +4399,6 @@ msgstr "Top-Wettbewerber"
 msgid "Prompt snapshot"
 msgstr "Prompt-Momentaufnahme"
 
-#: includes/Modules/Overview/views/geo-section.php:114
-msgid "Run all prompts"
-msgstr "Alle Prompts ausführen"
-
 #: includes/Modules/Overview/views/geo-section.php:115
 msgid "Manage prompts"
 msgstr "Prompts verwalten"
@@ -4418,10 +4410,6 @@ msgid "%s tracked prompt."
 msgid_plural "%s tracked prompts."
 msgstr[0] "%s getrackter Prompt."
 msgstr[1] "%s getrackte Prompts."
-
-#: includes/Modules/Overview/views/geo-section.php:129
-msgid "Running all prompts on Ayzeo. This takes a few minutes."
-msgstr "Alle Prompts laufen auf Ayzeo. Das dauert ein paar Minuten."
 
 #: includes/Modules/Robots/BotList.php:251
 msgid "Search"
@@ -5079,36 +5067,6 @@ msgstr "Die Prompt-Momentaufnahme konnte nicht geladen werden. %s"
 #, php-format
 msgid "Updated %s."
 msgstr "Aktualisiert um %s."
-
-#: assets/js/overview.js:691
-msgid "Ayzeo could not finish running the prompts. Try again in a few minutes."
-msgstr "Ayzeo konnte die Ausführung der Prompts nicht abschließen. Versuchen Sie es in ein paar Minuten erneut."
-
-#: assets/js/overview.js:697
-msgid "Ayzeo stopped running the prompts. Try again in a few minutes."
-msgstr "Ayzeo hat die Ausführung der Prompts gestoppt. Versuchen Sie es in ein paar Minuten erneut."
-
-#: assets/js/overview.js:700
-msgid "Running the prompts is taking longer than ten minutes. The numbers refresh once Ayzeo is done."
-msgstr "Die Ausführung der Prompts dauert länger als zehn Minuten. Die Zahlen werden aktualisiert, sobald Ayzeo fertig ist."
-
-#: assets/js/overview.js:732
-msgid "All prompts are queued on Ayzeo."
-msgstr "Alle Prompts stehen auf Ayzeo in der Warteschlange."
-
-#. translators: 1: prompts processed, 2: prompts total
-#: assets/js/overview.js:743
-#, php-format
-msgid "Running prompts on Ayzeo: %1$s of %2$s done."
-msgstr "Prompts laufen auf Ayzeo: %1$s von %2$s erledigt."
-
-#: assets/js/overview.js:745
-msgid "Queued on Ayzeo. This takes a few minutes."
-msgstr "In der Warteschlange auf Ayzeo. Das dauert ein paar Minuten."
-
-#: assets/js/overview.js:752
-msgid "All prompts were run. Refreshing the numbers."
-msgstr "Alle Prompts wurden ausgeführt. Die Zahlen werden aktualisiert."
 
 #: assets/js/robots.js:124
 msgid "Block copied. Paste it at the end of your robots.txt."

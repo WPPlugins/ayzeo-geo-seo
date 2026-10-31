@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ayzeo GEO + SEO 1.2.1\n"
+"Project-Id-Version: Ayzeo GEO + SEO 1.2.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ayzeo-wordpress-plugin\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-15 12:00+0000\n"
+"POT-Creation-Date: 2026-10-31 12:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: ayzeo-geo-seo\n"
@@ -4273,10 +4273,6 @@ msgstr ""
 msgid "90 days"
 msgstr ""
 
-#: includes/Modules/Overview/OverviewModule.php:213
-msgid "All prompts are queued on Ayzeo. This takes a few minutes."
-msgstr ""
-
 #: includes/Modules/Overview/Summary.php:38
 msgid "Brand ranking on Ayzeo"
 msgstr ""
@@ -4400,10 +4396,6 @@ msgstr ""
 msgid "Prompt snapshot"
 msgstr ""
 
-#: includes/Modules/Overview/views/geo-section.php:114
-msgid "Run all prompts"
-msgstr ""
-
 #: includes/Modules/Overview/views/geo-section.php:115
 msgid "Manage prompts"
 msgstr ""
@@ -4415,10 +4407,6 @@ msgid "%s tracked prompt."
 msgid_plural "%s tracked prompts."
 msgstr[0] ""
 msgstr[1] ""
-
-#: includes/Modules/Overview/views/geo-section.php:129
-msgid "Running all prompts on Ayzeo. This takes a few minutes."
-msgstr ""
 
 #: includes/Modules/Robots/BotList.php:251
 msgid "Search"
@@ -5075,36 +5063,6 @@ msgstr ""
 #: assets/js/overview.js:622
 #, php-format
 msgid "Updated %s."
-msgstr ""
-
-#: assets/js/overview.js:691
-msgid "Ayzeo could not finish running the prompts. Try again in a few minutes."
-msgstr ""
-
-#: assets/js/overview.js:697
-msgid "Ayzeo stopped running the prompts. Try again in a few minutes."
-msgstr ""
-
-#: assets/js/overview.js:700
-msgid "Running the prompts is taking longer than ten minutes. The numbers refresh once Ayzeo is done."
-msgstr ""
-
-#: assets/js/overview.js:732
-msgid "All prompts are queued on Ayzeo."
-msgstr ""
-
-#. translators: 1: prompts processed, 2: prompts total
-#: assets/js/overview.js:743
-#, php-format
-msgid "Running prompts on Ayzeo: %1$s of %2$s done."
-msgstr ""
-
-#: assets/js/overview.js:745
-msgid "Queued on Ayzeo. This takes a few minutes."
-msgstr ""
-
-#: assets/js/overview.js:752
-msgid "All prompts were run. Refreshing the numbers."
 msgstr ""
 
 #: assets/js/robots.js:124

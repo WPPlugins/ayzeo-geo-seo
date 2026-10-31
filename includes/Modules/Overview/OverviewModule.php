@@ -25,10 +25,10 @@ if ( ! defined( 'ABSPATH' ) ) {
  *
  * AJAX (nonce ayzeo_nonce, plugin capability), all proxied through Api\Client
  * with its 5 minute transients: ayzeo_overview_summary (range, fresh),
- * ayzeo_overview_history (range, fresh), ayzeo_overview_prompts (fresh),
- * ayzeo_overview_run_all (queues POST /ai-visibility/calculate-citations and
- * answers the job id; the browser polls ayzeo_job_status). A plan_required
- * failure is relayed with its code so the script renders the upgrade state.
+ * ayzeo_overview_history (range, fresh), ayzeo_overview_prompts (fresh).
+ * A plan_required failure is relayed with its code so the script renders the
+ * upgrade state. Prompt runs are scheduled by the platform (weekly, three
+ * times a week or daily depending on the plan); the plugin never starts one.
  */
 final class OverviewModule extends Module {
 
@@ -70,7 +70,6 @@ final class OverviewModule extends Module {
 		Ajax::register( 'ayzeo_overview_summary', array( $this, 'ajax_summary' ) );
 		Ajax::register( 'ayzeo_overview_history', array( $this, 'ajax_history' ) );
 		Ajax::register( 'ayzeo_overview_prompts', array( $this, 'ajax_prompts' ) );
-		Ajax::register( 'ayzeo_overview_run_all', array( $this, 'ajax_run_all' ) );
 		Ajax::register( 'ayzeo_brand_favicon', array( $this, 'ajax_brand_favicon' ) );
 
 		add_action( 'ayzeo_overview_geo', array( $this, 'render_geo_section' ) );
@@ -192,27 +191,6 @@ final class OverviewModule extends Module {
 		$model              = Prompts::snapshot( is_array( $prompts ) ? $prompts : array(), Prompts::DEFAULT_LIMIT );
 		$model['fromCache'] = (bool) $response->from_cache;
 		return $model;
-	}
-
-	/**
-	 * Queues a run of all prompts on the platform.
-	 *
-	 * @return array
-	 */
-	public function ajax_run_all() {
-		$this->require_connection();
-		$response = $this->api()->trigger_citation_calculation();
-		if ( ! $response->ok ) {
-			Ajax::fail_with( $response );
-		}
-		$job_id = $response->get( 'jobId' );
-		if ( ! is_string( $job_id ) || '' === $job_id ) {
-			$job_id = (string) $response->get( 'data.jobId', '' );
-		}
-		return array(
-			'jobId'   => sanitize_text_field( $job_id ),
-			'message' => __( 'All prompts are queued on Ayzeo. This takes a few minutes.', 'ayzeo-geo-seo' ),
-		);
 	}
 
 	/* ---------- Screen integration ---------- */
