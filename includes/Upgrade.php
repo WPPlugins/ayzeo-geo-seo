@@ -128,7 +128,7 @@ final class Upgrade {
 			$items[] = '<code>' . esc_html( $table ) . '</code> (' . esc_html( $module ) . ')';
 		}
 		wp_admin_notice(
-			'<strong>' . esc_html__( 'Ayzeo GEO + SEO: database tables are missing.', 'ayzeo-geo-seo' ) . '</strong> '
+			'<strong>' . esc_html__( 'Ayzeo GEO: database tables are missing.', 'ayzeo-geo-seo' ) . '</strong> '
 			. esc_html__( 'The plugin tried to create them and failed. Check that the database user may create tables, then reload this page. Missing:', 'ayzeo-geo-seo' )
 			. ' ' . implode( ', ', $items ),
 			array(

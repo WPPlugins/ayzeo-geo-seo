@@ -76,7 +76,7 @@ final class DashboardWidget {
 		if ( ! current_user_can( Ajax::capability() ) || self::widget_exists( self::WIDGET_PREFIX ) ) {
 			return;
 		}
-		wp_add_dashboard_widget( self::WIDGET_ID, __( 'Ayzeo GEO + SEO', 'ayzeo-geo-seo' ), array( $this, 'render_widget' ) );
+		wp_add_dashboard_widget( self::WIDGET_ID, __( 'Ayzeo GEO', 'ayzeo-geo-seo' ), array( $this, 'render_widget' ) );
 	}
 
 	/**

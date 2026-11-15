@@ -1,9 +1,9 @@
-# German translation for the Ayzeo GEO + SEO WordPress plugin.
+# German translation for the Ayzeo GEO WordPress plugin.
 # Copyright (C) 2026 Ayzeo
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ayzeo GEO + SEO 1.2.2\n"
+"Project-Id-Version: Ayzeo GEO 1.2.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ayzeo-wordpress-plugin\n"
 "Last-Translator: Ayzeo <support@ayzeo.com>\n"
 "Language-Team: Deutsch <de@li.org>\n"
@@ -20,13 +20,13 @@ msgstr ""
 #. Plugin Name of the plugin
 #: ayzeo-geo-seo.php
 #: includes/Modules/Overview/DashboardWidget.php:79
-msgid "Ayzeo GEO + SEO"
-msgstr "Ayzeo GEO + SEO"
+msgid "Ayzeo GEO"
+msgstr "Ayzeo GEO"
 
 #. Plugin URI of the plugin
 #: ayzeo-geo-seo.php
-msgid "https://ayzeo.com/features/wordpress-plugin"
-msgstr "https://ayzeo.com/features/wordpress-plugin"
+msgid "https://ayzeo.com/wordpress"
+msgstr "https://ayzeo.com/wordpress"
 
 #. Description of the plugin
 #: ayzeo-geo-seo.php
@@ -4592,8 +4592,8 @@ msgid "These are the same rules the Ayzeo scanner applies. Re-run the Site Audit
 msgstr "Das sind dieselben Regeln, die der Ayzeo-Scanner anwendet. Führen Sie das Site Audit nach dem Speichern erneut aus, um sie in Ihrem Score zu sehen."
 
 #: includes/Upgrade.php:131
-msgid "Ayzeo GEO + SEO: database tables are missing."
-msgstr "Ayzeo GEO + SEO: Es fehlen Datenbanktabellen."
+msgid "Ayzeo GEO: database tables are missing."
+msgstr "Ayzeo GEO: Es fehlen Datenbanktabellen."
 
 #: includes/Upgrade.php:132
 msgid "The plugin tried to create them and failed. Check that the database user may create tables, then reload this page. Missing:"

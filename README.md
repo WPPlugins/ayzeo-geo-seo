@@ -1,12 +1,12 @@
-# Ayzeo GEO + SEO
+# Ayzeo GEO
 
 Tested up to: 7.1
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 1.2.2
+Stable tag: 1.2.3
 License: GPLv2 or later
 
-WordPress plugin for Ayzeo GEO + SEO. Analyze SEO and AI readiness, run AI visibility queries, and generate optimized content pages.
+WordPress plugin "Ayzeo GEO" (slug `ayzeo-geo-seo`). Analyze SEO and AI readiness, run AI visibility queries, and generate optimized content pages.
 
 ## Features
 
@@ -49,7 +49,7 @@ The wp.org listing text lives in `readme.txt`; this file is the developer facing
 3. **Activate the Plugin**
    - Go to your WordPress admin dashboard
    - Navigate to **Plugins > Installed Plugins**
-   - Find "Ayzeo GEO + SEO" and click **Activate**
+   - Find "Ayzeo GEO" and click **Activate**
 
 ### Method 2: Upload via WordPress Admin
 
@@ -161,6 +161,9 @@ The plugin is organised in modules (`includes/Modules/*`) on top of a small foun
 
 ## Changelog
 
+### Version 1.2.3
+- Plugin header name is now "Ayzeo GEO" (wordpress.org display name "Ayzeo GEO – AI Visibility, llms.txt, AI Crawlers and IndexNow"), Plugin URI `https://ayzeo.com/wordpress`. `readme.txt` rewritten (AYZEO-1389); older changelog entries moved to `changelog.txt`. No functional change.
+
 ### Version 1.2.2
 - Overview: the "Run all prompts" button is gone. Ayzeo runs your prompts on its own schedule, which depends on your plan; the plugin no longer calls `POST /api/ai-visibility/calculate-citations` and the `ayzeo_overview_run_all` AJAX action and `Client::trigger_citation_calculation()` were removed.
 
@@ -236,7 +239,7 @@ GNU General Public License for more details.
 
 ## Credits
 
-- **Developed for**: Ayzeo GEO + SEO Platform
+- **Developed for**: Ayzeo GEO Platform
 - **WordPress Integration**: Following WordPress coding standards
 - **UI/UX**: Modern WordPress admin interface design
 - **Security**: WordPress security best practices

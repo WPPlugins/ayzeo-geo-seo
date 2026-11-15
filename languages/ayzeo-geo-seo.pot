@@ -2,7 +2,7 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ayzeo GEO + SEO 1.2.2\n"
+"Project-Id-Version: Ayzeo GEO 1.2.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ayzeo-wordpress-plugin\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,12 +17,12 @@ msgstr ""
 #. Plugin Name of the plugin
 #: ayzeo-geo-seo.php
 #: includes/Modules/Overview/DashboardWidget.php:79
-msgid "Ayzeo GEO + SEO"
+msgid "Ayzeo GEO"
 msgstr ""
 
 #. Plugin URI of the plugin
 #: ayzeo-geo-seo.php
-msgid "https://ayzeo.com/features/wordpress-plugin"
+msgid "https://ayzeo.com/wordpress"
 msgstr ""
 
 #. Description of the plugin
@@ -4589,7 +4589,7 @@ msgid "These are the same rules the Ayzeo scanner applies. Re-run the Site Audit
 msgstr ""
 
 #: includes/Upgrade.php:131
-msgid "Ayzeo GEO + SEO: database tables are missing."
+msgid "Ayzeo GEO: database tables are missing."
 msgstr ""
 
 #: includes/Upgrade.php:132

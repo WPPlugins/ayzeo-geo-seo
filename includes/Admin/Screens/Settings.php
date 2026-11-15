@@ -380,7 +380,7 @@ final class Settings extends Screen {
 	private function debug_text( array $d ) {
 		$project = $this->project();
 		$lines   = array(
-			'Ayzeo GEO + SEO ' . $d['plugin_version'],
+			'Ayzeo GEO ' . $d['plugin_version'],
 			'WordPress ' . $d['wp_version'] . ( $d['multisite'] ? ' (multisite)' : '' ),
 			'PHP ' . $d['php_version'],
 			'Home URL: ' . home_url( '/' ),

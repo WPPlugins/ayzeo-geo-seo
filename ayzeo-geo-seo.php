@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: Ayzeo GEO + SEO
- * Plugin URI: https://ayzeo.com/features/wordpress-plugin
+ * Plugin Name: Ayzeo GEO
+ * Plugin URI: https://ayzeo.com/wordpress
  * Description: Generative Engine Optimisation for WordPress. Local site audit, llms.txt, indexing tools and, with an Ayzeo project, AI visibility and deep scans.
- * Version: 1.2.2
+ * Version: 1.2.3
  * Author: Ayzeo
  * Author URI: https://ayzeo.com
  * License: GPL v2 or later
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AYZEO_PLUGIN_VERSION', '1.2.2' );
+define( 'AYZEO_PLUGIN_VERSION', '1.2.3' );
 define( 'AYZEO_PLUGIN_FILE', __FILE__ );
 define( 'AYZEO_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'AYZEO_PLUGIN_URL', plugin_dir_url( __FILE__ ) );

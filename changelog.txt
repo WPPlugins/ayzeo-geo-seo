@@ -1,0 +1,35 @@
+== Changelog ==
+
+= 1.2.3 =
+* Changed: the plugin is now named "Ayzeo GEO", and the listing text says plainly what works without an account. Plugin URI corrected. No functional change.
+
+= 1.2.2 =
+* Removed: the "Run all prompts" button on the Overview. Ayzeo runs your prompts on its own schedule, which depends on your plan, so a full run can no longer be started from WordPress.
+
+= 1.2.1 =
+* New: the Site Audit checks for a public, indexable AI instructions page (/ai-instructions, or a published page with that slug) with the same rule and weight as the Ayzeo platform, and explains how to publish one.
+* Fixed: a robots.txt Disallow line with many wildcards could stall the Site Audit.
+
+= 1.2.0 =
+* New: Site Audit. A local, fully algorithmic scan of your most important pages using the Ayzeo rulebook, with per page scores, evidence and recommendations. No account and no AI service required.
+* New: one click fixes for structured data, meta descriptions, Open Graph tags and image alt text, each previewed before it is applied and revertible.
+* New: IndexNow. Automatic submission of new, updated, unpublished and deleted URLs to Bing and the other IndexNow engines, with key file handling, a background queue with retries, a submission log, a post list column and bulk submission. Detects Yoast, Rank Math, AIOSEO, SEOPress and the Microsoft IndexNow plugin and stays off when one of them is already submitting.
+* New: AI crawler robots.txt policy for 18 crawlers, grouped by purpose, with a paste block for sites that have a physical robots.txt file.
+* New: GEO overview for Pro projects with visibility share, mention rate, citation rate, average mention position, sentiment, a trend chart, competitor ranking and prompt status, plus a WordPress dashboard widget.
+* New: deep scans now run in the background, so large pages no longer time out, and results are shown inside WordPress with the suggested meta tags, JSON-LD and llms.txt ready to apply.
+* Changed: complete rebuild of the plugin architecture and admin interface, with a consistent Ayzeo design system, a proper module structure and full translation support.
+* Changed: AI visibility queries now run through the current Ayzeo engine instead of the legacy pipeline.
+* Changed: analysis results are no longer stored with a screenshot, which keeps the plugin's database tables small.
+* Fixed: llms.txt is now served exactly as you wrote it. Ampersands and angle brackets were previously escaped.
+
+= 1.1.1 =
+* Fixed a "414 Request-URI Too Large" error when saving long content on the LLMs.txt page.
+
+= 1.1.0 =
+* Added LLMs.txt management with live preview editor and auto-generation from analysis.
+* Improved database query caching for recent analyses, AI queries, and content pages.
+* Enhanced data sanitization across all input fields.
+* Added external services documentation for WordPress.org compliance.
+
+= 1.0.0 =
+* Initial release.
