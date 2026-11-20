@@ -58,7 +58,12 @@ final class StructuredDataFallback extends AbstractFix {
 		if ( Adapters::detect()->outputs_jsonld() ) {
 			return false;
 		}
-		return ! Output::is_suppressed( self::post_id( $context ) );
+		if ( Output::is_suppressed( self::post_id( $context ) ) ) {
+			return false;
+		}
+		// Already on: a check that still fails (stale dates, no author, a broken
+		// foreign block) needs the advice, not the applied switch again.
+		return ! get_option( Output::OPTION_STRUCTURED_DATA, false );
 	}
 
 	/**

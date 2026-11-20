@@ -53,7 +53,14 @@ final class OpenGraphFallback extends AbstractFix {
 	 * {@inheritDoc}
 	 */
 	public function is_available( array $context ) {
-		return ! Adapters::seo_plugin_active();
+		if ( Adapters::seo_plugin_active() ) {
+			return false;
+		}
+		// Once the fallback is on it has added all it can. A check that still
+		// fails needs something else (a meta description, an excerpt), so
+		// offering the applied switch again would loop; the report shows it
+		// as the applied fix instead (Registry::applied_for_check()).
+		return ! get_option( Output::OPTION_OPEN_GRAPH, false );
 	}
 
 	/**

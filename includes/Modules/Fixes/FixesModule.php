@@ -26,10 +26,12 @@ if ( ! defined( 'ABSPATH' ) ) {
  * check_id, post_id, url). Capability: edit_post on the post for post fixes,
  * manage_options for site-wide fixes and the home page.
  * Hooks consumed: ayzeo_audit_fix_for_check (offers a fix per failing check),
+ * ayzeo_audit_applied_fix_for_check (the applied fix of a check, for revert),
  * ayzeo_audit_page_analyzed (per-page JSON-LD suppression), ayzeo_fix_request
  * plus ayzeo_fix_request_result (Apply buttons of the Analysis results view).
  * Front-end output lives in Output (wp_head, pre_get_document_title).
- * Options: ayzeo_fix_structured_data, ayzeo_fix_open_graph, ayzeo_fix_log,
+ * Options: ayzeo_fix_structured_data, ayzeo_fix_open_graph,
+ * ayzeo_fix_home_description, ayzeo_fix_log,
  * ayzeo_jsonld_suppressed_home. Post meta: _ayzeo_fix_log, _ayzeo_jsonld,
  * _ayzeo_jsonld_suppressed, _ayzeo_meta_title, _ayzeo_meta_description.
  */
@@ -94,6 +96,7 @@ final class FixesModule extends Module {
 		Ajax::register( 'ayzeo_fix_revert', array( $this, 'ajax_revert' ), 'edit_posts' );
 
 		add_filter( 'ayzeo_audit_fix_for_check', array( $this, 'fix_for_check' ), 10, 4 );
+		add_filter( 'ayzeo_audit_applied_fix_for_check', array( $this, 'applied_fix_for_check' ), 10, 3 );
 		add_action( 'ayzeo_audit_page_analyzed', array( $this, 'on_page_analyzed' ), 10, 3 );
 		add_action( 'ayzeo_fix_request', array( $this, 'on_fix_request' ), 10, 2 );
 		add_filter( 'ayzeo_fix_request_result', array( $this, 'fix_request_result' ), 10, 3 );
@@ -156,6 +159,21 @@ final class FixesModule extends Module {
 			return $fix;
 		}
 		return $this->registry()->for_check( (string) $check_id, is_array( $context ) ? $context : array(), is_array( $preferred ) ? $preferred : array() );
+	}
+
+	/**
+	 * Names the applied fix to show next to a check.
+	 *
+	 * @param array|null $fix      Fix descriptor set by an earlier filter.
+	 * @param string     $check_id Check id.
+	 * @param array      $context  post_id, url, row_id.
+	 * @return array|null
+	 */
+	public function applied_fix_for_check( $fix, $check_id, $context ) {
+		if ( is_array( $fix ) && ! empty( $fix['id'] ) ) {
+			return $fix;
+		}
+		return $this->registry()->applied_for_check( (string) $check_id, is_array( $context ) ? $context : array() );
 	}
 
 	/**

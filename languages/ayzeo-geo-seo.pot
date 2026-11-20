@@ -2,7 +2,7 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ayzeo GEO 1.2.3\n"
+"Project-Id-Version: Ayzeo GEO 1.2.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ayzeo-wordpress-plugin\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -5207,4 +5207,32 @@ msgstr ""
 
 #: includes/Modules/Fixes/Registry.php:358
 msgid "Add a page"
+msgstr ""
+
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php
+msgid "Adds a meta description to the home page from the site tagline, trimmed to 155 characters. Printed by Ayzeo while no SEO plugin is active."
+msgstr ""
+
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php
+msgid "Change the tagline under Settings, General to control the text. If you later install an SEO plugin, its description takes over."
+msgstr ""
+
+#: includes/Modules/Fixes/Registry.php
+msgid "The page needs a meta description, a robots meta tag and an og:description."
+msgstr ""
+
+#: includes/Modules/Fixes/Registry.php
+msgid "The evidence lists which of the three is missing. The meta description comes from your SEO plugin; while none is active, this plugin prints one from the excerpt of the page, or from the tagline under Settings, General on the home page. og:description comes from the SEO plugin or the Open Graph fallback of this plugin, and WordPress prints the robots meta tag itself. Fill in the missing source, then scan the page again."
+msgstr ""
+
+#: includes/Modules/Audit/views/audit-report.php
+msgid "Applied fix"
+msgstr ""
+
+#: includes/Modules/Fixes/Registry.php
+msgid "The page needs an og:description."
+msgstr ""
+
+#: includes/Modules/Fixes/Registry.php
+msgid "og:description comes from your SEO plugin or from the Open Graph fallback of this plugin. The fallback takes the text from the meta description, the excerpt or the content of the page, and from the tagline under Settings, General on the home page; a page without any of them gets no og:description. Write an excerpt or set a tagline, then scan the page again."
 msgstr ""

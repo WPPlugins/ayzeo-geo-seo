@@ -636,6 +636,10 @@
 
 .ayzeo-wrap .ayzeo-check__action {
 	flex: 0 0 auto;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: var(--ayzeo-space-2);
 }
 
 /* ---------- Chips and badges ---------- */

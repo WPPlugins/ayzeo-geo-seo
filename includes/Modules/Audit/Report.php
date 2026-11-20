@@ -299,6 +299,18 @@ final class Report {
 				$fix = null;
 			}
 		}
+		/**
+		 * Filters the applied fix shown next to a check, whatever its status, so
+		 * it can be reviewed and reverted. Same descriptor shape, or null.
+		 *
+		 * @param array|null $fix      Fix descriptor.
+		 * @param string     $check_id Check id.
+		 * @param array      $context  post_id, url, row_id.
+		 */
+		$applied_fix = apply_filters( 'ayzeo_audit_applied_fix_for_check', null, $id, $context );
+		if ( ! is_array( $applied_fix ) || empty( $applied_fix['id'] ) || ( $fix && $fix['id'] === $applied_fix['id'] ) ) {
+			$applied_fix = null;
+		}
 		return array(
 			'id'             => $id,
 			'label'          => $def['label'],
@@ -316,6 +328,7 @@ final class Report {
 			'description'    => in_array( $status, array( 'fail', 'warn' ), true ) ? $def['description'] : '',
 			'learn_more'     => in_array( $status, array( 'fail', 'warn' ), true ) && ! empty( $def['learn_more'] ) ? $def['learn_more'] : null,
 			'fix'            => $fix,
+			'applied_fix'    => $applied_fix,
 			'platform'       => (bool) $is_platform,
 		);
 	}

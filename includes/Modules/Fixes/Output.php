@@ -8,6 +8,7 @@
 namespace Ayzeo\WP\Modules\Fixes;
 
 use Ayzeo\WP\Modules\Fixes\Adapters\Native;
+use Ayzeo\WP\Modules\Fixes\Local\MetaDescriptionFallback;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -15,17 +16,19 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 /**
  * Prints in wp_head what the fixes stored: the native meta description and
- * title (only while no SEO plugin is active), the Open Graph fallback, the
+ * title (only while no SEO plugin is active; the posts index used as the home
+ * page takes its description from the site tagline), the Open Graph fallback, the
  * suggested JSON-LD of a page (_ayzeo_jsonld) and the structured data
  * fallback, both only while the page carries no foreign JSON-LD.
  */
 final class Output {
 
-	const OPTION_STRUCTURED_DATA = 'ayzeo_fix_structured_data';
-	const OPTION_OPEN_GRAPH      = 'ayzeo_fix_open_graph';
-	const META_JSONLD            = '_ayzeo_jsonld';
-	const META_SUPPRESSED        = '_ayzeo_jsonld_suppressed';
-	const OPTION_SUPPRESSED_HOME = 'ayzeo_jsonld_suppressed_home';
+	const OPTION_STRUCTURED_DATA  = 'ayzeo_fix_structured_data';
+	const OPTION_OPEN_GRAPH       = 'ayzeo_fix_open_graph';
+	const OPTION_HOME_DESCRIPTION = 'ayzeo_fix_home_description';
+	const META_JSONLD             = '_ayzeo_jsonld';
+	const META_SUPPRESSED         = '_ayzeo_jsonld_suppressed';
+	const OPTION_SUPPRESSED_HOME  = 'ayzeo_jsonld_suppressed_home';
 
 	/**
 	 * Adds hooks.
@@ -63,7 +66,11 @@ final class Output {
 		$is_home  = is_home();
 
 		if ( ! Adapters::seo_plugin_active() ) {
-			$description = $post_id > 0 ? (string) get_post_meta( $post_id, Native::META_DESCRIPTION, true ) : '';
+			if ( $post_id > 0 ) {
+				$description = (string) get_post_meta( $post_id, Native::META_DESCRIPTION, true );
+			} else {
+				$description = $is_front && get_option( self::OPTION_HOME_DESCRIPTION ) ? self::home_description() : '';
+			}
 			if ( '' !== $description ) {
 				echo '<meta name="description" content="' . esc_attr( $description ) . '">' . "\n";
 			}
@@ -97,6 +104,16 @@ final class Output {
 		if ( get_option( self::OPTION_STRUCTURED_DATA ) && ! Adapters::detect()->outputs_jsonld() ) {
 			self::print_jsonld( Schema::build( $post instanceof \WP_Post ? $post : null, $is_front || $is_home ) );
 		}
+	}
+
+	/**
+	 * Meta description of the posts index used as the home page: the site
+	 * tagline, trimmed. Empty without a tagline.
+	 *
+	 * @return string
+	 */
+	public static function home_description() {
+		return MetaDescriptionFallback::trim_description( (string) get_bloginfo( 'description' ) );
 	}
 
 	/**

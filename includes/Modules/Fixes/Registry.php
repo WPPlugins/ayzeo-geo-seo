@@ -145,6 +145,33 @@ final class Registry {
 	}
 
 	/**
+	 * Descriptor of a fix that is applied in the scope of the context and has
+	 * this check as its main check (the first id of applies_to()), or null.
+	 * The report shows it next to the check, whatever its status, so an applied
+	 * fix can always be reviewed and reverted, also once the check passes or
+	 * when for_check() moved on to another fix.
+	 *
+	 * @param string $check_id Check id.
+	 * @param array  $context  post_id, url.
+	 * @return array|null id, label, kind, site_wide, available, applied
+	 */
+	public function applied_for_check( $check_id, array $context ) {
+		$post_id = isset( $context['post_id'] ) ? (int) $context['post_id'] : 0;
+		foreach ( $this->all() as $fix ) {
+			$checks = $fix->applies_to();
+			if ( Fix::KIND_APPLY !== $fix->kind() || empty( $checks ) || reset( $checks ) !== $check_id ) {
+				continue;
+			}
+			if ( $this->log->has( $fix->is_site_wide() ? 0 : $post_id, $fix->id() ) ) {
+				$descriptor            = self::describe( $fix, true );
+				$descriptor['applied'] = true;
+				return $descriptor;
+			}
+		}
+		return null;
+	}
+
+	/**
 	 * Descriptor array.
 	 *
 	 * @param Fix  $fix       Fix.
@@ -185,6 +212,32 @@ final class Registry {
 						'summary' => __( 'The page needs a title tag of 30 to 60 characters.', 'ayzeo-geo-seo' ),
 						'advice'  => __( 'WordPress builds the title tag from the post title and the site name. Shorten or lengthen the post title in the editor, or set an SEO title in your SEO plugin. Lead with the topic, end with the brand.', 'ayzeo-geo-seo' ),
 						'links'   => array( __( 'Edit page', 'ayzeo-geo-seo' ) => $editor( $context ) ),
+					);
+				},
+			),
+			'meta_description_advice' => array(
+				'checks'  => array( 'has_valid_meta_attrs', 'meta_partial' ),
+				'builder' => static function ( array $context ) use ( $editor ) {
+					return array(
+						'summary' => __( 'The page needs a meta description, a robots meta tag and an og:description.', 'ayzeo-geo-seo' ),
+						'advice'  => __( 'The evidence lists which of the three is missing. The meta description comes from your SEO plugin; while none is active, this plugin prints one from the excerpt of the page, or from the tagline under Settings, General on the home page. og:description comes from the SEO plugin or the Open Graph fallback of this plugin, and WordPress prints the robots meta tag itself. Fill in the missing source, then scan the page again.', 'ayzeo-geo-seo' ),
+						'links'   => array(
+							__( 'Edit page', 'ayzeo-geo-seo' )         => $editor( $context ),
+							__( 'Settings, General', 'ayzeo-geo-seo' ) => admin_url( 'options-general.php' ),
+						),
+					);
+				},
+			),
+			'open_graph_advice'       => array(
+				'checks'  => array( 'has_valid_og_meta_attrs' ),
+				'builder' => static function ( array $context ) use ( $editor ) {
+					return array(
+						'summary' => __( 'The page needs an og:description.', 'ayzeo-geo-seo' ),
+						'advice'  => __( 'og:description comes from your SEO plugin or from the Open Graph fallback of this plugin. The fallback takes the text from the meta description, the excerpt or the content of the page, and from the tagline under Settings, General on the home page; a page without any of them gets no og:description. Write an excerpt or set a tagline, then scan the page again.', 'ayzeo-geo-seo' ),
+						'links'   => array(
+							__( 'Edit page', 'ayzeo-geo-seo' )         => $editor( $context ),
+							__( 'Settings, General', 'ayzeo-geo-seo' ) => admin_url( 'options-general.php' ),
+						),
 					);
 				},
 			),

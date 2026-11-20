@@ -3,7 +3,7 @@
 Tested up to: 7.1
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 1.2.3
+Stable tag: 1.2.4
 License: GPLv2 or later
 
 WordPress plugin "Ayzeo GEO" (slug `ayzeo-geo-seo`). Analyze SEO and AI readiness, run AI visibility queries, and generate optimized content pages.
@@ -160,6 +160,11 @@ bash zip-plugin.sh               # build the distributable zip
 The plugin is organised in modules (`includes/Modules/*`) on top of a small foundation (`includes/Plugin.php`, `includes/Admin`, `includes/Api`). `CLAUDE.md` documents the module and screen contracts.
 
 ## Changelog
+
+### Version 1.2.4
+- Site Audit fixes: a site-wide fallback that is already on (Open Graph, structured data) is no longer offered again for a check that still fails; `Registry::for_check()` moves on to the next fix or to advice (new `meta_description_advice`, `open_graph_advice`).
+- The meta description fix works on a posts-index home page: option `ayzeo_fix_home_description` makes `Fixes\Output` print the site tagline as the meta description.
+- New "Applied fix" button next to the main check of an applied fix (`Registry::applied_for_check()`, filter `ayzeo_audit_applied_fix_for_check`), so it can be reviewed and reverted whatever the check status.
 
 ### Version 1.2.3
 - Plugin header name is now "Ayzeo GEO" (wordpress.org display name "Ayzeo GEO – AI Visibility, llms.txt, AI Crawlers and IndexNow"), Plugin URI `https://ayzeo.com/wordpress`. `readme.txt` rewritten (AYZEO-1389); older changelog entries moved to `changelog.txt`. No functional change.

@@ -3,7 +3,7 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ayzeo GEO 1.2.3\n"
+"Project-Id-Version: Ayzeo GEO 1.2.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ayzeo-wordpress-plugin\n"
 "Last-Translator: Ayzeo <support@ayzeo.com>\n"
 "Language-Team: Deutsch <de@li.org>\n"
@@ -5211,3 +5211,31 @@ msgstr "Erstellen Sie eine Seite mit dem Slug ai-instructions, die in kurzen, kl
 #: includes/Modules/Fixes/Registry.php:358
 msgid "Add a page"
 msgstr "Seite hinzufügen"
+
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php
+msgid "Adds a meta description to the home page from the site tagline, trimmed to 155 characters. Printed by Ayzeo while no SEO plugin is active."
+msgstr "Ergänzt auf der Startseite eine Meta-Description aus dem Untertitel der Website, gekürzt auf 155 Zeichen. Wird von Ayzeo ausgegeben, solange kein SEO-Plugin aktiv ist."
+
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php
+msgid "Change the tagline under Settings, General to control the text. If you later install an SEO plugin, its description takes over."
+msgstr "Ändern Sie den Untertitel unter Einstellungen, Allgemein, um den Text zu steuern. Wenn Sie später ein SEO-Plugin installieren, übernimmt dessen Description."
+
+#: includes/Modules/Fixes/Registry.php
+msgid "The page needs a meta description, a robots meta tag and an og:description."
+msgstr "Die Seite braucht eine Meta-Description, ein Robots-Meta-Tag und eine og:description."
+
+#: includes/Modules/Fixes/Registry.php
+msgid "The evidence lists which of the three is missing. The meta description comes from your SEO plugin; while none is active, this plugin prints one from the excerpt of the page, or from the tagline under Settings, General on the home page. og:description comes from the SEO plugin or the Open Graph fallback of this plugin, and WordPress prints the robots meta tag itself. Fill in the missing source, then scan the page again."
+msgstr "Der Nachweis zeigt, welches der drei Elemente fehlt. Die Meta-Description stammt aus Ihrem SEO-Plugin; solange keines aktiv ist, gibt dieses Plugin eine aus dem Textauszug der Seite aus, auf der Startseite aus dem Untertitel unter Einstellungen, Allgemein. Die og:description stammt aus dem SEO-Plugin oder dem Open-Graph-Fallback dieses Plugins, das Robots-Meta-Tag gibt WordPress selbst aus. Ergänzen Sie die fehlende Quelle und scannen Sie die Seite anschließend erneut."
+
+#: includes/Modules/Audit/views/audit-report.php
+msgid "Applied fix"
+msgstr "Angewendete Korrektur"
+
+#: includes/Modules/Fixes/Registry.php
+msgid "The page needs an og:description."
+msgstr "Die Seite braucht eine og:description."
+
+#: includes/Modules/Fixes/Registry.php
+msgid "og:description comes from your SEO plugin or from the Open Graph fallback of this plugin. The fallback takes the text from the meta description, the excerpt or the content of the page, and from the tagline under Settings, General on the home page; a page without any of them gets no og:description. Write an excerpt or set a tagline, then scan the page again."
+msgstr "Die og:description stammt aus Ihrem SEO-Plugin oder dem Open-Graph-Fallback dieses Plugins. Der Fallback nimmt den Text aus der Meta-Description, dem Textauszug oder dem Inhalt der Seite, auf der Startseite aus dem Untertitel unter Einstellungen, Allgemein; eine Seite ohne diese Angaben erhält keine og:description. Schreiben Sie einen Textauszug oder legen Sie einen Untertitel fest und scannen Sie die Seite anschließend erneut."

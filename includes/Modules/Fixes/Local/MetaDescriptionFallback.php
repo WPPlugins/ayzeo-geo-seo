@@ -10,6 +10,7 @@ namespace Ayzeo\WP\Modules\Fixes\Local;
 use Ayzeo\WP\Modules\Fixes\AbstractFix;
 use Ayzeo\WP\Modules\Fixes\Adapters;
 use Ayzeo\WP\Modules\Fixes\Adapters\Native;
+use Ayzeo\WP\Modules\Fixes\Output;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -18,7 +19,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Stores a description from the excerpt (or the first 155 characters of the
  * content) in _ayzeo_meta_description; Output prints it while no SEO plugin
- * is active.
+ * is active. The posts index used as the home page has no post (post_id 0):
+ * there the option ayzeo_fix_home_description makes Output print the site
+ * tagline.
  */
 final class MetaDescriptionFallback extends AbstractFix {
 
@@ -52,6 +55,9 @@ final class MetaDescriptionFallback extends AbstractFix {
 		if ( Adapters::seo_plugin_active() ) {
 			return false;
 		}
+		if ( self::is_home( $context ) ) {
+			return ! get_option( Output::OPTION_HOME_DESCRIPTION, false ) && '' !== Output::home_description();
+		}
 		$post = self::post( $context );
 		if ( ! $post ) {
 			return false;
@@ -66,6 +72,9 @@ final class MetaDescriptionFallback extends AbstractFix {
 	 * {@inheritDoc}
 	 */
 	public function preview( array $context ) {
+		if ( self::is_home( $context ) ) {
+			return $this->home_preview( $context );
+		}
 		$post    = self::post( $context );
 		$current = $post ? (string) get_post_meta( $post->ID, Native::META_DESCRIPTION, true ) : '';
 		$after   = $post ? self::suggestion( $post ) : '';
@@ -90,6 +99,17 @@ final class MetaDescriptionFallback extends AbstractFix {
 	 * {@inheritDoc}
 	 */
 	public function apply( array $context ) {
+		if ( self::is_home( $context ) ) {
+			$before = array( 'enabled' => (bool) get_option( Output::OPTION_HOME_DESCRIPTION, false ) );
+			$after  = array( 'enabled' => true );
+			update_option( Output::OPTION_HOME_DESCRIPTION, true, false );
+			$this->log->record( 0, $this->id(), $before, $after );
+			return array(
+				'message' => __( 'Meta description added.', 'ayzeo-geo-seo' ),
+				'before'  => $before,
+				'after'   => $after,
+			);
+		}
 		$post = self::post( $context );
 		if ( ! $post ) {
 			return array( 'message' => __( 'The post no longer exists.', 'ayzeo-geo-seo' ) );
@@ -109,6 +129,11 @@ final class MetaDescriptionFallback extends AbstractFix {
 	 * {@inheritDoc}
 	 */
 	public function revert( array $context ) {
+		if ( self::is_home( $context ) ) {
+			delete_option( Output::OPTION_HOME_DESCRIPTION );
+			$this->log->forget( 0, $this->id() );
+			return array( 'message' => __( 'Meta description removed again.', 'ayzeo-geo-seo' ) );
+		}
 		$post_id = self::post_id( $context );
 		$last    = $this->log->last( $post_id, $this->id() );
 		if ( ! $last ) {
@@ -122,6 +147,42 @@ final class MetaDescriptionFallback extends AbstractFix {
 		}
 		$this->log->forget( $post_id, $this->id() );
 		return array( 'message' => __( 'Meta description removed again.', 'ayzeo-geo-seo' ) );
+	}
+
+	/**
+	 * Whether the context is the posts index used as the home page (no post).
+	 *
+	 * @param array $context Context.
+	 * @return bool
+	 */
+	private static function is_home( array $context ) {
+		if ( self::post_id( $context ) > 0 ) {
+			return false;
+		}
+		return untrailingslashit( self::url( $context ) ) === untrailingslashit( home_url( '/' ) );
+	}
+
+	/**
+	 * Preview for the posts index used as the home page.
+	 *
+	 * @param array $context Context.
+	 * @return array
+	 */
+	private function home_preview( array $context ) {
+		$enabled = (bool) get_option( Output::OPTION_HOME_DESCRIPTION, false );
+		$after   = Output::home_description();
+		return $this->preview_shape(
+			array(
+				'summary'    => __( 'Adds a meta description to the home page from the site tagline, trimmed to 155 characters. Printed by Ayzeo while no SEO plugin is active.', 'ayzeo-geo-seo' ),
+				'before'     => $enabled && '' !== $after ? $after : __( '(no meta description)', 'ayzeo-geo-seo' ),
+				'after'      => $after,
+				'notes'      => array( __( 'Change the tagline under Settings, General to control the text. If you later install an SEO plugin, its description takes over.', 'ayzeo-geo-seo' ) ),
+				'links'      => array( __( 'Settings, General', 'ayzeo-geo-seo' ) => admin_url( 'options-general.php' ) ),
+				'can_apply'  => ! $enabled && '' !== $after,
+				'applied'    => $enabled,
+				'can_revert' => $enabled,
+			)
+		);
 	}
 
 	/**

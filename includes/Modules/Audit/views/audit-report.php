@@ -138,9 +138,14 @@ $chip_for = static function ( $severity ) {
 								<div class="ayzeo-check__evidence"><a class="ayzeo-link ayzeo-link--external" href="<?php echo esc_url( $item['learn_more']['url'] ); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html( $item['learn_more']['label'] ); ?> <?php Icons::render( 'external' ); ?></a></div>
 							<?php endif; ?>
 						</div>
-						<?php if ( ! empty( $item['fix'] ) ) : ?>
+						<?php if ( ! empty( $item['fix'] ) || ! empty( $item['applied_fix'] ) ) : ?>
 							<div class="ayzeo-check__action">
-								<button type="button" class="ayzeo-btn ayzeo-btn--<?php echo 'apply' === $item['fix']['kind'] ? 'secondary' : 'ghost'; ?> ayzeo-btn--sm" data-ayzeo-action="fix-preview" data-fix-id="<?php echo esc_attr( $item['fix']['id'] ); ?>" data-check-id="<?php echo esc_attr( $item['id'] ); ?>" data-post-id="<?php echo esc_attr( $report['post_id'] ); ?>" data-url="<?php echo esc_url( $report['url'] ); ?>"><?php echo esc_html( $item['fix']['label'] ); ?></button>
+								<?php if ( ! empty( $item['fix'] ) ) : ?>
+									<button type="button" class="ayzeo-btn ayzeo-btn--<?php echo 'apply' === $item['fix']['kind'] ? 'secondary' : 'ghost'; ?> ayzeo-btn--sm" data-ayzeo-action="fix-preview" data-fix-id="<?php echo esc_attr( $item['fix']['id'] ); ?>" data-check-id="<?php echo esc_attr( $item['id'] ); ?>" data-post-id="<?php echo esc_attr( $report['post_id'] ); ?>" data-url="<?php echo esc_url( $report['url'] ); ?>"><?php echo esc_html( $item['fix']['label'] ); ?></button>
+								<?php endif; ?>
+								<?php if ( ! empty( $item['applied_fix'] ) ) : ?>
+									<button type="button" class="ayzeo-btn ayzeo-btn--ghost ayzeo-btn--sm" data-ayzeo-action="fix-preview" data-fix-id="<?php echo esc_attr( $item['applied_fix']['id'] ); ?>" data-check-id="<?php echo esc_attr( $item['id'] ); ?>" data-post-id="<?php echo esc_attr( $report['post_id'] ); ?>" data-url="<?php echo esc_url( $report['url'] ); ?>"><?php esc_html_e( 'Applied fix', 'ayzeo-geo-seo' ); ?></button>
+								<?php endif; ?>
 							</div>
 						<?php endif; ?>
 					</div>
