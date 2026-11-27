@@ -1,9 +1,9 @@
 # Ayzeo GEO
 
-Tested up to: 7.1
+Tested up to: 7.2
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 1.2.4
+Stable tag: 1.2.5
 License: GPLv2 or later
 
 WordPress plugin "Ayzeo GEO" (slug `ayzeo-geo-seo`). Analyze SEO and AI readiness, run AI visibility queries, and generate optimized content pages.
@@ -103,7 +103,7 @@ Daily limits for AI queries and platform scans depend on the plan of the connect
 
 - **WordPress Version**: 6.5 or higher
 - **PHP Version**: 7.4 or higher (tested on 7.4 to 8.4)
-- **Tested up to**: WordPress 7.1
+- **Tested up to**: WordPress 7.2
 - **Multisite**: single-site only
 
 ## Security Features
@@ -160,6 +160,10 @@ bash zip-plugin.sh               # build the distributable zip
 The plugin is organised in modules (`includes/Modules/*`) on top of a small foundation (`includes/Plugin.php`, `includes/Admin`, `includes/Api`). `CLAUDE.md` documents the module and screen contracts.
 
 ## Changelog
+
+### Version 1.2.5
+- Tested with WordPress 7.2 and PHP 8.6; CI lints and runs the framework-free suites on PHP 8.6 too.
+- `Tested up to` is declared only in `readme.txt`: Plugin Check now reports it as an error in the main plugin header (`plugin_header_tested_up_to_not_allowed`).
 
 ### Version 1.2.4
 - Site Audit fixes: a site-wide fallback that is already on (Open Graph, structured data) is no longer offered again for a check that still fails; `Registry::for_check()` moves on to the next fix or to advice (new `meta_description_advice`, `open_graph_advice`).

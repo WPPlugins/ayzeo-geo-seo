@@ -1,5 +1,8 @@
 == Changelog ==
 
+= 1.2.5 =
+* Compatibility: tested with WordPress 7.2 and PHP 8.6. No functional change.
+
 = 1.2.4 =
 * Fixed: the Site Audit no longer offers a fix that is already switched on. The Open Graph and structured data fallbacks give way to the next fix or to advice when a check still fails.
 * New: the meta description fix works on a home page that shows the latest posts, using the site tagline.

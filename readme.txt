@@ -2,9 +2,9 @@
 Contributors: ayzeo
 Tags: geo, llms-txt, ai-crawlers, indexnow, ai-visibility
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.4
+Stable tag: 1.2.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -117,14 +117,12 @@ Used only after you switch IndexNow on. The plugin sends the URLs you publish, u
 
 == Changelog ==
 
-= 1.2.4 =
-* Fixed: the Site Audit no longer offers a fix that is already switched on. The Open Graph and structured data fallbacks give way to the next fix or to advice when a check still fails.
-* New: the meta description fix works on a home page that shows the latest posts, using the site tagline.
-* New: an "Applied fix" button next to a check, so an applied fix can always be reviewed and reverted, also after the check passes.
+= 1.2.5 =
+* Compatibility: tested with WordPress 7.2 and PHP 8.6. No functional change.
 
 Older versions: see changelog.txt in the plugin folder.
 
 == Upgrade Notice ==
 
-= 1.2.4 =
-Fixes a Site Audit fix button that kept offering an already applied fix. Adds a home page meta description fix and a revert button.
+= 1.2.5 =
+Confirms compatibility with WordPress 7.2 and PHP 8.6. No functional change.
