@@ -4,7 +4,7 @@ Tags: geo, llms-txt, ai-crawlers, indexnow, ai-visibility
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.5
+Stable tag: 1.2.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -117,12 +117,14 @@ Used only after you switch IndexNow on. The plugin sends the URLs you publish, u
 
 == Changelog ==
 
-= 1.2.5 =
-* Compatibility: tested with WordPress 7.2 and PHP 8.6. No functional change.
+= 1.2.6 =
+* New: with a connected Ayzeo project, the deep scan results list "Content in Page Source" under AI readiness. The row shows how much of the page's main text is in the page source, how much only appears after JavaScript ran, and what the page source lacks, for example headings, FAQ answers or prices.
+* Fixed: the advice for "Explicit AI Bot Policy" said that wildcard rules are not respected by every crawler. That was wrong. It now gives the real reasons for a named block: a crawler with its own block ignores your wildcard rules, and without one it follows them.
+* Fixed: eight texts that still appeared in English on German sites are translated.
 
 Older versions: see changelog.txt in the plugin folder.
 
 == Upgrade Notice ==
 
-= 1.2.5 =
-Confirms compatibility with WordPress 7.2 and PHP 8.6. No functional change.
+= 1.2.6 =
+Shows whether a page's content is in the page source or only loaded by JavaScript, and corrects the advice on AI bot rules in robots.txt.

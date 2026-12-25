@@ -3,7 +3,7 @@
 Tested up to: 7.2
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 1.2.5
+Stable tag: 1.2.6
 License: GPLv2 or later
 
 WordPress plugin "Ayzeo GEO" (slug `ayzeo-geo-seo`). Analyze SEO and AI readiness, run AI visibility queries, and generate optimized content pages.
@@ -160,6 +160,11 @@ bash zip-plugin.sh               # build the distributable zip
 The plugin is organised in modules (`includes/Modules/*`) on top of a small foundation (`includes/Plugin.php`, `includes/Admin`, `includes/Api`). `CLAUDE.md` documents the module and screen contracts.
 
 ## Changelog
+
+### Version 1.2.6
+- Deep scan results: the platform check `has_content_in_source` is listed in the AI readiness group as "Content in Page Source" with its evidence (verdict, both word counts, share, what the source lacks); verdict `partial` is the row status `warn`, announced as "partly passed". A check the rulebook does not carry needs its group, label and evidence in `Modules/Analysis/Results.php`.
+- Audit catalogue: the copy of `has_explicit_ai_bot_policy` no longer claims that wildcard rules are not respected by every crawler (AYZEO-1130).
+- Translations: the template is generated with `wp i18n make-pot --ignore-domain` (the JavaScript wrapper passes no text domain at the call site); eight older strings got their German text.
 
 ### Version 1.2.5
 - Tested with WordPress 7.2 and PHP 8.6; CI lints and runs the framework-free suites on PHP 8.6 too.

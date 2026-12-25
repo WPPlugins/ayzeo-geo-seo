@@ -91,6 +91,9 @@ final class Results {
 					continue;
 				}
 				$status = $checks[ $field ] ? 'pass' : 'fail';
+				if ( 'fail' === $status && 'has_content_in_source' === $field && 'partial' === self::path( $details, 'contentSource.verdict' ) ) {
+					$status = 'warn';
+				}
 				$rows[] = array(
 					'key'      => $field,
 					'label'    => self::label( $field ),
@@ -258,7 +261,7 @@ final class Results {
 				}
 			}
 			if ( 'ai_readiness' === $group['key'] ) {
-				foreach ( array( 'has_ai_llmstxt', 'is_llmstxt_valid', 'has_ai_links' ) as $field ) {
+				foreach ( array( 'has_ai_llmstxt', 'is_llmstxt_valid', 'has_ai_links', 'has_content_in_source' ) as $field ) {
 					if ( ! isset( $known[ $field ] ) ) {
 						$fields[]        = $field;
 						$known[ $field ] = true;
@@ -308,6 +311,7 @@ final class Results {
 			'has_valid_og_meta_attrs'      => __( 'Valid Open Graph attributes', 'ayzeo-geo-seo' ),
 			'has_ai_llmstxt'               => __( 'llms.txt present', 'ayzeo-geo-seo' ),
 			'is_llmstxt_valid'             => __( 'Valid llms.txt', 'ayzeo-geo-seo' ),
+			'has_content_in_source'        => __( 'Content in Page Source', 'ayzeo-geo-seo' ),
 			'robots_allows_search_engines' => __( 'Search engine access', 'ayzeo-geo-seo' ),
 			'robots_allows_ai_crawlers'    => __( 'AI crawler access', 'ayzeo-geo-seo' ),
 			'has_valid_sitemap'            => __( 'Valid sitemap', 'ayzeo-geo-seo' ),
@@ -529,8 +533,68 @@ final class Results {
 				return self::summarize( isset( $sd['productCompleteness'] ) ? $sd['productCompleteness'] : null );
 			case 'has_author_attribution':
 				return self::summarize( isset( $sd['authorAttribution'] ) ? $sd['authorAttribution'] : null );
+			case 'has_content_in_source':
+				return self::content_source_evidence( isset( $details['contentSource'] ) && is_array( $details['contentSource'] ) ? $details['contentSource'] : array() );
 		}
 		return '';
+	}
+
+	/**
+	 * Evidence of the page source check, worded like the platform report:
+	 * verdict with the share, both word counts, what the source lacks.
+	 *
+	 * @param array $source scannerDetails.contentSource.
+	 * @return string Empty without a comparison (verdict unknown or no block).
+	 */
+	private static function content_source_evidence( array $source ) {
+		$share = self::number_or_dash( isset( $source['sharePercent'] ) ? $source['sharePercent'] : null );
+		switch ( isset( $source['verdict'] ) ? $source['verdict'] : '' ) {
+			case 'server':
+				/* translators: %s: share of the text in percent */
+				$parts = array( sprintf( __( 'In the page source (%s%% of the text).', 'ayzeo-geo-seo' ), $share ) );
+				break;
+			case 'partial':
+				/* translators: %s: share of the text in percent */
+				$parts = array( sprintf( __( 'Partly loaded by JavaScript: %s%% of the text is in the page source.', 'ayzeo-geo-seo' ), $share ) );
+				break;
+			case 'client':
+				/* translators: %s: share of the text in percent */
+				$parts = array( sprintf( __( 'Loaded by JavaScript only: %s%% of the text is in the page source.', 'ayzeo-geo-seo' ), $share ) );
+				break;
+			default:
+				return '';
+		}
+
+		if ( isset( $source['sourceWords'], $source['renderedWords'] ) ) {
+			$parts[] = sprintf(
+				/* translators: 1: words in the page source, 2: words after JavaScript ran */
+				__( 'Words of main text: %1$s in the page source, %2$s after JavaScript ran.', 'ayzeo-geo-seo' ),
+				self::number_or_dash( $source['sourceWords'] ),
+				self::number_or_dash( $source['renderedWords'] )
+			);
+		}
+
+		// Placeholders are named in a sentence of their own below.
+		$labels  = array(
+			'h1'       => 'H1',
+			'headings' => __( 'headings', 'ayzeo-geo-seo' ),
+			'faq'      => 'FAQ',
+			'prices'   => __( 'prices', 'ayzeo-geo-seo' ),
+			'json_ld'  => 'JSON-LD',
+		);
+		$missing = isset( $source['missingInSource'] ) && is_array( $source['missingInSource'] ) ? self::scalar_strings( $source['missingInSource'] ) : array();
+		$missing = array_values( array_intersect_key( $labels, array_flip( $missing ) ) );
+		if ( ! empty( $missing ) ) {
+			/* translators: %s: comma separated page parts, for example H1, headings, FAQ */
+			$parts[] = sprintf( __( 'Missing in the page source: %s.', 'ayzeo-geo-seo' ), implode( ', ', $missing ) );
+		}
+
+		$placeholders = isset( $source['placeholders'] ) && is_array( $source['placeholders'] ) ? self::scalar_strings( $source['placeholders'] ) : array();
+		if ( ! empty( $placeholders ) ) {
+			/* translators: %s: comma separated template placeholders, for example {{price}} */
+			$parts[] = sprintf( __( 'Unfilled in the page source: %s.', 'ayzeo-geo-seo' ), self::join_list( $placeholders ) );
+		}
+		return implode( ' ', $parts );
 	}
 
 	/**

@@ -1,5 +1,10 @@
 == Changelog ==
 
+= 1.2.6 =
+* New: with a connected Ayzeo project, the deep scan results list "Content in Page Source" under AI readiness. The row shows how much of the page's main text is in the page source, how much only appears after JavaScript ran, and what the page source lacks, for example headings, FAQ answers or prices.
+* Fixed: the advice for "Explicit AI Bot Policy" said that wildcard rules are not respected by every crawler. That was wrong. It now gives the real reasons for a named block: a crawler with its own block ignores your wildcard rules, and without one it follows them.
+* Fixed: eight texts that still appeared in English on German sites are translated.
+
 = 1.2.5 =
 * Compatibility: tested with WordPress 7.2 and PHP 8.6. No functional change.
 

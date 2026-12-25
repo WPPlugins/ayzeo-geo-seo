@@ -102,7 +102,7 @@ $analysis_post_id = isset( $data['post_id'] ) ? (int) $data['post_id'] : 0;
 					<div class="ayzeo-check ayzeo-check--<?php echo esc_attr( $check['status'] ); ?>" data-check="<?php echo esc_attr( $check['key'] ); ?>">
 						<span class="ayzeo-check__icon" aria-hidden="true"><?php Icons::render( isset( $status_icons[ $check['status'] ] ) ? $status_icons[ $check['status'] ] : 'info' ); ?></span>
 						<div class="ayzeo-check__body">
-							<div class="ayzeo-check__label"><?php echo esc_html( $check['label'] ); ?> <span class="screen-reader-text"><?php echo 'pass' === $check['status'] ? esc_html__( 'passed', 'ayzeo-geo-seo' ) : esc_html__( 'failed', 'ayzeo-geo-seo' ); ?></span></div>
+							<div class="ayzeo-check__label"><?php echo esc_html( $check['label'] ); ?> <span class="screen-reader-text"><?php echo 'pass' === $check['status'] ? esc_html__( 'passed', 'ayzeo-geo-seo' ) : ( 'warn' === $check['status'] ? esc_html__( 'partly passed', 'ayzeo-geo-seo' ) : esc_html__( 'failed', 'ayzeo-geo-seo' ) ); ?></span></div>
 							<?php if ( '' !== $check['evidence'] ) : ?>
 								<div class="ayzeo-check__evidence"><?php echo esc_html( $check['evidence'] ); ?></div>
 							<?php endif; ?>

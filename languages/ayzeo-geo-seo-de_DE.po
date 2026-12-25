@@ -5,6 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ayzeo GEO 1.2.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ayzeo-wordpress-plugin\n"
+"POT-Creation-Date: 2026-12-25T10:02:43+00:00\n"
+"PO-Revision-Date: 2026-10-31 12:00+0000\n"
 "Last-Translator: Ayzeo <support@ayzeo.com>\n"
 "Language-Team: Deutsch <de@li.org>\n"
 "Language: de_DE\n"
@@ -12,49 +14,42 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-09-07T06:22:26+00:00\n"
-"PO-Revision-Date: 2026-10-31 12:00+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: ayzeo-geo-seo\n"
 
 #. Plugin Name of the plugin
-#: ayzeo-geo-seo.php
-#: includes/Modules/Overview/DashboardWidget.php:79
+#: ayzeo-geo-seo.php:3 includes/Modules/Overview/DashboardWidget.php:79
 msgid "Ayzeo GEO"
 msgstr "Ayzeo GEO"
 
 #. Plugin URI of the plugin
-#: ayzeo-geo-seo.php
+#: ayzeo-geo-seo.php:4
 msgid "https://ayzeo.com/wordpress"
 msgstr "https://ayzeo.com/wordpress"
 
 #. Description of the plugin
-#: ayzeo-geo-seo.php
+#: ayzeo-geo-seo.php:5
 msgid "Generative Engine Optimisation for WordPress. Local site audit, llms.txt, indexing tools and, with an Ayzeo project, AI visibility and deep scans."
 msgstr "Generative Engine Optimisation für WordPress. Lokales Site Audit, llms.txt, Indexierungs-Tools und, mit einem Ayzeo-Projekt, KI-Sichtbarkeit und Tiefen-Scans."
 
 #. Author of the plugin
-#: ayzeo-geo-seo.php
-#: includes/Admin/Menu.php:154
-#: includes/Admin/Menu.php:155
+#: ayzeo-geo-seo.php:7 includes/Admin/Menu.php:154 includes/Admin/Menu.php:155
 #: includes/Admin/views/ayzeo-content.php:82
 #: includes/Modules/Audit/AuditModule.php:155
 #: includes/Modules/Audit/views/audit-report.php:125
-#: includes/Modules/IndexNow/IndexNowModule.php:695
+#: includes/Modules/IndexNow/IndexNowModule.php:696
 msgid "Ayzeo"
 msgstr "Ayzeo"
 
 #. Author URI of the plugin
-#: ayzeo-geo-seo.php
+#: ayzeo-geo-seo.php:8
 msgid "https://ayzeo.com"
 msgstr "https://ayzeo.com"
 
-#: includes/Admin/Ajax.php:103
-#: includes/Admin/Screens/Settings.php:211
-#: includes/Modules/Audit/AuditModule.php:453
-#: includes/Modules/Audit/AuditModule.php:499
-#: includes/Modules/Audit/AuditModule.php:947
-#: includes/Modules/Fixes/FixesModule.php:353
+#: includes/Admin/Ajax.php:103 includes/Admin/Screens/Settings.php:211
+#: includes/Modules/Audit/AuditModule.php:518
+#: includes/Modules/Audit/AuditModule.php:993
+#: includes/Modules/Fixes/FixesModule.php:371
 msgid "You are not allowed to do this."
 msgstr "Sie sind dazu nicht berechtigt."
 
@@ -62,8 +57,7 @@ msgstr "Sie sind dazu nicht berechtigt."
 msgid "Something went wrong on the server. Enable WP_DEBUG for details."
 msgstr "Auf dem Server ist ein Fehler aufgetreten. Aktivieren Sie WP_DEBUG für Details."
 
-#: includes/Admin/Menu.php:204
-#: includes/Admin/Screens/Settings.php:47
+#: includes/Admin/Menu.php:204 includes/Admin/Screens/Settings.php:47
 msgid "Settings"
 msgstr "Einstellungen"
 
@@ -83,7 +77,7 @@ msgid "Technical checks of your most important pages, run on your own server."
 msgstr "Technische Prüfungen Ihrer wichtigsten Seiten, ausgeführt auf Ihrem eigenen Server."
 
 #: includes/Admin/Screens/Content.php:40
-#: includes/Admin/views/ayzeo-overview.php:94
+#: includes/Admin/views/ayzeo-overview.php:93
 msgid "AI Content"
 msgstr "KI-Inhalte"
 
@@ -93,6 +87,7 @@ msgstr "Befragen Sie KI-Modelle zu Ihrem Markt und machen Sie aus den Antworten 
 
 #: includes/Admin/Screens/Content.php:91
 #: includes/Modules/Analysis/views/technical-score-card.php:56
+#: assets/js/content.js:59 assets/js/overview.js:260
 msgid "Open on Ayzeo"
 msgstr "In Ayzeo öffnen"
 
@@ -130,11 +125,11 @@ msgstr "Übersicht"
 msgid "Your site at a glance: connection, technical readiness, AI visibility and the next steps."
 msgstr "Ihre Website auf einen Blick: Verbindung, technische Bereitschaft, KI-Sichtbarkeit und die nächsten Schritte."
 
-#: includes/Admin/Screens/Overview.php:92
+#: includes/Admin/Screens/Overview.php:98
 msgid "Open Ayzeo dashboard"
 msgstr "Ayzeo-Dashboard öffnen"
 
-#: includes/Admin/Screens/Overview.php:100
+#: includes/Admin/Screens/Overview.php:106
 msgid "Connect Ayzeo"
 msgstr "Ayzeo verbinden"
 
@@ -156,7 +151,7 @@ msgstr "Projekteinstellungen auf Ayzeo"
 msgid "Enter a token to test."
 msgstr "Geben Sie einen Token ein, um ihn zu testen."
 
-#: includes/Admin/Screens/Settings.php:124
+#: includes/Admin/Screens/Settings.php:124 assets/js/settings.js:57
 msgid "Token is valid."
 msgstr "Der Token ist gültig."
 
@@ -337,7 +332,7 @@ msgstr "Markdown kopieren"
 msgid "Create post"
 msgstr "Beitrag erstellen"
 
-#: includes/Admin/views/ayzeo-content.php:161
+#: includes/Admin/views/ayzeo-content.php:161 assets/js/content.js:171
 msgid "Content details"
 msgstr "Inhaltsdetails"
 
@@ -345,7 +340,8 @@ msgstr "Inhaltsdetails"
 #: includes/Admin/views/ayzeo-content.php:198
 #: includes/Admin/views/ayzeo-content.php:244
 #: includes/Modules/Analysis/views/analysis-drawer.php:26
-#: includes/Modules/Audit/views/audit-screen.php:320
+#: includes/Modules/Audit/views/audit-screen.php:328 assets/js/audit.js:53
+#: assets/js/fixes.js:35 assets/js/fixes.js:41 assets/js/shared/ui.js:287
 msgid "Close"
 msgstr "Schließen"
 
@@ -402,7 +398,7 @@ msgid "Create"
 msgstr "Erstellen"
 
 #: includes/Admin/views/ayzeo-content.php:228
-#: includes/Modules/Audit/views/audit-screen.php:41
+#: includes/Modules/Audit/views/audit-screen.php:41 assets/js/shared/ui.js:290
 msgid "Cancel"
 msgstr "Abbrechen"
 
@@ -411,7 +407,7 @@ msgstr "Abbrechen"
 msgid "Preview"
 msgstr "Vorschau"
 
-#: includes/Admin/views/ayzeo-content.php:243
+#: includes/Admin/views/ayzeo-content.php:243 assets/js/content.js:120
 msgid "AI answer"
 msgstr "KI-Antwort"
 
@@ -540,121 +536,122 @@ msgstr "IndexNow, der KI-Crawler-Helfer und der llms.txt-Editor erscheinen hier.
 msgid "Indexing tools"
 msgstr "Indexierungs-Tools"
 
-#: includes/Admin/views/ayzeo-overview.php:27
+#: includes/Admin/views/ayzeo-overview.php:26
 #: includes/Modules/Overview/views/geo-section.php:46
 msgid "GEO Overview needs the Pro plan"
 msgstr "Die GEO-Übersicht erfordert den Pro-Tarif"
 
-#: includes/Admin/views/ayzeo-overview.php:28
+#: includes/Admin/views/ayzeo-overview.php:27
 msgid "Pro adds AI visibility share, mention and citation rates, competitor ranking and prompt tracking, right here in WordPress."
 msgstr "Pro ergänzt KI-Sichtbarkeitsanteil, Erwähnungs- und Zitationsrate, Wettbewerber-Ranking und Prompt-Tracking, direkt hier in WordPress."
 
-#: includes/Admin/views/ayzeo-overview.php:30
+#: includes/Admin/views/ayzeo-overview.php:29
 #: includes/Modules/Overview/views/dashboard-widget.php:77
 #: includes/Modules/Overview/views/geo-section.php:49
+#: assets/js/shared/ui.js:457
 msgid "See plans"
 msgstr "Tarife ansehen"
 
-#: includes/Admin/views/ayzeo-overview.php:49
+#: includes/Admin/views/ayzeo-overview.php:48
 msgid "GEO Overview"
 msgstr "GEO-Übersicht"
 
-#: includes/Admin/views/ayzeo-overview.php:50
+#: includes/Admin/views/ayzeo-overview.php:49
 msgid "Open citation analytics"
 msgstr "Zitations-Analytics öffnen"
 
-#: includes/Admin/views/ayzeo-overview.php:52
+#: includes/Admin/views/ayzeo-overview.php:51
 msgid "Visibility, mention and citation KPIs arrive in this spot with the next plugin update. Until then the full analysis is on ayzeo.com."
 msgstr "Die KPIs zu Sichtbarkeit, Erwähnungen und Zitationen erscheinen an dieser Stelle mit dem nächsten Plugin-Update. Bis dahin finden Sie die vollständige Analyse auf ayzeo.com."
 
-#: includes/Admin/views/ayzeo-overview.php:65
+#: includes/Admin/views/ayzeo-overview.php:64
 msgid "Everything on this side runs on your server. Connecting adds the Ayzeo platform on top: AI checks with suggested fixes, one-click fixes and AI visibility."
 msgstr "Alles auf dieser Seite läuft auf Ihrem Server. Eine Verbindung ergänzt die Ayzeo-Plattform darüber hinaus: KI-Prüfungen mit Korrekturvorschlägen, Ein-Klick-Korrekturen und KI-Sichtbarkeit."
 
-#: includes/Admin/views/ayzeo-overview.php:72
+#: includes/Admin/views/ayzeo-overview.php:71
 msgid "Connected project"
 msgstr "Verbundenes Projekt"
 
-#: includes/Admin/views/ayzeo-overview.php:73
+#: includes/Admin/views/ayzeo-overview.php:72
 msgid "Manage connection"
 msgstr "Verbindung verwalten"
 
-#: includes/Admin/views/ayzeo-overview.php:76
+#: includes/Admin/views/ayzeo-overview.php:75
 #: includes/Admin/views/ayzeo-settings.php:35
 msgid "Project"
 msgstr "Projekt"
 
-#: includes/Admin/views/ayzeo-overview.php:78
+#: includes/Admin/views/ayzeo-overview.php:77
 #: includes/Admin/views/ayzeo-settings.php:37
 msgid "Domain"
 msgstr "Domain"
 
-#: includes/Admin/views/ayzeo-overview.php:80
+#: includes/Admin/views/ayzeo-overview.php:79
 #: includes/Admin/views/ayzeo-settings.php:39
 msgid "Plan"
 msgstr "Tarif"
 
-#: includes/Admin/views/ayzeo-overview.php:83
+#: includes/Admin/views/ayzeo-overview.php:82
 #: includes/Admin/views/ayzeo-settings.php:65
 msgid "AI models"
 msgstr "KI-Modelle"
 
-#: includes/Admin/views/ayzeo-overview.php:86
+#: includes/Admin/views/ayzeo-overview.php:85
 msgid "Tracked prompts"
 msgstr "Getrackte Prompts"
 
-#: includes/Admin/views/ayzeo-overview.php:89
+#: includes/Admin/views/ayzeo-overview.php:88
 msgid "Manage"
 msgstr "Verwalten"
 
-#: includes/Admin/views/ayzeo-overview.php:93
+#: includes/Admin/views/ayzeo-overview.php:92
 #: includes/Admin/views/ayzeo-settings.php:84
 msgid "Dashboard"
 msgstr "Dashboard"
 
-#: includes/Admin/views/ayzeo-overview.php:110
+#: includes/Admin/views/ayzeo-overview.php:109
 msgid "Next steps"
 msgstr "Nächste Schritte"
 
-#: includes/Admin/views/ayzeo-overview.php:116
-#: includes/Modules/Audit/Catalogue.php:143
+#: includes/Admin/views/ayzeo-overview.php:115
+#: includes/Modules/Audit/Catalogue.php:149
 msgid "Publish an llms.txt"
 msgstr "Eine llms.txt veröffentlichen"
 
-#: includes/Admin/views/ayzeo-overview.php:117
+#: includes/Admin/views/ayzeo-overview.php:116
 msgid "Tell AI assistants what your site is about in plain text."
 msgstr "Sagen Sie KI-Assistenten in einfachem Text, worum es auf Ihrer Website geht."
 
-#: includes/Admin/views/ayzeo-overview.php:123
+#: includes/Admin/views/ayzeo-overview.php:122
 #: includes/Modules/Audit/views/audit-overview-card.php:61
 msgid "Run the Site Audit"
 msgstr "Das Site Audit starten"
 
-#: includes/Admin/views/ayzeo-overview.php:124
+#: includes/Admin/views/ayzeo-overview.php:123
 msgid "Check titles, structured data, headings and crawler access of your key pages."
 msgstr "Prüfen Sie Titel, strukturierte Daten, Überschriften und Crawler-Zugriff Ihrer wichtigsten Seiten."
 
-#: includes/Admin/views/ayzeo-overview.php:131
+#: includes/Admin/views/ayzeo-overview.php:130
 msgid "Connect Ayzeo for AI checks"
 msgstr "Ayzeo für KI-Prüfungen verbinden"
 
-#: includes/Admin/views/ayzeo-overview.php:132
+#: includes/Admin/views/ayzeo-overview.php:131
 msgid "Deep scans, AI visibility queries and content pages need a connected project."
 msgstr "Tiefen-Scans, KI-Sichtbarkeitsabfragen und Inhaltsseiten benötigen ein verbundenes Projekt."
 
-#: includes/Admin/views/ayzeo-overview.php:134
+#: includes/Admin/views/ayzeo-overview.php:133
 msgid "Track the prompts your customers ask"
 msgstr "Tracken Sie die Prompts, die Ihre Kundschaft stellt"
 
-#: includes/Admin/views/ayzeo-overview.php:135
+#: includes/Admin/views/ayzeo-overview.php:134
 msgid "More tracked prompts make the visibility, mention and citation rates above more reliable."
 msgstr "Mehr getrackte Prompts machen die Sichtbarkeits-, Erwähnungs- und Zitationsraten oben verlässlicher."
 
-#: includes/Admin/views/ayzeo-overview.php:137
+#: includes/Admin/views/ayzeo-overview.php:136
 msgid "Ask an AI model about your market"
 msgstr "Befragen Sie ein KI-Modell zu Ihrem Markt"
 
-#: includes/Admin/views/ayzeo-overview.php:138
+#: includes/Admin/views/ayzeo-overview.php:137
 msgid "See whether your site shows up in the answer and where the sources point."
 msgstr "Sehen Sie, ob Ihre Website in der Antwort auftaucht und wohin die Quellen zeigen."
 
@@ -662,8 +659,7 @@ msgstr "Sehen Sie, ob Ihre Website in der Antwort auftaucht und wohin die Quelle
 msgid "Connection"
 msgstr "Verbindung"
 
-#: includes/Admin/views/ayzeo-settings.php:27
-#: includes/Api/ProjectInfo.php:336
+#: includes/Admin/views/ayzeo-settings.php:27 includes/Api/ProjectInfo.php:336
 msgid "Connected"
 msgstr "Verbunden"
 
@@ -702,18 +698,12 @@ msgstr "Plattform-Scans:"
 msgid "Available for AI queries: %s"
 msgstr "Verfügbar für KI-Abfragen: %s"
 
-#. translators: %s: comma separated model keys
-#. translators: 1: number of blocks, 2: number of parse errors, 3: list of schema types
-#. translators: 1: percent, 2: missing fields
-#. translators: 1: social links on the page, 2: sameAs entries, 3: missing profiles
-#. translators: 1: headers present, 2: headers total, 3: missing headers
 #: includes/Admin/views/ayzeo-settings.php:72
-#: includes/Modules/Audit/Report.php:441
-#: includes/Modules/Audit/Report.php:462
-#: includes/Modules/Audit/Report.php:469
-#: includes/Modules/Audit/Report.php:537
+#: includes/Modules/Audit/Report.php:459 includes/Modules/Audit/Report.php:480
+#: includes/Modules/Audit/Report.php:487 includes/Modules/Audit/Report.php:560
 #: includes/Modules/IndexNow/views/indexnow-tab.php:124
 #: includes/Modules/IndexNow/views/overview-card.php:52
+#: assets/js/indexnow.js:75
 msgid "none"
 msgstr "keine"
 
@@ -741,7 +731,7 @@ msgstr "Abrechnung"
 msgid "Refresh info"
 msgstr "Infos aktualisieren"
 
-#: includes/Admin/views/ayzeo-settings.php:89
+#: includes/Admin/views/ayzeo-settings.php:89 assets/js/settings.js:104
 msgid "Disconnect"
 msgstr "Trennen"
 
@@ -790,7 +780,7 @@ msgid "Preferences"
 msgstr "Voreinstellungen"
 
 #: includes/Admin/views/ayzeo-settings.php:124
-#: includes/Modules/Audit/views/audit-screen.php:276
+#: includes/Modules/Audit/views/audit-screen.php:284
 msgid "Pages per audit"
 msgstr "Seiten pro Audit"
 
@@ -803,7 +793,7 @@ msgid "Schedule"
 msgstr "Zeitplan"
 
 #: includes/Admin/views/ayzeo-settings.php:130
-#: includes/Modules/Audit/views/audit-screen.php:281
+#: includes/Modules/Audit/views/audit-screen.php:289
 msgid "Run the audit once a week"
 msgstr "Das Audit einmal pro Woche ausführen"
 
@@ -871,12 +861,12 @@ msgstr "Erweiterungen"
 msgid "Loopback"
 msgstr "Loopback"
 
-#: includes/Admin/views/ayzeo-settings.php:202
+#: includes/Admin/views/ayzeo-settings.php:202 assets/js/settings.js:146
 msgid "OK"
 msgstr "OK"
 
 #: includes/Admin/views/ayzeo-settings.php:202
-#: includes/Modules/IndexNow/IndexNowModule.php:1007
+#: includes/Modules/IndexNow/IndexNowModule.php:1008 assets/js/settings.js:146
 msgid "Failed"
 msgstr "Fehlgeschlagen"
 
@@ -968,8 +958,8 @@ msgstr "nicht verfügbar"
 #: includes/Modules/Audit/views/audit-column.php:20
 #: includes/Modules/Audit/views/audit-meta-box.php:28
 #: includes/Modules/Audit/views/audit-report.php:37
-#: includes/Modules/Audit/views/audit-report.php:201
-#: includes/Modules/Audit/views/audit-screen.php:181
+#: includes/Modules/Audit/views/audit-report.php:209
+#: includes/Modules/Audit/views/audit-screen.php:181 assets/js/audit.js:123
 msgid "n/a"
 msgstr "k. A."
 
@@ -1002,12 +992,12 @@ msgid "The API token is invalid or was revoked. Create a new token in the Ayzeo 
 msgstr "Der API-Token ist ungültig oder wurde widerrufen. Erstellen Sie in den Ayzeo-Projekteinstellungen einen neuen Token."
 
 #: includes/Api/ErrorMapper.php:137
-#: includes/Modules/Analysis/AnalysisModule.php:800
-#: includes/Modules/Audit/AuditModule.php:576
+#: includes/Modules/Analysis/AnalysisModule.php:806
+#: includes/Modules/Audit/AuditModule.php:596
 #: includes/Modules/Content/ContentModule.php:334
 #: includes/Modules/Llms/LlmsModule.php:211
-#: includes/Modules/Overview/OverviewModule.php:318
-#: includes/Modules/Robots/RobotsModule.php:286
+#: includes/Modules/Overview/OverviewModule.php:352
+#: includes/Modules/Robots/RobotsModule.php:287
 msgid "Connect your Ayzeo project first. Add an API token under Ayzeo, Settings."
 msgstr "Verbinden Sie zuerst Ihr Ayzeo-Projekt. Fügen Sie unter Ayzeo, Einstellungen einen API-Token hinzu."
 
@@ -1093,7 +1083,7 @@ msgid "Pass an analysis id or a URL."
 msgstr "Übergeben Sie eine Analyse-ID oder eine URL."
 
 #: includes/Modules/Analysis/AnalysisModule.php:271
-#: includes/Modules/Analysis/AnalysisModule.php:647
+#: includes/Modules/Analysis/AnalysisModule.php:651
 msgid "The analysis id is missing."
 msgstr "Die Analyse-ID fehlt."
 
@@ -1114,402 +1104,450 @@ msgstr "Dieser Scan enthält keinen Vorschlag für diese Korrektur."
 msgid "Fix request sent."
 msgstr "Korrekturanfrage gesendet."
 
-#: includes/Modules/Analysis/AnalysisModule.php:601
+#: includes/Modules/Analysis/AnalysisModule.php:605
 msgid "Deep scan with Ayzeo"
 msgstr "Tiefen-Scan mit Ayzeo"
 
-#: includes/Modules/Analysis/AnalysisModule.php:633
+#: includes/Modules/Analysis/AnalysisModule.php:637
 msgid "The URL to scan is missing."
 msgstr "Die zu scannende URL fehlt."
 
-#: includes/Modules/Analysis/AnalysisModule.php:658
+#: includes/Modules/Analysis/AnalysisModule.php:664
 msgid "Analysis loaded."
 msgstr "Analyse geladen."
 
-#: includes/Modules/Analysis/AnalysisModule.php:685
+#. translators: %s: score in percent
+#: includes/Modules/Analysis/AnalysisModule.php:691
+#: assets/js/list-actions.js:42
 msgid "Scan complete."
 msgstr "Scan abgeschlossen."
 
-#: includes/Modules/Analysis/AnalysisModule.php:717
+#: includes/Modules/Analysis/AnalysisModule.php:723 assets/js/analysis.js:96
 msgid "The scan is taking longer than ten minutes. Check the analyses on Ayzeo later."
 msgstr "Der Scan dauert länger als zehn Minuten. Sehen Sie später in den Analysen auf Ayzeo nach."
 
-#: includes/Modules/Analysis/AnalysisModule.php:719
+#: includes/Modules/Analysis/AnalysisModule.php:725
 msgid "Ayzeo skipped this scan. Try again later."
 msgstr "Ayzeo hat diesen Scan übersprungen. Versuchen Sie es später erneut."
 
-#: includes/Modules/Analysis/AnalysisModule.php:721
+#: includes/Modules/Analysis/AnalysisModule.php:727
 msgid "The deep scan failed on Ayzeo. Try again in a few minutes."
 msgstr "Der Tiefen-Scan ist auf Ayzeo fehlgeschlagen. Versuchen Sie es in ein paar Minuten erneut."
 
 #. translators: %s: score in percent
-#: includes/Modules/Analysis/AnalysisModule.php:727
+#: includes/Modules/Analysis/AnalysisModule.php:733 assets/js/analysis.js:164
 msgid "Deep scan complete."
 msgstr "Tiefen-Scan abgeschlossen."
 
-#. translators: %s: score in percent
-#: includes/Modules/Analysis/AnalysisModule.php:727
+#: includes/Modules/Analysis/AnalysisModule.php:733
 #, php-format
 msgid "Deep scan complete. Score: %s%%"
 msgstr "Tiefen-Scan abgeschlossen. Score: %s%%"
 
 #. translators: 1: scans used today, 2: daily scan limit
-#: includes/Modules/Analysis/AnalysisModule.php:821
+#: includes/Modules/Analysis/AnalysisModule.php:827
 #, php-format
 msgid "Daily deep scan limit reached: %1$s of %2$s scans used today. It resets at midnight UTC."
 msgstr "Tageslimit für Tiefen-Scans erreicht: %1$s von %2$s Scans heute verbraucht. Es wird um Mitternacht UTC zurückgesetzt."
 
-#: includes/Modules/Analysis/Results.php:148
+#: includes/Modules/Analysis/Results.php:151
 msgid "Other checks"
 msgstr "Weitere Prüfungen"
 
-#: includes/Modules/Analysis/Results.php:280
-#: includes/Modules/Audit/Catalogue.php:87
+#: includes/Modules/Analysis/Results.php:287
+#: includes/Modules/Audit/Catalogue.php:93
 msgid "Technical"
 msgstr "Technisch"
 
-#: includes/Modules/Analysis/Results.php:294
+#: includes/Modules/Analysis/Results.php:301
 msgid "Valuable unique content"
 msgstr "Wertvolle, eigenständige Inhalte"
 
-#: includes/Modules/Analysis/Results.php:295
+#: includes/Modules/Analysis/Results.php:302
 msgid "SEO optimized"
 msgstr "SEO-optimiert"
 
-#: includes/Modules/Analysis/Results.php:296
+#: includes/Modules/Analysis/Results.php:303
 msgid "Search engine relevance"
 msgstr "Relevanz für Suchmaschinen"
 
-#: includes/Modules/Analysis/Results.php:297
+#: includes/Modules/Analysis/Results.php:304
 msgid "LLM and chatbot relevance"
 msgstr "Relevanz für LLMs und Chatbots"
 
-#: includes/Modules/Analysis/Results.php:298
+#: includes/Modules/Analysis/Results.php:305
 msgid "Valid title"
 msgstr "Titel gültig"
 
-#: includes/Modules/Analysis/Results.php:299
+#: includes/Modules/Analysis/Results.php:306
 msgid "Valid meta attributes"
 msgstr "Meta-Attribute gültig"
 
-#: includes/Modules/Analysis/Results.php:300
-#: includes/Modules/Audit/Catalogue.php:133
+#: includes/Modules/Analysis/Results.php:307
+#: includes/Modules/Audit/Catalogue.php:139
 msgid "Valid JSON-LD"
 msgstr "JSON-LD gültig"
 
-#: includes/Modules/Analysis/Results.php:301
+#: includes/Modules/Analysis/Results.php:308
 msgid "AI files present"
 msgstr "KI-Dateien vorhanden"
 
-#: includes/Modules/Analysis/Results.php:302
+#: includes/Modules/Analysis/Results.php:309
 msgid "AI comparison page linked"
 msgstr "KI-Vergleichsseite verlinkt"
 
-#: includes/Modules/Analysis/Results.php:303
+#: includes/Modules/Analysis/Results.php:310
 msgid "Valid meta robots attributes"
 msgstr "Meta-Robots-Attribute gültig"
 
-#: includes/Modules/Analysis/Results.php:304
+#: includes/Modules/Analysis/Results.php:311
 msgid "Valid Open Graph attributes"
 msgstr "Open-Graph-Attribute gültig"
 
-#: includes/Modules/Analysis/Results.php:305
+#: includes/Modules/Analysis/Results.php:312
 msgid "llms.txt present"
 msgstr "llms.txt vorhanden"
 
-#: includes/Modules/Analysis/Results.php:306
+#: includes/Modules/Analysis/Results.php:313
 msgid "Valid llms.txt"
 msgstr "llms.txt gültig"
 
-#: includes/Modules/Analysis/Results.php:307
+#: includes/Modules/Analysis/Results.php:314
+msgid "Content in Page Source"
+msgstr "Inhalt im Seitenquelltext"
+
+#: includes/Modules/Analysis/Results.php:315
 msgid "Search engine access"
 msgstr "Zugriff für Suchmaschinen"
 
-#: includes/Modules/Analysis/Results.php:308
+#: includes/Modules/Analysis/Results.php:316
 msgid "AI crawler access"
 msgstr "Zugriff für KI-Crawler"
 
-#: includes/Modules/Analysis/Results.php:309
+#: includes/Modules/Analysis/Results.php:317
 msgid "Valid sitemap"
 msgstr "Sitemap gültig"
 
-#: includes/Modules/Analysis/Results.php:310
+#: includes/Modules/Analysis/Results.php:318
 msgid "Sitemap declared in robots.txt"
 msgstr "Sitemap in der robots.txt deklariert"
 
-#: includes/Modules/Analysis/Results.php:311
-#: includes/Modules/Audit/Catalogue.php:135
+#: includes/Modules/Analysis/Results.php:319
+#: includes/Modules/Audit/Catalogue.php:141
 msgid "Valid JSON-LD URLs"
 msgstr "JSON-LD-URLs gültig"
 
-#: includes/Modules/Analysis/Results.php:312
+#: includes/Modules/Analysis/Results.php:320
 msgid "Complete product schema"
 msgstr "Product-Schema vollständig"
 
-#: includes/Modules/Analysis/Results.php:313
+#: includes/Modules/Analysis/Results.php:321
 msgid "OG type match"
 msgstr "og:type passend"
 
-#: includes/Modules/Analysis/Results.php:314
+#: includes/Modules/Analysis/Results.php:322
 msgid "sameAs consistency"
 msgstr "sameAs konsistent"
 
-#: includes/Modules/Analysis/Results.php:315
+#: includes/Modules/Analysis/Results.php:323
 msgid "Author attribution"
 msgstr "Autorenangabe"
 
-#: includes/Modules/Analysis/Results.php:316
+#: includes/Modules/Analysis/Results.php:324
 msgid "No duplicate meta"
 msgstr "Keine doppelten Meta-Tags"
 
-#: includes/Modules/Analysis/Results.php:317
+#: includes/Modules/Analysis/Results.php:325
 msgid "Valid canonical"
 msgstr "Canonical gültig"
 
-#: includes/Modules/Analysis/Results.php:318
+#: includes/Modules/Analysis/Results.php:326
 msgid "Valid heading hierarchy"
 msgstr "Überschriftenhierarchie gültig"
 
-#: includes/Modules/Analysis/Results.php:319
+#: includes/Modules/Analysis/Results.php:327
 msgid "Valid meta lengths"
 msgstr "Meta-Längen gültig"
 
-#: includes/Modules/Analysis/Results.php:320
+#: includes/Modules/Analysis/Results.php:328
 msgid "Image alt coverage"
 msgstr "Alt-Abdeckung der Bilder"
 
-#: includes/Modules/Analysis/Results.php:321
+#: includes/Modules/Analysis/Results.php:329
 msgid "Content freshness"
 msgstr "Aktualität der Inhalte"
 
-#: includes/Modules/Analysis/Results.php:322
+#: includes/Modules/Analysis/Results.php:330
 #: includes/Modules/Robots/views/robots-tab.php:154
 msgid "Explicit AI bot policy"
 msgstr "Explizite Richtlinie für KI-Bots"
 
-#: includes/Modules/Analysis/Results.php:323
+#: includes/Modules/Analysis/Results.php:331
 msgid "HTTPS enforced"
 msgstr "HTTPS erzwungen"
 
-#: includes/Modules/Analysis/Results.php:324
+#: includes/Modules/Analysis/Results.php:332
 msgid "No mixed content"
 msgstr "Kein Mixed Content"
 
-#: includes/Modules/Analysis/Results.php:325
+#: includes/Modules/Analysis/Results.php:333
 msgid "Security headers"
 msgstr "Security-Header"
 
-#: includes/Modules/Analysis/Results.php:326
+#: includes/Modules/Analysis/Results.php:334
 msgid "No broken links"
 msgstr "Keine defekten Links"
 
-#: includes/Modules/Analysis/Results.php:327
+#: includes/Modules/Analysis/Results.php:335
 msgid "Clean redirects"
 msgstr "Saubere Weiterleitungen"
 
-#: includes/Modules/Analysis/Results.php:328
+#: includes/Modules/Analysis/Results.php:336
 msgid "No render-blocking resources"
 msgstr "Keine renderblockierenden Ressourcen"
 
-#: includes/Modules/Analysis/Results.php:329
+#: includes/Modules/Analysis/Results.php:337
 msgid "Performance rating"
 msgstr "Performance-Bewertung"
 
-#: includes/Modules/Analysis/Results.php:330
+#: includes/Modules/Analysis/Results.php:338
 msgid "Largest Contentful Paint"
 msgstr "Largest Contentful Paint"
 
-#: includes/Modules/Analysis/Results.php:331
+#: includes/Modules/Analysis/Results.php:339
 msgid "Cumulative Layout Shift"
 msgstr "Cumulative Layout Shift"
 
-#: includes/Modules/Analysis/Results.php:332
+#: includes/Modules/Analysis/Results.php:340
 msgid "Total Blocking Time"
 msgstr "Total Blocking Time"
 
-#: includes/Modules/Analysis/Results.php:333
+#: includes/Modules/Analysis/Results.php:341
 msgid "DOM nodes"
 msgstr "DOM-Knoten"
 
-#: includes/Modules/Analysis/Results.php:351
+#: includes/Modules/Analysis/Results.php:359
 msgid "Foundation"
 msgstr "Basis"
 
-#: includes/Modules/Analysis/Results.php:353
-#: includes/Modules/Audit/Catalogue.php:86
+#: includes/Modules/Analysis/Results.php:361
+#: includes/Modules/Audit/Catalogue.php:92
 msgid "AI readiness"
 msgstr "KI-Bereitschaft"
 
-#: includes/Modules/Analysis/Results.php:355
+#: includes/Modules/Analysis/Results.php:363
 msgid "Content quality"
 msgstr "Inhaltsqualität"
 
-#: includes/Modules/Analysis/Results.php:377
-#: includes/Modules/Audit/Report.php:379
+#: includes/Modules/Analysis/Results.php:388
+#: includes/Modules/Audit/Report.php:397
 msgid "No title tag found."
 msgstr "Kein Title-Tag gefunden."
 
 #. translators: 1: yes or no, 2: yes or no, 3: yes or no
-#: includes/Modules/Analysis/Results.php:385
+#: includes/Modules/Analysis/Results.php:396
 #, php-format
 msgid "Description: %1$s, robots: %2$s, og:description: %3$s"
 msgstr "Description: %1$s, robots: %2$s, og:description: %3$s"
 
 #. translators: 1: title length, 2: description length
-#: includes/Modules/Analysis/Results.php:397
+#: includes/Modules/Analysis/Results.php:408
 #, php-format
 msgid "Title %1$s characters (30 to 60), description %2$s characters (max. 160)"
 msgstr "Titel %1$s Zeichen (30 bis 60), Description %2$s Zeichen (max. 160)"
 
 #. translators: 1: title tag count, 2: description tag count, 3: robots tag count
-#: includes/Modules/Analysis/Results.php:408
+#: includes/Modules/Analysis/Results.php:419
 #, php-format
 msgid "%1$s title, %2$s description and %3$s robots tags"
 msgstr "%1$s title-, %2$s description- und %3$s robots-Tags"
 
-#: includes/Modules/Analysis/Results.php:415
-#: includes/Modules/Audit/Report.php:414
+#: includes/Modules/Analysis/Results.php:429
+#: includes/Modules/Audit/Report.php:432
 msgid "No canonical link found."
 msgstr "Kein Canonical-Link gefunden."
 
 #. translators: 1: number of H1 headings, 2: number of skipped heading levels
-#: includes/Modules/Analysis/Results.php:424
+#: includes/Modules/Analysis/Results.php:438
 #, php-format
 msgid "%1$s H1, %2$s skipped levels"
 msgstr "%1$s H1, %2$s übersprungene Ebenen"
 
 #. translators: 1: number of images, 2: images without alt attribute, 3: coverage in percent
-#: includes/Modules/Analysis/Results.php:435
+#: includes/Modules/Analysis/Results.php:449
 #, php-format
 msgid "%1$s images, %2$s without alt, %3$s%% covered"
 msgstr "%1$s Bilder, %2$s ohne alt, %3$s%% abgedeckt"
 
 #. translators: 1: blocking scripts, 2: blocking stylesheets
-#: includes/Modules/Analysis/Results.php:447
+#: includes/Modules/Analysis/Results.php:461
 #, php-format
 msgid "%1$s blocking scripts, %2$s blocking stylesheets in the head"
 msgstr "%1$s blockierende Skripte, %2$s blockierende Stylesheets im Head"
 
 #. translators: 1: number of JSON-LD blocks, 2: comma separated types
-#: includes/Modules/Analysis/Results.php:458
+#: includes/Modules/Analysis/Results.php:472
 #, php-format
 msgid "%1$s JSON-LD blocks: %2$s"
 msgstr "%1$s JSON-LD-Blöcke: %2$s"
 
-#. translators: 1: number of JSON-LD blocks, 2: comma separated types
-#: includes/Modules/Analysis/Results.php:458
+#: includes/Modules/Analysis/Results.php:472
 msgid "no types"
 msgstr "keine Typen"
 
 #. translators: %s: comma separated URLs
-#: includes/Modules/Analysis/Results.php:463
+#: includes/Modules/Analysis/Results.php:477
 #, php-format
 msgid "Pointing to another host: %s"
 msgstr "Zeigt auf einen anderen Host: %s"
 
 #. translators: %s: number of URLs
-#: includes/Modules/Analysis/Results.php:467
+#: includes/Modules/Analysis/Results.php:481
 #, php-format
 msgid "%s URLs in structured data"
 msgstr "%s URLs in den strukturierten Daten"
 
 #. translators: %s: og:type value
-#: includes/Modules/Analysis/Results.php:471
-#: includes/Modules/Audit/Report.php:465
+#: includes/Modules/Analysis/Results.php:486
+#: includes/Modules/Audit/Report.php:483
 #, php-format
 msgid "og:type is \"%s\""
 msgstr "og:type ist „%s“"
 
-#. translators: %s: og:type value
-#: includes/Modules/Analysis/Results.php:471
+#: includes/Modules/Analysis/Results.php:488
 msgid "No og:type tag."
 msgstr "Kein og:type-Tag."
 
 #. translators: %s: comma separated profile URLs
-#: includes/Modules/Analysis/Results.php:476
+#: includes/Modules/Analysis/Results.php:493
 #, php-format
 msgid "Missing from sameAs: %s"
 msgstr "Fehlt in sameAs: %s"
 
 #. translators: %s: number of social profile links
-#: includes/Modules/Analysis/Results.php:480
+#: includes/Modules/Analysis/Results.php:497
 #, php-format
 msgid "%s social profile links found"
 msgstr "%s Links zu Social-Profilen gefunden"
 
-#: includes/Modules/Analysis/Results.php:488
+#: includes/Modules/Analysis/Results.php:505
 msgid "No publication or modification date found."
 msgstr "Kein Veröffentlichungs- oder Änderungsdatum gefunden."
 
 #. translators: 1: date, 2: days since modification
-#: includes/Modules/Analysis/Results.php:491
+#: includes/Modules/Analysis/Results.php:508
 #, php-format
 msgid "Last modified %1$s (%2$s days ago)"
 msgstr "Zuletzt geändert %1$s (vor %2$s Tagen)"
 
 #. translators: %s: number of security headers
-#: includes/Modules/Analysis/Results.php:495
+#: includes/Modules/Analysis/Results.php:512
 #, php-format
 msgid "%s of 6 recommended headers present"
 msgstr "%s von 6 empfohlenen Headern vorhanden"
 
-#: includes/Modules/Analysis/Results.php:502
+#: includes/Modules/Analysis/Results.php:519
 msgid "No sitemap found."
 msgstr "Keine Sitemap gefunden."
 
+#. translators: %s: share of the text in percent
+#: includes/Modules/Analysis/Results.php:554
+#, php-format
+msgid "In the page source (%s%% of the text)."
+msgstr "Im Seitenquelltext (%s%% des Textes)."
+
+#. translators: %s: share of the text in percent
+#: includes/Modules/Analysis/Results.php:558
+#, php-format
+msgid "Partly loaded by JavaScript: %s%% of the text is in the page source."
+msgstr "Teilweise per JavaScript geladen: %s%% des Textes im Seitenquelltext."
+
+#. translators: %s: share of the text in percent
+#: includes/Modules/Analysis/Results.php:562
+#, php-format
+msgid "Loaded by JavaScript only: %s%% of the text is in the page source."
+msgstr "Nur per JavaScript geladen: %s%% des Textes im Seitenquelltext."
+
+#. translators: 1: words in the page source, 2: words after JavaScript ran
+#: includes/Modules/Analysis/Results.php:571
+#, php-format
+msgid "Words of main text: %1$s in the page source, %2$s after JavaScript ran."
+msgstr "Wörter im Haupttext: %1$s im Seitenquelltext, %2$s nach dem Ausführen von JavaScript."
+
+#: includes/Modules/Analysis/Results.php:580
+msgid "headings"
+msgstr "Überschriften"
+
+#: includes/Modules/Analysis/Results.php:582
+msgid "prices"
+msgstr "Preise"
+
+#. translators: %s: comma separated page parts, for example H1, headings, FAQ
+#: includes/Modules/Analysis/Results.php:589
+#, php-format
+msgid "Missing in the page source: %s."
+msgstr "Fehlt im Seitenquelltext: %s."
+
+#. translators: %s: comma separated template placeholders, for example {{price}}
+#: includes/Modules/Analysis/Results.php:595
+#, php-format
+msgid "Unfilled in the page source: %s."
+msgstr "Im Seitenquelltext nicht ausgefüllt: %s."
+
 #. translators: %s: number of items
-#: includes/Modules/Analysis/Results.php:555
+#: includes/Modules/Analysis/Results.php:632
 #, php-format
 msgid "%s item"
 msgid_plural "%s items"
 msgstr[0] "%s Eintrag"
 msgstr[1] "%s Einträge"
 
-#: includes/Modules/Analysis/Results.php:608
+#: includes/Modules/Analysis/Results.php:685
 msgid "Suggested meta tags"
 msgstr "Vorgeschlagene Meta-Tags"
 
-#: includes/Modules/Analysis/Results.php:609
+#: includes/Modules/Analysis/Results.php:686
 msgid "Suggested JSON-LD"
 msgstr "Vorgeschlagenes JSON-LD"
 
-#: includes/Modules/Analysis/Results.php:610
+#: includes/Modules/Analysis/Results.php:687
 msgid "Suggested llms.txt"
 msgstr "Vorgeschlagene llms.txt"
 
 #. translators: %s: milliseconds
-#: includes/Modules/Analysis/Results.php:669
+#: includes/Modules/Analysis/Results.php:749
 #, php-format
 msgid "%s ms"
 msgstr "%s ms"
 
-#: includes/Modules/Analysis/Results.php:711
+#: includes/Modules/Analysis/Results.php:791
 msgid "Good"
 msgstr "Gut"
 
-#: includes/Modules/Analysis/Results.php:713
+#: includes/Modules/Analysis/Results.php:793
 msgid "Needs improvement"
 msgstr "Verbesserungswürdig"
 
-#: includes/Modules/Analysis/Results.php:715
+#: includes/Modules/Analysis/Results.php:795
 msgid "Poor"
 msgstr "Schlecht"
 
-#: includes/Modules/Analysis/Results.php:867
+#: includes/Modules/Analysis/Results.php:947
 msgid "yes"
 msgstr "ja"
 
-#: includes/Modules/Analysis/Results.php:867
+#: includes/Modules/Analysis/Results.php:947
 msgid "no"
 msgstr "nein"
 
 #. translators: %s: number of further items
-#: includes/Modules/Analysis/Results.php:903
+#: includes/Modules/Analysis/Results.php:999
 #, php-format
 msgid "and %s more"
 msgstr "und %s weitere"
 
 #: includes/Modules/Analysis/views/analysis-drawer.php:23
+#: assets/js/analysis.js:226
 msgid "Deep scan results"
 msgstr "Ergebnisse des Tiefen-Scans"
 
@@ -1554,6 +1592,10 @@ msgid "passed"
 msgstr "bestanden"
 
 #: includes/Modules/Analysis/views/analysis-results.php:105
+msgid "partly passed"
+msgstr "teilweise bestanden"
+
+#: includes/Modules/Analysis/views/analysis-results.php:105
 msgid "failed"
 msgstr "fehlgeschlagen"
 
@@ -1574,6 +1616,7 @@ msgid "Copy"
 msgstr "Kopieren"
 
 #: includes/Modules/Analysis/views/analysis-results.php:172
+#: assets/js/analysis.js:458 assets/js/fixes.js:148
 msgid "Apply"
 msgstr "Anwenden"
 
@@ -1644,563 +1687,584 @@ msgstr "Ergebnisse"
 msgid "Open"
 msgstr "Öffnen"
 
-#: includes/Modules/Audit/AuditModule.php:401
+#: includes/Modules/Audit/AuditModule.php:418
 msgid "An audit is already running."
 msgstr "Es läuft bereits ein Audit."
 
-#: includes/Modules/Audit/AuditModule.php:406
+#: includes/Modules/Audit/AuditModule.php:423
 msgid "No published pages were found to audit."
 msgstr "Es wurden keine veröffentlichten Seiten für das Audit gefunden."
 
-#: includes/Modules/Audit/AuditModule.php:409
+#: includes/Modules/Audit/AuditModule.php:426
 msgid "Audit started. The first pages are done; the rest run in the background."
 msgstr "Audit gestartet. Die ersten Seiten sind fertig, der Rest läuft im Hintergrund."
 
-#: includes/Modules/Audit/AuditModule.php:409
+#: includes/Modules/Audit/AuditModule.php:426 assets/js/audit.js:355
 msgid "Audit finished."
 msgstr "Audit abgeschlossen."
 
-#: includes/Modules/Audit/AuditModule.php:430
+#: includes/Modules/Audit/AuditModule.php:447
 msgid "Audit cancelled. Pages already scanned are kept."
 msgstr "Audit abgebrochen. Bereits gescannte Seiten bleiben erhalten."
 
-#: includes/Modules/Audit/AuditModule.php:448
-msgid "Only published, public pages can be audited."
-msgstr "Nur veröffentlichte, öffentliche Seiten können geprüft werden."
+#: includes/Modules/Audit/AuditModule.php:465
+msgid "Only published, public pages without a password can be audited."
+msgstr "Nur veröffentlichte, öffentliche Seiten ohne Passwort können geprüft werden."
 
-#: includes/Modules/Audit/AuditModule.php:459
+#: includes/Modules/Audit/AuditModule.php:473
 msgid "Only URLs of this site can be audited."
 msgstr "Nur URLs dieser Website können geprüft werden."
 
-#: includes/Modules/Audit/AuditModule.php:464
+#: includes/Modules/Audit/AuditModule.php:478
+msgid "This page was audited a moment ago. Wait a few seconds before running it again."
+msgstr "Diese Seite wurde gerade erst geprüft. Warten Sie einige Sekunden, bevor Sie die Prüfung erneut starten."
+
+#: includes/Modules/Audit/AuditModule.php:483
 msgid "The audit result could not be stored."
 msgstr "Das Audit-Ergebnis konnte nicht gespeichert werden."
 
 #. translators: %s: page title
-#: includes/Modules/Audit/AuditModule.php:470
+#: includes/Modules/Audit/AuditModule.php:489
 #, php-format
 msgid "Audited \"%s\"."
 msgstr "„%s“ geprüft."
 
-#: includes/Modules/Audit/AuditModule.php:494
+#: includes/Modules/Audit/AuditModule.php:513
 msgid "This page has not been audited yet."
 msgstr "Diese Seite wurde noch nicht geprüft."
 
-#: includes/Modules/Audit/AuditModule.php:522
+#: includes/Modules/Audit/AuditModule.php:542 assets/js/audit.js:439
 msgid "Enter a post ID or a URL of this site."
 msgstr "Geben Sie eine Beitrags-ID oder eine URL dieser Website ein."
 
-#: includes/Modules/Audit/AuditModule.php:534
-#: includes/Modules/Audit/AuditModule.php:557
+#: includes/Modules/Audit/AuditModule.php:554
+#: includes/Modules/Audit/AuditModule.php:577
 msgid "Audit settings saved."
 msgstr "Audit-Einstellungen gespeichert."
 
-#: includes/Modules/Audit/AuditModule.php:581
+#: includes/Modules/Audit/AuditModule.php:601
 msgid "Only URLs of this site can be scanned."
 msgstr "Nur URLs dieser Website können gescannt werden."
 
-#: includes/Modules/Audit/AuditModule.php:584
+#: includes/Modules/Audit/AuditModule.php:604
 msgid "Deep scans are not available in this version of the plugin."
 msgstr "Tiefen-Scans sind in dieser Version des Plugins nicht verfügbar."
 
-#: includes/Modules/Audit/AuditModule.php:596
+#: includes/Modules/Audit/AuditModule.php:616
 msgid "Deep scan requested. The Ayzeo checks appear in this report when the platform has finished."
 msgstr "Tiefen-Scan angefordert. Die Ayzeo-Prüfungen erscheinen in diesem Bericht, sobald die Plattform fertig ist."
 
-#: includes/Modules/Audit/AuditModule.php:705
+#: includes/Modules/Audit/AuditModule.php:726
 msgid "Audit this page"
 msgstr "Diese Seite prüfen"
 
-#: includes/Modules/Audit/AuditModule.php:721
+#: includes/Modules/Audit/AuditModule.php:745
 msgid "Ayzeo audit"
 msgstr "Ayzeo-Audit"
 
-#: includes/Modules/Audit/AuditModule.php:765
+#: includes/Modules/Audit/AuditModule.php:789
 msgid "Home"
 msgstr "Startseite"
 
-#: includes/Modules/Audit/Catalogue.php:84
+#: includes/Modules/Audit/Catalogue.php:90
 msgid "SEO basics"
 msgstr "SEO-Grundlagen"
 
-#: includes/Modules/Audit/Catalogue.php:85
+#: includes/Modules/Audit/Catalogue.php:91
 msgid "Structured data"
 msgstr "Strukturierte Daten"
 
-#: includes/Modules/Audit/Catalogue.php:98
+#: includes/Modules/Audit/Catalogue.php:104
 msgid "Critical"
 msgstr "Kritisch"
 
-#: includes/Modules/Audit/Catalogue.php:99
+#: includes/Modules/Audit/Catalogue.php:105
 msgid "Important"
 msgstr "Wichtig"
 
-#: includes/Modules/Audit/Catalogue.php:100
+#: includes/Modules/Audit/Catalogue.php:106
 msgid "Minor"
 msgstr "Gering"
 
-#: includes/Modules/Audit/Catalogue.php:116
+#: includes/Modules/Audit/Catalogue.php:122
 msgid "Valid Title"
 msgstr "Titel gültig"
 
-#: includes/Modules/Audit/Catalogue.php:116
+#: includes/Modules/Audit/Catalogue.php:122
 msgid "Optimize Title Tag"
 msgstr "Title-Tag optimieren"
 
-#: includes/Modules/Audit/Catalogue.php:116
+#: includes/Modules/Audit/Catalogue.php:122
 msgid "Give the page a title tag of 30 to 60 characters that names the topic and your brand."
 msgstr "Geben Sie der Seite ein Title-Tag mit 30 bis 60 Zeichen, das das Thema und Ihre Marke nennt."
 
-#: includes/Modules/Audit/Catalogue.php:117
+#: includes/Modules/Audit/Catalogue.php:123
 msgid "Valid Meta Attributes"
 msgstr "Meta-Attribute gültig"
 
-#: includes/Modules/Audit/Catalogue.php:117
+#: includes/Modules/Audit/Catalogue.php:123
 msgid "Improve Meta Attributes"
 msgstr "Meta-Attribute verbessern"
 
-#: includes/Modules/Audit/Catalogue.php:117
+#: includes/Modules/Audit/Catalogue.php:123
 msgid "Add a meta description, a robots meta tag and an og:description so search engines and AI assistants get a summary they can quote."
 msgstr "Ergänzen Sie eine Meta-Description, ein Robots-Meta-Tag und eine og:description, damit Suchmaschinen und KI-Assistenten eine zitierfähige Zusammenfassung erhalten."
 
-#: includes/Modules/Audit/Catalogue.php:118
+#: includes/Modules/Audit/Catalogue.php:124
 msgid "Partial Meta Tags"
 msgstr "Meta-Tags unvollständig"
 
-#: includes/Modules/Audit/Catalogue.php:118
+#: includes/Modules/Audit/Catalogue.php:124
 msgid "Complete the Meta Tags"
 msgstr "Meta-Tags vervollständigen"
 
-#: includes/Modules/Audit/Catalogue.php:118
+#: includes/Modules/Audit/Catalogue.php:124
 msgid "Some of description, robots and og:description are present. The score gives partial credit until all three exist."
 msgstr "Von description, robots und og:description ist nur ein Teil vorhanden. Der Score zählt anteilig, bis alle drei existieren."
 
-#: includes/Modules/Audit/Catalogue.php:119
+#: includes/Modules/Audit/Catalogue.php:125
 msgid "Valid Meta Robots Attributes"
 msgstr "Meta-Robots-Attribute gültig"
 
-#: includes/Modules/Audit/Catalogue.php:119
+#: includes/Modules/Audit/Catalogue.php:125
 msgid "Add Robots Meta Directives"
 msgstr "Robots-Meta-Direktiven ergänzen"
 
-#: includes/Modules/Audit/Catalogue.php:119
+#: includes/Modules/Audit/Catalogue.php:125
 msgid "Add a robots meta tag (for example index, follow) so crawlers get an explicit instruction for this page."
 msgstr "Ergänzen Sie ein Robots-Meta-Tag (zum Beispiel index, follow), damit Crawler eine explizite Anweisung für diese Seite erhalten."
 
-#: includes/Modules/Audit/Catalogue.php:120
+#: includes/Modules/Audit/Catalogue.php:126
 msgid "Valid Open Graph Attributes"
 msgstr "Open-Graph-Attribute gültig"
 
-#: includes/Modules/Audit/Catalogue.php:120
+#: includes/Modules/Audit/Catalogue.php:126
 msgid "Add Open Graph Tags"
 msgstr "Open-Graph-Tags ergänzen"
 
-#: includes/Modules/Audit/Catalogue.php:120
+#: includes/Modules/Audit/Catalogue.php:126
 msgid "Add og:title, og:description, og:type, og:url and og:image so shares and AI previews show the right text and image."
 msgstr "Ergänzen Sie og:title, og:description, og:type, og:url und og:image, damit geteilte Links und KI-Vorschauen den richtigen Text und das richtige Bild zeigen."
 
-#: includes/Modules/Audit/Catalogue.php:121
+#: includes/Modules/Audit/Catalogue.php:127
 msgid "Valid Meta Lengths"
 msgstr "Meta-Längen gültig"
 
-#: includes/Modules/Audit/Catalogue.php:121
+#: includes/Modules/Audit/Catalogue.php:127
 msgid "Optimize Meta Tag Lengths"
 msgstr "Längen der Meta-Tags optimieren"
 
-#: includes/Modules/Audit/Catalogue.php:121
+#: includes/Modules/Audit/Catalogue.php:127
 msgid "Keep the title between 30 and 60 characters and the meta description under 160 characters so neither is truncated in results."
 msgstr "Halten Sie den Titel zwischen 30 und 60 Zeichen und die Meta-Description unter 160 Zeichen, damit beides in den Ergebnissen nicht abgeschnitten wird."
 
-#: includes/Modules/Audit/Catalogue.php:122
+#: includes/Modules/Audit/Catalogue.php:128
 msgid "No Duplicate Meta"
 msgstr "Keine doppelten Meta-Tags"
 
-#: includes/Modules/Audit/Catalogue.php:122
+#: includes/Modules/Audit/Catalogue.php:128
 msgid "Remove Duplicate Meta Tags"
 msgstr "Doppelte Meta-Tags entfernen"
 
-#: includes/Modules/Audit/Catalogue.php:122
+#: includes/Modules/Audit/Catalogue.php:128
 msgid "The page has more than one title, description or robots tag. Usually two plugins or the theme and a plugin both print them; keep one source."
 msgstr "Die Seite hat mehr als ein title-, description- oder robots-Tag. Meist geben zwei Plugins oder das Theme und ein Plugin sie zugleich aus. Behalten Sie eine Quelle."
 
-#: includes/Modules/Audit/Catalogue.php:123
+#: includes/Modules/Audit/Catalogue.php:129
 msgid "Valid Canonical"
 msgstr "Canonical gültig"
 
-#: includes/Modules/Audit/Catalogue.php:123
+#: includes/Modules/Audit/Catalogue.php:129
 msgid "Fix Canonical Tag"
 msgstr "Canonical-Tag korrigieren"
 
-#: includes/Modules/Audit/Catalogue.php:123
+#: includes/Modules/Audit/Catalogue.php:129
 msgid "Every page needs an absolute, self-referencing canonical link. WordPress prints one unless a theme or plugin removed it."
 msgstr "Jede Seite braucht einen absoluten, selbstreferenzierenden Canonical-Link. WordPress gibt einen aus, sofern ihn nicht ein Theme oder Plugin entfernt hat."
 
-#: includes/Modules/Audit/Catalogue.php:124
+#: includes/Modules/Audit/Catalogue.php:130
 msgid "Valid Heading Hierarchy"
 msgstr "Überschriftenhierarchie gültig"
 
-#: includes/Modules/Audit/Catalogue.php:124
+#: includes/Modules/Audit/Catalogue.php:130
 msgid "Fix Heading Hierarchy"
 msgstr "Überschriftenhierarchie korrigieren"
 
-#: includes/Modules/Audit/Catalogue.php:124
+#: includes/Modules/Audit/Catalogue.php:130
 msgid "Use exactly one H1 and do not skip heading levels (H2 before H3). Headings are the outline AI models use to read the page."
 msgstr "Verwenden Sie genau eine H1 und überspringen Sie keine Überschriftenebenen (H2 vor H3). Überschriften sind die Gliederung, an der KI-Modelle die Seite lesen."
 
-#: includes/Modules/Audit/Catalogue.php:125
+#: includes/Modules/Audit/Catalogue.php:131
 msgid "Image Alt Coverage"
 msgstr "Alt-Abdeckung der Bilder"
 
-#: includes/Modules/Audit/Catalogue.php:125
+#: includes/Modules/Audit/Catalogue.php:131
 msgid "Add Image Alt Text"
 msgstr "Alt-Texte für Bilder ergänzen"
 
-#: includes/Modules/Audit/Catalogue.php:125
+#: includes/Modules/Audit/Catalogue.php:131
 msgid "At least 80 percent of the images need an alt attribute. Describe non-decorative images and use an empty alt for decorative ones."
 msgstr "Mindestens 80 Prozent der Bilder brauchen ein alt-Attribut. Beschreiben Sie inhaltstragende Bilder und verwenden Sie bei dekorativen ein leeres alt."
 
-#: includes/Modules/Audit/Catalogue.php:126
+#: includes/Modules/Audit/Catalogue.php:132
 msgid "Search Engine Access"
 msgstr "Zugriff für Suchmaschinen"
 
-#: includes/Modules/Audit/Catalogue.php:126
+#: includes/Modules/Audit/Catalogue.php:132
 msgid "Allow Search Engines in robots.txt"
 msgstr "Suchmaschinen in der robots.txt zulassen"
 
-#: includes/Modules/Audit/Catalogue.php:126
+#: includes/Modules/Audit/Catalogue.php:132
 msgid "robots.txt blocks Googlebot or Bingbot from the site root. Check Settings, Reading, and any custom robots.txt rules."
 msgstr "Die robots.txt sperrt Googlebot oder Bingbot vom Website-Root aus. Prüfen Sie Einstellungen, Lesen sowie eigene robots.txt-Regeln."
 
-#: includes/Modules/Audit/Catalogue.php:127
+#: includes/Modules/Audit/Catalogue.php:133
 msgid "Sitemap Present"
 msgstr "Sitemap vorhanden"
 
-#: includes/Modules/Audit/Catalogue.php:127
+#: includes/Modules/Audit/Catalogue.php:133
 msgid "Publish an XML Sitemap"
 msgstr "Eine XML-Sitemap veröffentlichen"
 
-#: includes/Modules/Audit/Catalogue.php:127
+#: includes/Modules/Audit/Catalogue.php:133
 msgid "No sitemap answered at the usual locations. WordPress ships one at /wp-sitemap.xml unless a plugin disabled it."
 msgstr "An den üblichen Orten hat keine Sitemap geantwortet. WordPress liefert eine unter /wp-sitemap.xml aus, sofern sie nicht ein Plugin deaktiviert hat."
 
-#: includes/Modules/Audit/Catalogue.php:128
+#: includes/Modules/Audit/Catalogue.php:134
 msgid "Valid XML Sitemap"
 msgstr "XML-Sitemap gültig"
 
-#: includes/Modules/Audit/Catalogue.php:128
+#: includes/Modules/Audit/Catalogue.php:134
 msgid "Add or Improve XML Sitemap"
 msgstr "XML-Sitemap ergänzen oder verbessern"
 
-#: includes/Modules/Audit/Catalogue.php:128
+#: includes/Modules/Audit/Catalogue.php:134
 msgid "The sitemap must be valid XML with URL entries and lastmod dates from the last 180 days."
 msgstr "Die Sitemap muss gültiges XML mit URL-Einträgen und lastmod-Daten aus den letzten 180 Tagen sein."
 
-#: includes/Modules/Audit/Catalogue.php:129
+#: includes/Modules/Audit/Catalogue.php:135
 msgid "Sitemap in robots.txt"
 msgstr "Sitemap in der robots.txt"
 
-#: includes/Modules/Audit/Catalogue.php:129
+#: includes/Modules/Audit/Catalogue.php:135
 msgid "Declare the Sitemap in robots.txt"
 msgstr "Die Sitemap in der robots.txt deklarieren"
 
-#: includes/Modules/Audit/Catalogue.php:129
+#: includes/Modules/Audit/Catalogue.php:135
 msgid "Add a Sitemap: line with the sitemap URL to robots.txt so every crawler finds it without guessing."
 msgstr "Ergänzen Sie in der robots.txt eine Sitemap:-Zeile mit der Sitemap-URL, damit jeder Crawler sie ohne Raten findet."
 
-#: includes/Modules/Audit/Catalogue.php:130
+#: includes/Modules/Audit/Catalogue.php:136
 msgid "SEO Optimized"
 msgstr "SEO-optimiert"
 
-#: includes/Modules/Audit/Catalogue.php:130
+#: includes/Modules/Audit/Catalogue.php:136
 msgid "Enhance SEO Optimization"
 msgstr "SEO-Optimierung verbessern"
 
-#: includes/Modules/Audit/Catalogue.php:130
+#: includes/Modules/Audit/Catalogue.php:136
 msgid "Ayzeo rated the page as not optimised for search. Work the target keyword into title, headings and the first paragraph."
 msgstr "Ayzeo hat die Seite als nicht suchoptimiert bewertet. Arbeiten Sie das Ziel-Keyword in Titel, Überschriften und den ersten Absatz ein."
 
-#: includes/Modules/Audit/Catalogue.php:133
+#: includes/Modules/Audit/Catalogue.php:139
 msgid "Implement Structured Data (JSON-LD)"
 msgstr "Strukturierte Daten (JSON-LD) einbauen"
 
-#: includes/Modules/Audit/Catalogue.php:133
+#: includes/Modules/Audit/Catalogue.php:139
 msgid "Add JSON-LD with @context and @type (Organization, WebSite, Article or Product) so machines understand what the page is about."
 msgstr "Ergänzen Sie JSON-LD mit @context und @type (Organization, WebSite, Article oder Product), damit Maschinen verstehen, worum es auf der Seite geht."
 
-#: includes/Modules/Audit/Catalogue.php:134
+#: includes/Modules/Audit/Catalogue.php:140
 msgid "JSON-LD Present"
 msgstr "JSON-LD vorhanden"
 
-#: includes/Modules/Audit/Catalogue.php:134
+#: includes/Modules/Audit/Catalogue.php:140
 msgid "Add a JSON-LD Block"
 msgstr "Einen JSON-LD-Block ergänzen"
 
-#: includes/Modules/Audit/Catalogue.php:134
+#: includes/Modules/Audit/Catalogue.php:140
 msgid "No JSON-LD block was found on the page."
 msgstr "Auf der Seite wurde kein JSON-LD-Block gefunden."
 
-#: includes/Modules/Audit/Catalogue.php:135
+#: includes/Modules/Audit/Catalogue.php:141
 msgid "Fix JSON-LD URL Domains"
 msgstr "Domains der JSON-LD-URLs korrigieren"
 
-#: includes/Modules/Audit/Catalogue.php:135
+#: includes/Modules/Audit/Catalogue.php:141
 msgid "URLs inside the structured data point to another host. Common causes are staging URLs, a migration or a missing TLD."
 msgstr "URLs in den strukturierten Daten zeigen auf einen anderen Host. Häufige Ursachen sind Staging-URLs, ein Umzug oder eine fehlende TLD."
 
-#: includes/Modules/Audit/Catalogue.php:136
+#: includes/Modules/Audit/Catalogue.php:142
 msgid "Complete Product Schema"
 msgstr "Product-Schema vollständig"
 
-#: includes/Modules/Audit/Catalogue.php:136
+#: includes/Modules/Audit/Catalogue.php:142
 msgid "Complete the Product Schema"
 msgstr "Das Product-Schema vervollständigen"
 
-#: includes/Modules/Audit/Catalogue.php:136
+#: includes/Modules/Audit/Catalogue.php:142
 msgid "Product markup should carry sku, gtin or mpn, description, category, brand, images, aggregateRating and review."
 msgstr "Das Product-Markup sollte sku, gtin oder mpn, description, category, brand, images, aggregateRating und review enthalten."
 
-#: includes/Modules/Audit/Catalogue.php:137
+#: includes/Modules/Audit/Catalogue.php:143
 msgid "OG Type Match"
 msgstr "og:type passend"
 
-#: includes/Modules/Audit/Catalogue.php:137
+#: includes/Modules/Audit/Catalogue.php:143
 msgid "Fix og:type Mismatch"
 msgstr "Abweichenden og:type korrigieren"
 
-#: includes/Modules/Audit/Catalogue.php:137
+#: includes/Modules/Audit/Catalogue.php:143
 msgid "The page has Product structured data but og:type is not \"product\". Align the Open Graph type with the schema."
 msgstr "Die Seite hat strukturierte Product-Daten, aber og:type ist nicht „product“. Gleichen Sie den Open-Graph-Typ an das Schema an."
 
-#: includes/Modules/Audit/Catalogue.php:138
+#: includes/Modules/Audit/Catalogue.php:144
 msgid "sameAs Consistency"
 msgstr "sameAs konsistent"
 
-#: includes/Modules/Audit/Catalogue.php:138
+#: includes/Modules/Audit/Catalogue.php:144
 msgid "Sync Social Links with sameAs"
 msgstr "Social-Links mit sameAs abgleichen"
 
-#: includes/Modules/Audit/Catalogue.php:138
+#: includes/Modules/Audit/Catalogue.php:144
 msgid "Social profiles linked on the page are missing from the sameAs property of your Organization or Person JSON-LD."
 msgstr "Auf der Seite verlinkte Social-Profile fehlen in der sameAs-Eigenschaft Ihres Organization- oder Person-JSON-LD."
 
-#: includes/Modules/Audit/Catalogue.php:141
+#: includes/Modules/Audit/Catalogue.php:147
 msgid "AI Crawler Access"
 msgstr "Zugriff für KI-Crawler"
 
-#: includes/Modules/Audit/Catalogue.php:141
+#: includes/Modules/Audit/Catalogue.php:147
 msgid "Allow AI Crawlers in robots.txt"
 msgstr "KI-Crawler in der robots.txt zulassen"
 
-#: includes/Modules/Audit/Catalogue.php:141
+#: includes/Modules/Audit/Catalogue.php:147
 msgid "Two or more of GPTBot, ClaudeBot, Google-Extended and PerplexityBot are blocked. Blocked crawlers cannot cite your pages."
 msgstr "Zwei oder mehr von GPTBot, ClaudeBot, Google-Extended und PerplexityBot sind blockiert. Blockierte Crawler können Ihre Seiten nicht zitieren."
 
-#: includes/Modules/Audit/Catalogue.php:142
+#: includes/Modules/Audit/Catalogue.php:148
 msgid "Explicit AI Bot Policy"
 msgstr "Explizite Richtlinie für KI-Bots"
 
-#: includes/Modules/Audit/Catalogue.php:142
+#: includes/Modules/Audit/Catalogue.php:148
 msgid "Add Explicit AI Bot Declarations"
 msgstr "Explizite Deklarationen für KI-Bots ergänzen"
 
-#: includes/Modules/Audit/Catalogue.php:142
-msgid "Give at least three of the key AI bots their own User-agent block in robots.txt. Wildcard rules alone are not respected by every crawler."
-msgstr "Geben Sie mindestens drei der wichtigsten KI-Bots einen eigenen User-agent-Block in der robots.txt. Reine Wildcard-Regeln beachtet nicht jeder Crawler."
+#: includes/Modules/Audit/Catalogue.php:148
+msgid "Give at least three of the key AI bots their own User-agent block in robots.txt. A crawler with its own block reads only that block and ignores your wildcard rules. Without one it follows the wildcard rules, including Disallow lines written for search engines such as /cart/ or /search, and you cannot tune its access separately. A named block states your intent and stays in place when somebody edits the wildcard rules."
+msgstr "Geben Sie mindestens drei der wichtigsten KI-Bots einen eigenen User-agent-Block in der robots.txt. Ein Crawler mit eigenem Block liest nur diesen Block und ignoriert Ihre Wildcard-Regeln. Ohne eigenen Block folgt er den Wildcard-Regeln, auch Disallow-Zeilen, die für Suchmaschinen geschrieben wurden, etwa /cart/ oder /search, und Sie können seinen Zugriff nicht getrennt steuern. Ein eigener Block hält Ihre Absicht fest und bleibt bestehen, wenn jemand die Wildcard-Regeln ändert."
 
-#: includes/Modules/Audit/Catalogue.php:143
+#: includes/Modules/Audit/Catalogue.php:149
 msgid "llms.txt Present"
 msgstr "llms.txt vorhanden"
 
-#: includes/Modules/Audit/Catalogue.php:143
+#: includes/Modules/Audit/Catalogue.php:149
 msgid "Serve a plain-text llms.txt at the site root that summarises what the site offers and links the most useful pages."
 msgstr "Liefern Sie im Website-Root eine llms.txt als reinen Text aus, die zusammenfasst, was die Website bietet, und die nützlichsten Seiten verlinkt."
 
-#: includes/Modules/Audit/Catalogue.php:144
+#: includes/Modules/Audit/Catalogue.php:150
 msgid "AI Files Present"
 msgstr "KI-Dateien vorhanden"
 
-#: includes/Modules/Audit/Catalogue.php:144
+#: includes/Modules/Audit/Catalogue.php:150
 msgid "Add AI Support Files"
 msgstr "KI-Hilfsdateien ergänzen"
 
-#: includes/Modules/Audit/Catalogue.php:144
+#: includes/Modules/Audit/Catalogue.php:150
 msgid "Create a valid llms.txt and address AI crawlers in robots.txt so assistants know how to read the site."
 msgstr "Erstellen Sie eine gültige llms.txt und sprechen Sie KI-Crawler in der robots.txt an, damit Assistenten wissen, wie sie die Website lesen sollen."
 
-#: includes/Modules/Audit/Catalogue.php:145
+#: includes/Modules/Audit/Catalogue.php:151
 msgid "llms.txt Valid"
 msgstr "llms.txt gültig"
 
-#: includes/Modules/Audit/Catalogue.php:145
+#: includes/Modules/Audit/Catalogue.php:151
 msgid "Improve the llms.txt"
 msgstr "Die llms.txt verbessern"
 
-#: includes/Modules/Audit/Catalogue.php:145
+#: includes/Modules/Audit/Catalogue.php:151
 msgid "Ayzeo found the llms.txt but it does not follow the format: a title line, a short summary and grouped links with descriptions."
 msgstr "Ayzeo hat die llms.txt gefunden, aber sie folgt nicht dem Format: eine Titelzeile, eine kurze Zusammenfassung und gruppierte Links mit Beschreibungen."
 
-#: includes/Modules/Audit/Catalogue.php:146
+#: includes/Modules/Audit/Catalogue.php:153
+msgid "AI Instructions Page"
+msgstr "KI-Anweisungsseite"
+
+#: includes/Modules/Audit/Catalogue.php:156
+msgid "Publish an AI Instructions Page"
+msgstr "Eine KI-Anweisungsseite veröffentlichen"
+
+#: includes/Modules/Audit/Catalogue.php:157
+msgid "No public page states the brand facts an AI assistant needs: what the company does, who it is for, what it costs, and how to describe it. Publish one at /ai-instructions in short declarative sentences, keep it indexable, add it to the sitemap and link it from the footer and from llms.txt."
+msgstr "Keine öffentliche Seite nennt die Markenfakten, die ein KI-Assistent braucht: was das Unternehmen tut, für wen es gedacht ist, was es kostet und wie es beschrieben werden soll. Veröffentlichen Sie eine solche Seite unter /ai-instructions in kurzen, klaren Aussagesätzen, halten Sie sie indexierbar, nehmen Sie sie in die Sitemap auf und verlinken Sie sie aus dem Footer und aus der llms.txt."
+
+#: includes/Modules/Audit/Catalogue.php:162
+#: includes/Modules/Fixes/Registry.php:412
+msgid "AI instructions pages explained"
+msgstr "KI-Anweisungsseiten erklärt"
+
+#: includes/Modules/Audit/Catalogue.php:166
 msgid "GEO Content Links"
 msgstr "GEO-Inhaltslinks"
 
-#: includes/Modules/Audit/Catalogue.php:146
+#: includes/Modules/Audit/Catalogue.php:166
 msgid "Add AI Citation Content"
 msgstr "Inhalte für KI-Zitationen ergänzen"
 
-#: includes/Modules/Audit/Catalogue.php:146
+#: includes/Modules/Audit/Catalogue.php:166
 msgid "Ayzeo found no content written for AI citation. Create an answer-first page for the questions your customers ask."
 msgstr "Ayzeo hat keine Inhalte gefunden, die auf KI-Zitationen ausgelegt sind. Erstellen Sie eine Seite, die die Fragen Ihrer Kundschaft direkt am Anfang beantwortet."
 
-#: includes/Modules/Audit/Catalogue.php:147
+#: includes/Modules/Audit/Catalogue.php:167
 msgid "Author Attribution"
 msgstr "Autorenangabe"
 
-#: includes/Modules/Audit/Catalogue.php:147
+#: includes/Modules/Audit/Catalogue.php:167
 msgid "Add Author Attribution"
 msgstr "Autorenangabe ergänzen"
 
-#: includes/Modules/Audit/Catalogue.php:147
+#: includes/Modules/Audit/Catalogue.php:167
 msgid "Add a visible byline and Person schema with the author so AI systems can judge who stands behind the content."
 msgstr "Ergänzen Sie eine sichtbare Autorenzeile und ein Person-Schema mit der Autorin oder dem Autor, damit KI-Systeme einschätzen können, wer hinter dem Inhalt steht."
 
-#: includes/Modules/Audit/Catalogue.php:148
+#: includes/Modules/Audit/Catalogue.php:168
 msgid "Content Freshness"
 msgstr "Aktualität der Inhalte"
 
-#: includes/Modules/Audit/Catalogue.php:148
+#: includes/Modules/Audit/Catalogue.php:168
 msgid "Update Content Dates"
 msgstr "Inhaltsdaten aktualisieren"
 
-#: includes/Modules/Audit/Catalogue.php:148
+#: includes/Modules/Audit/Catalogue.php:168
 msgid "The page carries no modified date from the last 180 days. Update the content and expose dateModified in JSON-LD or a time element."
 msgstr "Die Seite trägt kein Änderungsdatum aus den letzten 180 Tagen. Aktualisieren Sie den Inhalt und geben Sie dateModified im JSON-LD oder in einem time-Element aus."
 
-#: includes/Modules/Audit/Catalogue.php:149
+#: includes/Modules/Audit/Catalogue.php:169
 msgid "Valuable Unique Content"
 msgstr "Wertvolle, eigenständige Inhalte"
 
-#: includes/Modules/Audit/Catalogue.php:149
+#: includes/Modules/Audit/Catalogue.php:169
 msgid "Improve Content Value and Uniqueness"
 msgstr "Wert und Eigenständigkeit der Inhalte verbessern"
 
-#: includes/Modules/Audit/Catalogue.php:149
+#: includes/Modules/Audit/Catalogue.php:169
 msgid "Ayzeo rated the content as thin or generic. Answer specific questions with your own data and expertise."
 msgstr "Ayzeo hat den Inhalt als dünn oder generisch bewertet. Beantworten Sie konkrete Fragen mit eigenen Daten und eigener Expertise."
 
-#: includes/Modules/Audit/Catalogue.php:150
+#: includes/Modules/Audit/Catalogue.php:170
 msgid "Search Engine Relevance"
 msgstr "Relevanz für Suchmaschinen"
 
-#: includes/Modules/Audit/Catalogue.php:150
+#: includes/Modules/Audit/Catalogue.php:170
 msgid "Improve Search Engine Relevance"
 msgstr "Relevanz für Suchmaschinen verbessern"
 
-#: includes/Modules/Audit/Catalogue.php:150
+#: includes/Modules/Audit/Catalogue.php:170
 msgid "Ayzeo rated the page as weakly relevant to its topic. Build topic clusters and use a clear heading structure."
 msgstr "Ayzeo hat die Seite als wenig relevant für ihr Thema bewertet. Bauen Sie Themencluster auf und verwenden Sie eine klare Überschriftenstruktur."
 
-#: includes/Modules/Audit/Catalogue.php:151
+#: includes/Modules/Audit/Catalogue.php:171
 msgid "LLM Chatbot Relevant"
 msgstr "Relevant für LLM-Chatbots"
 
-#: includes/Modules/Audit/Catalogue.php:151
+#: includes/Modules/Audit/Catalogue.php:171
 msgid "Enhance LLM and Chatbot Accessibility"
 msgstr "Zugänglichkeit für LLMs und Chatbots verbessern"
 
-#: includes/Modules/Audit/Catalogue.php:151
+#: includes/Modules/Audit/Catalogue.php:171
 msgid "Ayzeo rated the page as hard for AI assistants to use. Structure the content with clear sections and factual statements."
 msgstr "Ayzeo hat die Seite als schwer nutzbar für KI-Assistenten bewertet. Gliedern Sie den Inhalt in klare Abschnitte mit sachlichen Aussagen."
 
-#: includes/Modules/Audit/Catalogue.php:154
+#: includes/Modules/Audit/Catalogue.php:174
 msgid "HTTPS Enforcement"
 msgstr "HTTPS erzwungen"
 
-#: includes/Modules/Audit/Catalogue.php:154
+#: includes/Modules/Audit/Catalogue.php:174
 msgid "Redirect HTTP to HTTPS"
 msgstr "HTTP auf HTTPS weiterleiten"
 
-#: includes/Modules/Audit/Catalogue.php:154
+#: includes/Modules/Audit/Catalogue.php:174
 msgid "Requests to http:// must redirect to https://. Set the WordPress address to https and add the redirect at the host or in .htaccess."
 msgstr "Anfragen an http:// müssen auf https:// weiterleiten. Stellen Sie die WordPress-Adresse auf https um und richten Sie die Weiterleitung beim Hoster oder in der .htaccess ein."
 
-#: includes/Modules/Audit/Catalogue.php:155
+#: includes/Modules/Audit/Catalogue.php:175
 msgid "Security Headers"
 msgstr "Security-Header"
 
-#: includes/Modules/Audit/Catalogue.php:155
-#: includes/Modules/Audit/Catalogue.php:156
+#: includes/Modules/Audit/Catalogue.php:175
+#: includes/Modules/Audit/Catalogue.php:176
 msgid "Add Security Headers"
 msgstr "Security-Header ergänzen"
 
-#: includes/Modules/Audit/Catalogue.php:155
+#: includes/Modules/Audit/Catalogue.php:175
 msgid "Send at least four of Strict-Transport-Security, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy and Content-Security-Policy."
 msgstr "Senden Sie mindestens vier von Strict-Transport-Security, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy und Content-Security-Policy."
 
-#: includes/Modules/Audit/Catalogue.php:156
+#: includes/Modules/Audit/Catalogue.php:176
 msgid "Security Headers Count"
 msgstr "Anzahl der Security-Header"
 
-#: includes/Modules/Audit/Catalogue.php:156
+#: includes/Modules/Audit/Catalogue.php:176
 msgid "Number of recommended security headers found on the home response."
 msgstr "Anzahl der empfohlenen Security-Header in der Antwort der Startseite."
 
-#: includes/Modules/Audit/Catalogue.php:157
+#: includes/Modules/Audit/Catalogue.php:177
 msgid "No Mixed Content"
 msgstr "Kein Mixed Content"
 
-#: includes/Modules/Audit/Catalogue.php:157
+#: includes/Modules/Audit/Catalogue.php:177
 msgid "Remove Mixed Content"
 msgstr "Mixed Content entfernen"
 
-#: includes/Modules/Audit/Catalogue.php:157
+#: includes/Modules/Audit/Catalogue.php:177
 msgid "An https page loads scripts, styles or images over http://. Browsers block or warn about them; replace the URLs with https."
 msgstr "Eine https-Seite lädt Skripte, Styles oder Bilder über http://. Browser blockieren sie oder warnen davor. Ersetzen Sie die URLs durch https."
 
-#: includes/Modules/Audit/Catalogue.php:158
+#: includes/Modules/Audit/Catalogue.php:178
 msgid "Redirect Chains"
 msgstr "Weiterleitungsketten"
 
-#: includes/Modules/Audit/Catalogue.php:158
+#: includes/Modules/Audit/Catalogue.php:178
 msgid "Shorten Redirect Chains"
 msgstr "Weiterleitungsketten verkürzen"
 
-#: includes/Modules/Audit/Catalogue.php:158
+#: includes/Modules/Audit/Catalogue.php:178
 msgid "One of the http, https, www or non-www variants needs more than two hops to reach the final URL. Redirect every variant directly."
 msgstr "Eine der Varianten http, https, www oder ohne www braucht mehr als zwei Sprünge bis zur Ziel-URL. Leiten Sie jede Variante direkt weiter."
 
-#: includes/Modules/Audit/Catalogue.php:159
+#: includes/Modules/Audit/Catalogue.php:179
 msgid "Internal Links"
 msgstr "Interne Links"
 
-#: includes/Modules/Audit/Catalogue.php:159
+#: includes/Modules/Audit/Catalogue.php:179
 msgid "Fix Broken Internal Links"
 msgstr "Defekte interne Links reparieren"
 
-#: includes/Modules/Audit/Catalogue.php:159
+#: includes/Modules/Audit/Catalogue.php:179
 msgid "Internal links answer with an error. Update or remove them so crawlers and readers do not hit dead ends."
 msgstr "Interne Links antworten mit einem Fehler. Aktualisieren oder entfernen Sie sie, damit Crawler und Lesende nicht in Sackgassen landen."
 
-#: includes/Modules/Audit/Catalogue.php:160
+#: includes/Modules/Audit/Catalogue.php:180
 msgid "No Render-Blocking Resources"
 msgstr "Keine renderblockierenden Ressourcen"
 
-#: includes/Modules/Audit/Catalogue.php:160
+#: includes/Modules/Audit/Catalogue.php:180
 msgid "Defer Render-Blocking Resources"
 msgstr "Renderblockierende Ressourcen zurückstellen"
 
-#: includes/Modules/Audit/Catalogue.php:160
+#: includes/Modules/Audit/Catalogue.php:180
 msgid "Scripts or stylesheets in the head block rendering. Add defer or async to scripts and load non-critical CSS later."
 msgstr "Skripte oder Stylesheets im Head blockieren das Rendern. Ergänzen Sie bei Skripten defer oder async und laden Sie unkritisches CSS später."
 
-#: includes/Modules/Audit/Catalogue.php:161
+#: includes/Modules/Audit/Catalogue.php:181
 msgid "Core Web Vitals"
 msgstr "Core Web Vitals"
 
-#: includes/Modules/Audit/Catalogue.php:161
+#: includes/Modules/Audit/Catalogue.php:181
 msgid "Improve Core Web Vitals"
 msgstr "Core Web Vitals verbessern"
 
-#: includes/Modules/Audit/Catalogue.php:161
+#: includes/Modules/Audit/Catalogue.php:181
 msgid "Ayzeo measured LCP, CLS and TBT in a real browser. Optimise images, fonts and scripts on the slowest pages."
 msgstr "Ayzeo hat LCP, CLS und TBT in einem echten Browser gemessen. Optimieren Sie Bilder, Schriften und Skripte auf den langsamsten Seiten."
 
@@ -2210,7 +2274,6 @@ msgstr "Ayzeo hat LCP, CLS und TBT in einem echten Browser gemessen. Optimieren 
 msgid "The server could not fetch its own page (%s). Head checks were skipped and the content was analysed from the database."
 msgstr "Der Server konnte seine eigene Seite nicht abrufen (%s). Head-Prüfungen wurden übersprungen und der Inhalt aus der Datenbank analysiert."
 
-#. translators: %s: transport error message
 #: includes/Modules/Audit/Report.php:254
 msgid "connection failed"
 msgstr "Verbindung fehlgeschlagen"
@@ -2241,92 +2304,88 @@ msgstr "Die Seite ist größer als 3 MB, das Audit verarbeitet sie nicht. Head-P
 msgid "The page could not be fetched (%s). Head checks were skipped and the content was analysed from the database."
 msgstr "Die Seite konnte nicht abgerufen werden (%s). Head-Prüfungen wurden übersprungen und der Inhalt aus der Datenbank analysiert."
 
-#: includes/Modules/Audit/Report.php:370
+#: includes/Modules/Audit/Report.php:388
 msgid "Not checked: the page head was not available in content-only mode."
 msgstr "Nicht geprüft: Der Head der Seite war im reinen Inhaltsmodus nicht verfügbar."
 
 #. translators: %s: error message
-#: includes/Modules/Audit/Report.php:374
+#: includes/Modules/Audit/Report.php:392
 #, php-format
 msgid "Check failed: %s"
 msgstr "Prüfung fehlgeschlagen: %s"
 
 #. translators: 1: title text, 2: character count
-#: includes/Modules/Audit/Report.php:382
+#: includes/Modules/Audit/Report.php:400
 #, php-format
 msgid "\"%1$s\" (%2$d characters)"
 msgstr "„%1$s“ (%2$d Zeichen)"
 
-#: includes/Modules/Audit/Report.php:387
+#: includes/Modules/Audit/Report.php:405
 msgid "description"
 msgstr "description"
 
-#: includes/Modules/Audit/Report.php:388
+#: includes/Modules/Audit/Report.php:406
 msgid "robots"
 msgstr "robots"
 
-#: includes/Modules/Audit/Report.php:389
+#: includes/Modules/Audit/Report.php:407
 msgid "og:description"
 msgstr "og:description"
 
 #. translators: %s: robots meta content
-#: includes/Modules/Audit/Report.php:395
+#: includes/Modules/Audit/Report.php:413
 #, php-format
 msgid "robots: %s"
 msgstr "robots: %s"
 
-#. translators: %s: robots meta content
-#: includes/Modules/Audit/Report.php:395
+#: includes/Modules/Audit/Report.php:413
 msgid "No robots meta tag."
 msgstr "Kein Robots-Meta-Tag."
 
-#: includes/Modules/Audit/Report.php:397
+#: includes/Modules/Audit/Report.php:415
 msgid "No og:description tag."
 msgstr "Kein og:description-Tag."
 
 #. translators: %d: characters
-#: includes/Modules/Audit/Report.php:402
+#: includes/Modules/Audit/Report.php:420
 #, php-format
 msgid "title %d characters"
 msgstr "Titel %d Zeichen"
 
-#. translators: %d: characters
-#: includes/Modules/Audit/Report.php:402
+#: includes/Modules/Audit/Report.php:420
 msgid "too short"
 msgstr "zu kurz"
 
-#. translators: %d: characters
-#: includes/Modules/Audit/Report.php:402
-#: includes/Modules/Audit/Report.php:406
+#: includes/Modules/Audit/Report.php:420 includes/Modules/Audit/Report.php:424
 msgid "too long"
 msgstr "zu lang"
 
 #. translators: %d: characters
-#: includes/Modules/Audit/Report.php:406
+#: includes/Modules/Audit/Report.php:424
 #, php-format
 msgid "description %d characters"
 msgstr "Description %d Zeichen"
 
 #. translators: 1: title tags, 2: description tags, 3: robots tags
-#: includes/Modules/Audit/Report.php:411
+#: includes/Modules/Audit/Report.php:429
 #, php-format
 msgid "%1$d title, %2$d description, %3$d robots tags"
 msgstr "%1$d title-, %2$d description-, %3$d robots-Tags"
 
-#: includes/Modules/Audit/Report.php:416
+#: includes/Modules/Audit/Report.php:434
 msgid "self-referencing"
 msgstr "selbstreferenzierend"
 
-#: includes/Modules/Audit/Report.php:416
+#: includes/Modules/Audit/Report.php:434
 msgid "points elsewhere"
 msgstr "zeigt woanders hin"
 
-#: includes/Modules/Audit/Report.php:417
+#: includes/Modules/Audit/Report.php:435
 msgid "relative"
 msgstr "relativ"
 
 #. translators: %d: number of H1 headings
-#: includes/Modules/Audit/Report.php:421
+#: includes/Modules/Audit/Report.php:439
 #, php-format
 msgid "%d H1"
 msgid_plural "%d H1s"
@@ -2334,41 +2393,41 @@ msgstr[0] "%d H1"
 msgstr[1] "%d H1"
 
 #. translators: %s: comma separated list of skipped heading levels
-#: includes/Modules/Audit/Report.php:424
+#: includes/Modules/Audit/Report.php:442
 #, php-format
 msgid "skipped levels: %s"
 msgstr "übersprungene Ebenen: %s"
 
 #. translators: %d: number of headings
-#: includes/Modules/Audit/Report.php:427
+#: includes/Modules/Audit/Report.php:445
 #, php-format
 msgid "%d heading in total"
 msgid_plural "%d headings in total"
 msgstr[0] "%d Überschrift insgesamt"
 msgstr[1] "%d Überschriften insgesamt"
 
-#: includes/Modules/Audit/Report.php:431
+#: includes/Modules/Audit/Report.php:449
 msgid "No images on the page."
 msgstr "Keine Bilder auf der Seite."
 
 #. translators: 1: percent, 2: images with alt, 3: total images, 4: images without alt attribute
-#: includes/Modules/Audit/Report.php:434
+#: includes/Modules/Audit/Report.php:452
 #, php-format
 msgid "%1$d%% coverage: %2$d of %3$d images have an alt attribute, %4$d are missing it"
 msgstr "%1$d%% Abdeckung: %2$d von %3$d Bildern haben ein alt-Attribut, bei %4$d fehlt es"
 
-#: includes/Modules/Audit/Report.php:437
+#: includes/Modules/Audit/Report.php:455
 msgid "No JSON-LD block found."
 msgstr "Kein JSON-LD-Block gefunden."
 
 #. translators: 1: number of blocks, 2: number of parse errors, 3: list of schema types
-#: includes/Modules/Audit/Report.php:441
+#: includes/Modules/Audit/Report.php:459
 #, php-format
 msgid "%1$d blocks, %2$d with errors. Types: %3$s"
 msgstr "%1$d Blöcke, %2$d mit Fehlern. Typen: %3$s"
 
 #. translators: %d: number of JSON-LD blocks
-#: includes/Modules/Audit/Report.php:444
+#: includes/Modules/Audit/Report.php:462
 #, php-format
 msgid "%d block"
 msgid_plural "%d blocks"
@@ -2376,147 +2435,158 @@ msgstr[0] "%d Block"
 msgstr[1] "%d Blöcke"
 
 #. translators: 1: number of mismatching URLs, 2: examples
-#: includes/Modules/Audit/Report.php:452
+#: includes/Modules/Audit/Report.php:470
 #, php-format
 msgid "%1$d URLs point to another host: %2$s"
 msgstr "%1$d URLs zeigen auf einen anderen Host: %2$s"
 
 #. translators: %d: number of URLs checked
-#: includes/Modules/Audit/Report.php:455
+#: includes/Modules/Audit/Report.php:473
 #, php-format
 msgid "%d URLs checked, all on this host"
 msgstr "%d URLs geprüft, alle auf diesem Host"
 
-#: includes/Modules/Audit/Report.php:458
+#: includes/Modules/Audit/Report.php:476
 msgid "No Product schema on this page."
 msgstr "Kein Product-Schema auf dieser Seite."
 
 #. translators: 1: percent, 2: missing fields
-#: includes/Modules/Audit/Report.php:462
+#: includes/Modules/Audit/Report.php:480
 #, php-format
 msgid "%1$d%% of the key fields present. Missing: %2$s"
 msgstr "%1$d%% der wichtigsten Felder vorhanden. Fehlend: %2$s"
 
-#. translators: %s: og:type value
-#: includes/Modules/Audit/Report.php:465
+#: includes/Modules/Audit/Report.php:483
 msgid "missing"
 msgstr "fehlt"
 
-#. translators: %s: og:type value
-#: includes/Modules/Audit/Report.php:465
+#: includes/Modules/Audit/Report.php:483
 msgid "primary schema is Product"
 msgstr "primäres Schema ist Product"
 
 #. translators: 1: social links on the page, 2: sameAs entries, 3: missing profiles
-#: includes/Modules/Audit/Report.php:469
+#: includes/Modules/Audit/Report.php:487
 #, php-format
 msgid "%1$d social links on the page, %2$d sameAs entries. Missing: %3$s"
 msgstr "%1$d Social-Links auf der Seite, %2$d sameAs-Einträge. Fehlend: %3$s"
 
-#: includes/Modules/Audit/Report.php:473
+#: includes/Modules/Audit/Report.php:491
 msgid "Person schema"
 msgstr "Person-Schema"
 
-#: includes/Modules/Audit/Report.php:474
+#: includes/Modules/Audit/Report.php:492
 msgid "author meta"
 msgstr "author-Meta"
 
-#: includes/Modules/Audit/Report.php:475
+#: includes/Modules/Audit/Report.php:493
 msgid "visible byline"
 msgstr "sichtbare Autorenzeile"
 
-#: includes/Modules/Audit/Report.php:476
+#: includes/Modules/Audit/Report.php:494
 msgid "ProfilePage"
 msgstr "ProfilePage"
 
-#: includes/Modules/Audit/Report.php:482
+#: includes/Modules/Audit/Report.php:500
 msgid "No published or modified date found on the page."
 msgstr "Auf der Seite wurde kein Veröffentlichungs- oder Änderungsdatum gefunden."
 
 #. translators: 1: modified date, 2: days since
-#: includes/Modules/Audit/Report.php:485
+#: includes/Modules/Audit/Report.php:503
 #, php-format
 msgid "Last modified %1$s (%2$d days ago)"
 msgstr "Zuletzt geändert %1$s (vor %2$d Tagen)"
 
 #. translators: 1: bots with explicit rules, 2: bots covered by wildcard only, 3: bots not addressed
-#: includes/Modules/Audit/Report.php:488
+#: includes/Modules/Audit/Report.php:506
 #, php-format
 msgid "%1$d bots with their own rules, %2$d covered by the wildcard only, %3$d not addressed"
 msgstr "%1$d Bots mit eigenen Regeln, %2$d nur von der Wildcard abgedeckt, %3$d nicht angesprochen"
 
-#: includes/Modules/Audit/Report.php:491
+#: includes/Modules/Audit/Report.php:509
 msgid "No http:// resources on the page."
 msgstr "Keine http://-Ressourcen auf der Seite."
 
 #. translators: 1: number of http resources, 2: examples
-#: includes/Modules/Audit/Report.php:495
+#: includes/Modules/Audit/Report.php:513
 #, php-format
 msgid "%1$d http:// resources: %2$s"
 msgstr "%1$d http://-Ressourcen: %2$s"
 
 #. translators: 1: blocking scripts, 2: blocking stylesheets
-#: includes/Modules/Audit/Report.php:498
+#: includes/Modules/Audit/Report.php:516
 #, php-format
 msgid "%1$d blocking scripts, %2$d blocking stylesheets in the head"
 msgstr "%1$d blockierende Skripte, %2$d blockierende Stylesheets im Head"
 
-#: includes/Modules/Audit/Report.php:501
+#: includes/Modules/Audit/Report.php:519
 msgid "No robots.txt: everything is allowed."
 msgstr "Keine robots.txt: Alles ist erlaubt."
 
 #. translators: %s: blocked bots
-#: includes/Modules/Audit/Report.php:505
+#: includes/Modules/Audit/Report.php:523
 #, php-format
 msgid "Blocked: %s"
 msgstr "Blockiert: %s"
 
-#. translators: %s: blocked bots
-#: includes/Modules/Audit/Report.php:505
+#: includes/Modules/Audit/Report.php:523
 msgid "Googlebot and Bingbot may fetch the site."
 msgstr "Googlebot und Bingbot dürfen die Website abrufen."
 
 #. translators: 1: number of major AI bots blocked, 2: bot names
-#: includes/Modules/Audit/Report.php:509
+#: includes/Modules/Audit/Report.php:527
 #, php-format
 msgid "%1$d major AI bots blocked: %2$s"
 msgstr "%1$d wichtige KI-Bots blockiert: %2$s"
 
-#. translators: 1: number of major AI bots blocked, 2: bot names
-#: includes/Modules/Audit/Report.php:509
+#: includes/Modules/Audit/Report.php:527
 msgid "No AI crawler is blocked."
 msgstr "Kein KI-Crawler ist blockiert."
 
-#: includes/Modules/Audit/Report.php:513
+#: includes/Modules/Audit/Report.php:531
 msgid "No sitemap answered at the usual locations."
 msgstr "An den üblichen Orten hat keine Sitemap geantwortet."
 
-#: includes/Modules/Audit/Report.php:517
+#. translators: %s: sitemap URL
+#. translators: %s: URL of the AI instructions page
+#: includes/Modules/Audit/Report.php:534 includes/Modules/Audit/Report.php:589
+#, php-format
+msgid "Found at %s"
+msgstr "Gefunden unter %s"
+
+#: includes/Modules/Audit/Report.php:538
+msgid "No sitemap to validate."
+msgstr "Keine Sitemap zum Prüfen vorhanden."
+
+#: includes/Modules/Audit/Report.php:541
 msgid "sitemap index"
 msgstr "Sitemap-Index"
 
+#: includes/Modules/Audit/Report.php:541
+msgid "URL set"
+msgstr "URL-Set"
+
 #. translators: %d: number of URLs
-#: includes/Modules/Audit/Report.php:520
+#: includes/Modules/Audit/Report.php:543
 #, php-format
 msgid "%d URL"
 msgid_plural "%d URLs"
 msgstr[0] "%d URL"
 msgstr[1] "%d URLs"
 
-#: includes/Modules/Audit/Report.php:521
+#: includes/Modules/Audit/Report.php:544
 msgid "recent lastmod"
 msgstr "aktuelles lastmod"
 
-#: includes/Modules/Audit/Report.php:521
+#: includes/Modules/Audit/Report.php:544
 msgid "lastmod older than 180 days"
 msgstr "lastmod älter als 180 Tage"
 
-#: includes/Modules/Audit/Report.php:521
+#: includes/Modules/Audit/Report.php:544
 msgid "no lastmod"
 msgstr "kein lastmod"
 
 #. translators: %d: number of Sitemap lines in robots.txt
-#: includes/Modules/Audit/Report.php:525
+#: includes/Modules/Audit/Report.php:548
 #, php-format
 msgid "%d Sitemap line in robots.txt"
 msgid_plural "%d Sitemap lines in robots.txt"
@@ -2524,70 +2594,83 @@ msgstr[0] "%d Sitemap-Zeile in der robots.txt"
 msgstr[1] "%d Sitemap-Zeilen in der robots.txt"
 
 #. translators: %s: error
-#: includes/Modules/Audit/Report.php:529
+#: includes/Modules/Audit/Report.php:552
 #, php-format
 msgid "http:// request failed: %s"
 msgstr "http://-Anfrage fehlgeschlagen: %s"
 
 #. translators: 1: HTTP status, 2: redirect target
-#: includes/Modules/Audit/Report.php:532
+#: includes/Modules/Audit/Report.php:555
 #, php-format
 msgid "HTTP %1$s, redirects to %2$s"
 msgstr "HTTP %1$s, leitet weiter auf %2$s"
 
-#. translators: 1: HTTP status, 2: redirect target
-#: includes/Modules/Audit/Report.php:532
+#: includes/Modules/Audit/Report.php:555
 msgid "nowhere"
 msgstr "nirgendwohin"
 
 #. translators: 1: headers present, 2: headers total, 3: missing headers
-#: includes/Modules/Audit/Report.php:537
+#: includes/Modules/Audit/Report.php:560
 #, php-format
 msgid "%1$d of %2$d present. Missing: %3$s"
 msgstr "%1$d von %2$d vorhanden. Fehlend: %3$s"
 
 #. translators: 1: longest chain, 2: allowed hops, 3: canonical URL
-#: includes/Modules/Audit/Report.php:540
+#: includes/Modules/Audit/Report.php:563
 #, php-format
 msgid "Longest chain %1$d hops (max %2$d). Final URL: %3$s"
 msgstr "Längste Kette %1$d Sprünge (max. %2$d). Ziel-URL: %3$s"
 
-#. translators: 1: longest chain, 2: allowed hops, 3: canonical URL
-#: includes/Modules/Audit/Report.php:540
+#: includes/Modules/Audit/Report.php:563
 msgid "unknown"
 msgstr "unbekannt"
 
 #. translators: 1: links checked, 2: broken links, 3: examples
-#: includes/Modules/Audit/Report.php:549
+#: includes/Modules/Audit/Report.php:572
 #, php-format
 msgid "%1$d links checked, %2$d broken. %3$s"
 msgstr "%1$d Links geprüft, %2$d defekt. %3$s"
 
 #. translators: %d: characters
-#: includes/Modules/Audit/Report.php:554
+#: includes/Modules/Audit/Report.php:577
 #, php-format
 msgid "llms.txt found, %d characters"
 msgstr "llms.txt gefunden, %d Zeichen"
 
 #. translators: %s: reason
-#: includes/Modules/Audit/Report.php:557
+#: includes/Modules/Audit/Report.php:580
 #, php-format
 msgid "No llms.txt (%s)"
 msgstr "Keine llms.txt (%s)"
 
-#. translators: %s: reason
-#: includes/Modules/Audit/Report.php:557
+#: includes/Modules/Audit/Report.php:580 includes/Modules/Audit/Report.php:596
 msgid "not found"
 msgstr "nicht gefunden"
 
+#. translators: %s: reason the probe could not be measured
+#: includes/Modules/Audit/Report.php:593
+#, php-format
+msgid "Could not be checked (%s)"
+msgstr "Konnte nicht geprüft werden (%s)"
+
+#: includes/Modules/Audit/Report.php:593
+msgid "Could not be checked."
+msgstr "Konnte nicht geprüft werden."
+
+#. translators: %s: reason
+#: includes/Modules/Audit/Report.php:596
+#, php-format
+msgid "No AI instructions page (%s)"
+msgstr "Keine KI-Anweisungsseite (%s)"
+
 #. translators: %s: list
-#: includes/Modules/Audit/Report.php:585
+#: includes/Modules/Audit/Report.php:624
 #, php-format
 msgid "Present: %s"
 msgstr "Vorhanden: %s"
 
 #. translators: %s: list
-#: includes/Modules/Audit/Report.php:589
+#: includes/Modules/Audit/Report.php:628
 #, php-format
 msgid "Missing: %s"
 msgstr "Fehlend: %s"
@@ -2602,8 +2685,8 @@ msgstr "Den Audit-Bericht öffnen"
 #: includes/Modules/Audit/views/audit-column.php:25
 #: includes/Modules/Audit/views/audit-meta-box.php:35
 #: includes/Modules/Audit/views/audit-report.php:107
-#: includes/Modules/Audit/views/audit-report.php:210
-#: includes/Modules/Audit/views/audit-screen.php:235
+#: includes/Modules/Audit/views/audit-report.php:218
+#: includes/Modules/Audit/views/audit-screen.php:235 assets/js/audit.js:128
 #, php-format
 msgid "%d issue"
 msgid_plural "%d issues"
@@ -2719,15 +2802,17 @@ msgstr "%1$d interne, %2$d ausgehende Links"
 
 #: includes/Modules/Audit/views/audit-report.php:74
 #: includes/Modules/Fixes/Local/CanonicalAdvice.php:83
-#: includes/Modules/Fixes/Registry.php:186
-#: includes/Modules/Fixes/Registry.php:198
-#: includes/Modules/Fixes/Registry.php:209
-#: includes/Modules/Fixes/Registry.php:229
-#: includes/Modules/Fixes/Registry.php:239
-#: includes/Modules/Fixes/Registry.php:251
-#: includes/Modules/Fixes/Registry.php:282
-#: includes/Modules/Fixes/Registry.php:292
-#: includes/Modules/Fixes/Registry.php:386
+#: includes/Modules/Fixes/Registry.php:214
+#: includes/Modules/Fixes/Registry.php:225
+#: includes/Modules/Fixes/Registry.php:238
+#: includes/Modules/Fixes/Registry.php:252
+#: includes/Modules/Fixes/Registry.php:263
+#: includes/Modules/Fixes/Registry.php:283
+#: includes/Modules/Fixes/Registry.php:293
+#: includes/Modules/Fixes/Registry.php:305
+#: includes/Modules/Fixes/Registry.php:336
+#: includes/Modules/Fixes/Registry.php:346
+#: includes/Modules/Fixes/Registry.php:453
 msgid "Edit page"
 msgstr "Seite bearbeiten"
 
@@ -2761,30 +2846,35 @@ msgstr "Website"
 msgid "Not applicable to this page."
 msgstr "Für diese Seite nicht zutreffend."
 
-#: includes/Modules/Audit/views/audit-report.php:152
-#: includes/Modules/Audit/views/audit-report.php:189
+#: includes/Modules/Audit/views/audit-report.php:147
+#: includes/Modules/Audit/views/audit-screen.php:269
+msgid "Applied fix"
+msgstr "Angewendete Korrektur"
+
+#: includes/Modules/Audit/views/audit-report.php:160
+#: includes/Modules/Audit/views/audit-report.php:197
 msgid "Ayzeo says"
 msgstr "Ayzeo sagt"
 
 #. translators: %s: date
-#: includes/Modules/Audit/views/audit-report.php:160
+#: includes/Modules/Audit/views/audit-report.php:168
 #, php-format
 msgid "Platform deep scan of this URL from %s. The AI checks above marked \"Ayzeo\" come from it."
 msgstr "Plattform-Tiefen-Scan dieser URL vom %s. Die oben mit „Ayzeo“ markierten KI-Prüfungen stammen daraus."
 
-#: includes/Modules/Audit/views/audit-report.php:163
+#: includes/Modules/Audit/views/audit-report.php:171
 msgid "Full report"
 msgstr "Vollständiger Bericht"
 
-#: includes/Modules/Audit/views/audit-report.php:184
+#: includes/Modules/Audit/views/audit-report.php:192
 msgid "Ayzeo generated ready-made snippets for this page. Use the fix buttons above to preview and apply them."
 msgstr "Ayzeo hat fertige Snippets für diese Seite erzeugt. Nutzen Sie die Korrektur-Buttons oben, um sie in der Vorschau anzusehen und anzuwenden."
 
-#: includes/Modules/Audit/views/audit-report.php:190
+#: includes/Modules/Audit/views/audit-report.php:198
 msgid "No platform scan of this URL is stored yet. A deep scan adds the AI content checks, Core Web Vitals and generated snippets to this report."
 msgstr "Für diese URL ist noch kein Plattform-Scan gespeichert. Ein Tiefen-Scan ergänzt diesen Bericht um die KI-Inhaltsprüfungen, Core Web Vitals und erzeugte Snippets."
 
-#: includes/Modules/Audit/views/audit-report.php:196
+#: includes/Modules/Audit/views/audit-report.php:204
 msgid "History"
 msgstr "Verlauf"
 
@@ -2797,7 +2887,7 @@ msgid "Run now"
 msgstr "Jetzt ausführen"
 
 #. translators: 1: pages done, 2: pages total
-#: includes/Modules/Audit/views/audit-screen.php:51
+#: includes/Modules/Audit/views/audit-screen.php:51 assets/js/audit.js:283
 #, php-format
 msgid "%1$d of %2$d pages scanned. The rest run in the background, you can leave this page."
 msgstr "%1$d von %2$d Seiten gescannt. Der Rest läuft im Hintergrund, Sie können diese Seite verlassen."
@@ -2865,7 +2955,7 @@ msgid "The run stopped before it finished; WP-Cron may not be running on this si
 msgstr "Der Lauf wurde vor dem Ende gestoppt, möglicherweise läuft WP-Cron auf dieser Website nicht."
 
 #: includes/Modules/Audit/views/audit-screen.php:152
-#: includes/Modules/Fixes/Registry.php:406
+#: includes/Modules/Fixes/Registry.php:473
 msgid "Pages"
 msgstr "Seiten"
 
@@ -2923,51 +3013,52 @@ msgstr "Website-Prüfungen"
 msgid "robots.txt, sitemap, llms.txt, the AI instructions page, https, security headers and redirects are checked once per run."
 msgstr "robots.txt, Sitemap, llms.txt, die KI-Anweisungsseite, https, Security-Header und Weiterleitungen werden einmal pro Lauf geprüft."
 
-#: includes/Modules/Audit/views/audit-screen.php:273
+#: includes/Modules/Audit/views/audit-screen.php:281
 msgid "Audit settings"
 msgstr "Audit-Einstellungen"
 
-#: includes/Modules/Audit/views/audit-screen.php:278
+#: includes/Modules/Audit/views/audit-screen.php:286
 msgid "5 to 100. Five pages run immediately, the rest one batch per minute in the background."
 msgstr "5 bis 100. Fünf Seiten laufen sofort, der Rest in einem Paket pro Minute im Hintergrund."
 
-#: includes/Modules/Audit/views/audit-screen.php:282
+#: includes/Modules/Audit/views/audit-screen.php:290
 msgid "Check internal links of the home page for errors (up to 50 requests per run)"
 msgstr "Interne Links der Startseite auf Fehler prüfen (bis zu 50 Anfragen pro Lauf)"
 
-#: includes/Modules/Audit/views/audit-screen.php:285
+#: includes/Modules/Audit/views/audit-screen.php:293
 msgid "Always audit"
 msgstr "Immer prüfen"
 
-#: includes/Modules/Audit/views/audit-screen.php:288
-#: includes/Modules/Audit/views/audit-screen.php:299
-#: includes/Modules/IndexNow/IndexNowModule.php:985
-#: includes/Modules/IndexNow/views/indexnow-tab.php:139
+#: includes/Modules/Audit/views/audit-screen.php:296
+#: includes/Modules/Audit/views/audit-screen.php:307
+#: includes/Modules/IndexNow/IndexNowModule.php:986
+#: includes/Modules/IndexNow/views/indexnow-tab.php:139 assets/js/audit.js:411
 msgid "Remove"
 msgstr "Entfernen"
 
-#: includes/Modules/Audit/views/audit-screen.php:292
-#: includes/Modules/Audit/views/audit-screen.php:303
+#: includes/Modules/Audit/views/audit-screen.php:300
+#: includes/Modules/Audit/views/audit-screen.php:311
 msgid "Post ID or URL"
 msgstr "Beitrags-ID oder URL"
 
-#: includes/Modules/Audit/views/audit-screen.php:293
+#: includes/Modules/Audit/views/audit-screen.php:301
 msgid "Pin"
 msgstr "Anheften"
 
-#: includes/Modules/Audit/views/audit-screen.php:296
+#: includes/Modules/Audit/views/audit-screen.php:304
 msgid "Never audit"
 msgstr "Nie prüfen"
 
-#: includes/Modules/Audit/views/audit-screen.php:304
+#: includes/Modules/Audit/views/audit-screen.php:312
 msgid "Exclude"
 msgstr "Ausschließen"
 
-#: includes/Modules/Audit/views/audit-screen.php:308
+#: includes/Modules/Audit/views/audit-screen.php:316
 msgid "Save audit settings"
 msgstr "Audit-Einstellungen speichern"
 
-#: includes/Modules/Audit/views/audit-screen.php:319
+#: includes/Modules/Audit/views/audit-screen.php:327 assets/js/audit.js:52
+#: assets/js/audit.js:68
 msgid "Page report"
 msgstr "Seitenbericht"
 
@@ -2975,7 +3066,7 @@ msgstr "Seitenbericht"
 msgid "Enter a question first."
 msgstr "Geben Sie zuerst eine Frage ein."
 
-#: includes/Modules/Content/ContentModule.php:107
+#: includes/Modules/Content/ContentModule.php:107 assets/js/content.js:104
 msgid "AI query completed."
 msgstr "KI-Abfrage abgeschlossen."
 
@@ -2983,7 +3074,7 @@ msgstr "KI-Abfrage abgeschlossen."
 msgid "Enter a topic first."
 msgstr "Geben Sie zuerst ein Thema ein."
 
-#: includes/Modules/Content/ContentModule.php:134
+#: includes/Modules/Content/ContentModule.php:134 assets/js/content.js:148
 msgid "Content generated."
 msgstr "Inhalt erstellt."
 
@@ -3006,7 +3097,7 @@ msgstr "Erstellt. Beitrags-ID: %d"
 #: includes/Modules/Fixes/Connected/ApplySuggestedJsonLd.php:123
 #: includes/Modules/Fixes/Connected/ApplySuggestedMeta.php:147
 #: includes/Modules/Fixes/Local/AltTextHelper.php:135
-#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:115
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:140
 msgid "Nothing to revert."
 msgstr "Nichts rückgängig zu machen."
 
@@ -3093,9 +3184,9 @@ msgid "Title and meta description generated by the Ayzeo deep scan of this URL."
 msgstr "Titel und Meta-Description, erzeugt vom Ayzeo-Tiefen-Scan dieser URL."
 
 #: includes/Modules/Fixes/Connected/ApplySuggestedMeta.php:118
-#: includes/Modules/Fixes/FixesModule.php:321
+#: includes/Modules/Fixes/FixesModule.php:339
 #: includes/Modules/Fixes/Local/AltTextHelper.php:104
-#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:95
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:115
 msgid "The post no longer exists."
 msgstr "Der Beitrag existiert nicht mehr."
 
@@ -3119,39 +3210,39 @@ msgstr "Beschreibung"
 msgid "(none)"
 msgstr "(keine)"
 
-#: includes/Modules/Fixes/FixesModule.php:212
+#: includes/Modules/Fixes/FixesModule.php:230
 msgid "This suggestion cannot be applied here. Copy the snippet instead."
 msgstr "Dieser Vorschlag lässt sich hier nicht anwenden. Kopieren Sie stattdessen das Snippet."
 
-#: includes/Modules/Fixes/FixesModule.php:216
+#: includes/Modules/Fixes/FixesModule.php:234 assets/js/analysis.js:470
 msgid "Applied."
 msgstr "Angewendet."
 
-#: includes/Modules/Fixes/FixesModule.php:265
+#: includes/Modules/Fixes/FixesModule.php:283
 msgid "Preview ready."
 msgstr "Vorschau bereit."
 
-#: includes/Modules/Fixes/FixesModule.php:277
+#: includes/Modules/Fixes/FixesModule.php:295
 msgid "This is advice only; there is nothing to apply."
 msgstr "Das ist nur eine Empfehlung, es gibt nichts anzuwenden."
 
-#: includes/Modules/Fixes/FixesModule.php:281
+#: includes/Modules/Fixes/FixesModule.php:299
 msgid "This fix cannot be applied here. Open the preview for details."
 msgstr "Diese Korrektur lässt sich hier nicht anwenden. Öffnen Sie die Vorschau für Details."
 
-#: includes/Modules/Fixes/FixesModule.php:284
+#: includes/Modules/Fixes/FixesModule.php:302 assets/js/fixes.js:157
 msgid "Fix applied."
 msgstr "Korrektur angewendet."
 
-#: includes/Modules/Fixes/FixesModule.php:297
+#: includes/Modules/Fixes/FixesModule.php:315
 msgid "Nothing to revert for this fix."
 msgstr "Für diese Korrektur gibt es nichts rückgängig zu machen."
 
-#: includes/Modules/Fixes/FixesModule.php:300
+#: includes/Modules/Fixes/FixesModule.php:318 assets/js/fixes.js:181
 msgid "Fix reverted."
 msgstr "Korrektur rückgängig gemacht."
 
-#: includes/Modules/Fixes/FixesModule.php:315
+#: includes/Modules/Fixes/FixesModule.php:333
 msgid "Unknown fix."
 msgstr "Unbekannte Korrektur."
 
@@ -3242,69 +3333,83 @@ msgid "Every page needs an absolute, self-referencing canonical link."
 msgstr "Jede Seite braucht einen absoluten, selbstreferenzierenden Canonical-Link."
 
 #: includes/Modules/Fixes/Local/CanonicalAdvice.php:82
-#: includes/Modules/Fixes/Registry.php:272
-#: includes/Modules/Fixes/Registry.php:366
-#: includes/Modules/Fixes/Registry.php:376
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:180
+#: includes/Modules/Fixes/Registry.php:226
+#: includes/Modules/Fixes/Registry.php:239
+#: includes/Modules/Fixes/Registry.php:326
+#: includes/Modules/Fixes/Registry.php:433
+#: includes/Modules/Fixes/Registry.php:443
 msgid "Settings, General"
 msgstr "Einstellungen, Allgemein"
 
-#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:38
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:41
 msgid "Add meta description"
 msgstr "Meta-Description ergänzen"
 
-#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:76
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:85
 msgid "Adds a meta description from the excerpt, trimmed to 155 characters. Printed by Ayzeo while no SEO plugin is active."
 msgstr "Ergänzt eine Meta-Description aus dem Textauszug, gekürzt auf 155 Zeichen. Wird von Ayzeo ausgegeben, solange kein SEO-Plugin aktiv ist."
 
-#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:77
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:86
 msgid "Adds a meta description from the first sentences of the content, trimmed to 155 characters. Printed by Ayzeo while no SEO plugin is active."
 msgstr "Ergänzt eine Meta-Description aus den ersten Sätzen des Inhalts, gekürzt auf 155 Zeichen. Wird von Ayzeo ausgegeben, solange kein SEO-Plugin aktiv ist."
 
-#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:78
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:87
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:177
 msgid "(no meta description)"
 msgstr "(keine Meta-Description)"
 
-#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:80
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:89
 msgid "Write an excerpt in the editor to control the text. If you later install an SEO plugin, its description takes over."
 msgstr "Schreiben Sie im Editor einen Textauszug, um den Text zu steuern. Wenn Sie später ein SEO-Plugin installieren, übernimmt dessen Description."
 
-#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:81
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:90
 msgid "Edit the excerpt"
 msgstr "Den Textauszug bearbeiten"
 
-#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:102
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:108
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:122
 msgid "Meta description added."
 msgstr "Meta-Description ergänzt."
 
-#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:124
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:135
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:149
 msgid "Meta description removed again."
 msgstr "Meta-Description wieder entfernt."
+
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:176
+msgid "Adds a meta description to the home page from the site tagline, trimmed to 155 characters. Printed by Ayzeo while no SEO plugin is active."
+msgstr "Ergänzt auf der Startseite eine Meta-Description aus dem Untertitel der Website, gekürzt auf 155 Zeichen. Wird von Ayzeo ausgegeben, solange kein SEO-Plugin aktiv ist."
+
+#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php:179
+msgid "Change the tagline under Settings, General to control the text. If you later install an SEO plugin, its description takes over."
+msgstr "Ändern Sie den Untertitel unter Einstellungen, Allgemein, um den Text zu steuern. Wenn Sie später ein SEO-Plugin installieren, übernimmt dessen Description."
 
 #: includes/Modules/Fixes/Local/OpenGraphFallback.php:35
 msgid "Add Open Graph tags"
 msgstr "Open-Graph-Tags ergänzen"
 
-#: includes/Modules/Fixes/Local/OpenGraphFallback.php:73
+#: includes/Modules/Fixes/Local/OpenGraphFallback.php:80
 msgid "The Open Graph fallback is on. This is what this page emits."
 msgstr "Der Open-Graph-Fallback ist eingeschaltet. Das gibt diese Seite aus."
 
-#: includes/Modules/Fixes/Local/OpenGraphFallback.php:74
+#: includes/Modules/Fixes/Local/OpenGraphFallback.php:81
 msgid "Turn on Open Graph and Twitter Card tags built from the title, excerpt and featured image of every page. Preview for this page:"
 msgstr "Schalten Sie Open-Graph- und Twitter-Card-Tags ein, die aus Titel, Textauszug und Beitragsbild jeder Seite gebaut werden. Vorschau für diese Seite:"
 
-#: includes/Modules/Fixes/Local/OpenGraphFallback.php:75
+#: includes/Modules/Fixes/Local/OpenGraphFallback.php:82
 msgid "(no Open Graph tags emitted by Ayzeo)"
 msgstr "(keine von Ayzeo ausgegebenen Open-Graph-Tags)"
 
-#: includes/Modules/Fixes/Local/OpenGraphFallback.php:77
+#: includes/Modules/Fixes/Local/OpenGraphFallback.php:84
 msgid "Applies to every page. An SEO plugin installed later takes over automatically."
 msgstr "Gilt für jede Seite. Ein später installiertes SEO-Plugin übernimmt das automatisch."
 
-#: includes/Modules/Fixes/Local/OpenGraphFallback.php:94
+#: includes/Modules/Fixes/Local/OpenGraphFallback.php:101
 msgid "Open Graph fallback turned on."
 msgstr "Open-Graph-Fallback eingeschaltet."
 
-#: includes/Modules/Fixes/Local/OpenGraphFallback.php:107
+#: includes/Modules/Fixes/Local/OpenGraphFallback.php:114
 msgid "Open Graph fallback turned off."
 msgstr "Open-Graph-Fallback ausgeschaltet."
 
@@ -3312,247 +3417,275 @@ msgstr "Open-Graph-Fallback ausgeschaltet."
 msgid "Add structured data"
 msgstr "Strukturierte Daten ergänzen"
 
-#: includes/Modules/Fixes/Local/StructuredDataFallback.php:72
+#: includes/Modules/Fixes/Local/StructuredDataFallback.php:77
 msgid "Applies to every page of the site: WebSite and Organization on the front page, BlogPosting on posts, Article on other content types, WebPage on pages, BreadcrumbList everywhere."
 msgstr "Gilt für jede Seite der Website: WebSite und Organization auf der Startseite, BlogPosting bei Beiträgen, Article bei anderen Inhaltstypen, WebPage bei Seiten, BreadcrumbList überall."
 
-#: includes/Modules/Fixes/Local/StructuredDataFallback.php:73
+#: includes/Modules/Fixes/Local/StructuredDataFallback.php:78
 msgid "Pages where another plugin or the theme prints JSON-LD keep their own markup; the fallback stays off there."
 msgstr "Seiten, auf denen ein anderes Plugin oder das Theme JSON-LD ausgibt, behalten ihr eigenes Markup, der Fallback bleibt dort aus."
 
-#: includes/Modules/Fixes/Local/StructuredDataFallback.php:78
+#: includes/Modules/Fixes/Local/StructuredDataFallback.php:83
 msgid "The structured data fallback is on. This is what this page emits."
 msgstr "Der Fallback für strukturierte Daten ist eingeschaltet. Das gibt diese Seite aus."
 
-#: includes/Modules/Fixes/Local/StructuredDataFallback.php:79
+#: includes/Modules/Fixes/Local/StructuredDataFallback.php:84
 msgid "Turn on JSON-LD built from your WordPress data. Preview for this page:"
 msgstr "Schalten Sie JSON-LD ein, das aus Ihren WordPress-Daten gebaut wird. Vorschau für diese Seite:"
 
-#: includes/Modules/Fixes/Local/StructuredDataFallback.php:80
+#: includes/Modules/Fixes/Local/StructuredDataFallback.php:85
 msgid "(no structured data emitted by Ayzeo)"
 msgstr "(keine von Ayzeo ausgegebenen strukturierten Daten)"
 
-#: includes/Modules/Fixes/Local/StructuredDataFallback.php:99
+#: includes/Modules/Fixes/Local/StructuredDataFallback.php:104
 msgid "Structured data fallback turned on. Rescan the page to see the new checks."
 msgstr "Fallback für strukturierte Daten eingeschaltet. Scannen Sie die Seite erneut, um die neuen Prüfungen zu sehen."
 
-#: includes/Modules/Fixes/Local/StructuredDataFallback.php:112
+#: includes/Modules/Fixes/Local/StructuredDataFallback.php:117
 msgid "Structured data fallback turned off."
 msgstr "Fallback für strukturierte Daten ausgeschaltet."
 
-#: includes/Modules/Fixes/Registry.php:184
+#: includes/Modules/Fixes/Registry.php:212
 msgid "The page needs a title tag of 30 to 60 characters."
 msgstr "Die Seite braucht ein Title-Tag mit 30 bis 60 Zeichen."
 
-#: includes/Modules/Fixes/Registry.php:185
+#: includes/Modules/Fixes/Registry.php:213
 msgid "WordPress builds the title tag from the post title and the site name. Shorten or lengthen the post title in the editor, or set an SEO title in your SEO plugin. Lead with the topic, end with the brand."
 msgstr "WordPress baut das Title-Tag aus dem Beitragstitel und dem Website-Namen. Kürzen oder verlängern Sie den Beitragstitel im Editor oder setzen Sie einen SEO-Titel in Ihrem SEO-Plugin. Beginnen Sie mit dem Thema und enden Sie mit der Marke."
 
-#: includes/Modules/Fixes/Registry.php:194
+#: includes/Modules/Fixes/Registry.php:222
+msgid "The page needs a meta description, a robots meta tag and an og:description."
+msgstr "Die Seite braucht eine Meta-Description, ein Robots-Meta-Tag und eine og:description."
+
+#: includes/Modules/Fixes/Registry.php:223
+msgid "The evidence lists which of the three is missing. The meta description comes from your SEO plugin; while none is active, this plugin prints one from the excerpt of the page, or from the tagline under Settings, General on the home page. og:description comes from the SEO plugin or the Open Graph fallback of this plugin, and WordPress prints the robots meta tag itself. Fill in the missing source, then scan the page again."
+msgstr "Der Nachweis zeigt, welches der drei Elemente fehlt. Die Meta-Description stammt aus Ihrem SEO-Plugin; solange keines aktiv ist, gibt dieses Plugin eine aus dem Textauszug der Seite aus, auf der Startseite aus dem Untertitel unter Einstellungen, Allgemein. Die og:description stammt aus dem SEO-Plugin oder dem Open-Graph-Fallback dieses Plugins, das Robots-Meta-Tag gibt WordPress selbst aus. Ergänzen Sie die fehlende Quelle und scannen Sie die Seite anschließend erneut."
+
+#: includes/Modules/Fixes/Registry.php:235
+msgid "The page needs an og:description."
+msgstr "Die Seite braucht eine og:description."
+
+#: includes/Modules/Fixes/Registry.php:236
+msgid "og:description comes from your SEO plugin or from the Open Graph fallback of this plugin. The fallback takes the text from the meta description, the excerpt or the content of the page, and from the tagline under Settings, General on the home page; a page without any of them gets no og:description. Write an excerpt or set a tagline, then scan the page again."
+msgstr "Die og:description stammt aus Ihrem SEO-Plugin oder dem Open-Graph-Fallback dieses Plugins. Der Fallback nimmt den Text aus der Meta-Description, dem Textauszug oder dem Inhalt der Seite, auf der Startseite aus dem Untertitel unter Einstellungen, Allgemein; eine Seite ohne diese Angaben erhält keine og:description. Schreiben Sie einen Textauszug oder legen Sie einen Untertitel fest und scannen Sie die Seite anschließend erneut."
+
+#: includes/Modules/Fixes/Registry.php:248
 msgid "Add an explicit robots meta tag."
 msgstr "Ein explizites Robots-Meta-Tag ergänzen."
 
-#: includes/Modules/Fixes/Registry.php:195
+#: includes/Modules/Fixes/Registry.php:249
 msgid "WordPress prints a robots meta tag with max-image-preview:large on public pages; an SEO plugin prints index, follow. If neither appears, a plugin or the theme removes wp_robots from wp_head. Check Settings, Reading, Search engine visibility as well: when it is ticked, every page carries noindex."
 msgstr "WordPress gibt auf öffentlichen Seiten ein Robots-Meta-Tag mit max-image-preview:large aus, ein SEO-Plugin gibt index, follow aus. Erscheint keines von beiden, entfernt ein Plugin oder das Theme wp_robots aus wp_head. Prüfen Sie außerdem Einstellungen, Lesen, Sichtbarkeit für Suchmaschinen: Ist das angehakt, trägt jede Seite noindex."
 
-#: includes/Modules/Fixes/Registry.php:197
-#: includes/Modules/Fixes/Registry.php:312
-#: includes/Modules/Fixes/Registry.php:335
+#: includes/Modules/Fixes/Registry.php:251
+#: includes/Modules/Fixes/Registry.php:366
+#: includes/Modules/Fixes/Registry.php:389
 #: includes/Modules/IndexNow/views/indexnow-tab.php:56
 msgid "Settings, Reading"
 msgstr "Einstellungen, Lesen"
 
-#: includes/Modules/Fixes/Registry.php:207
+#: includes/Modules/Fixes/Registry.php:261
 msgid "Keep the title between 30 and 60 characters and the description under 160."
 msgstr "Halten Sie den Titel zwischen 30 und 60 Zeichen und die Description unter 160."
 
-#: includes/Modules/Fixes/Registry.php:208
+#: includes/Modules/Fixes/Registry.php:262
 msgid "Edit the post title (or the SEO title in your SEO plugin) and the meta description or excerpt. Put the main topic first; search results and AI previews cut the rest."
 msgstr "Bearbeiten Sie den Beitragstitel (oder den SEO-Titel in Ihrem SEO-Plugin) und die Meta-Description oder den Textauszug. Setzen Sie das Hauptthema nach vorn, Suchergebnisse und KI-Vorschauen schneiden den Rest ab."
 
-#: includes/Modules/Fixes/Registry.php:217
+#: includes/Modules/Fixes/Registry.php:271
 msgid "Only one title, description and robots tag may exist per page."
 msgstr "Pro Seite darf es nur je ein title-, description- und robots-Tag geben."
 
-#: includes/Modules/Fixes/Registry.php:218
+#: includes/Modules/Fixes/Registry.php:272
 msgid "Two sources print the same tag: usually an SEO plugin plus the theme (a hard-coded title tag or meta description in header.php), or two SEO plugins. Keep one source: enable title-tag support in the theme and remove hard-coded tags, or deactivate the second SEO plugin."
 msgstr "Zwei Quellen geben dasselbe Tag aus: meist ein SEO-Plugin plus das Theme (ein fest eingetragenes Title-Tag oder eine Meta-Description in der header.php) oder zwei SEO-Plugins. Behalten Sie eine Quelle: Aktivieren Sie im Theme die title-tag-Unterstützung und entfernen Sie fest eingetragene Tags, oder deaktivieren Sie das zweite SEO-Plugin."
 
-#: includes/Modules/Fixes/Registry.php:219
-#: includes/Modules/Fixes/Registry.php:396
+#: includes/Modules/Fixes/Registry.php:273
+#: includes/Modules/Fixes/Registry.php:463
 msgid "Installed plugins"
 msgstr "Installierte Plugins"
 
-#: includes/Modules/Fixes/Registry.php:227
+#: includes/Modules/Fixes/Registry.php:281
 msgid "Use exactly one H1 and do not skip heading levels."
 msgstr "Verwenden Sie genau eine H1 und überspringen Sie keine Überschriftenebenen."
 
-#: includes/Modules/Fixes/Registry.php:228
+#: includes/Modules/Fixes/Registry.php:282
 msgid "The theme usually prints the post title as the H1, so headings inside the content should start at H2 and go down one level at a time. Change the heading levels in the block editor (Heading block, level control). Extra H1s often come from the site title in the header, a widget or a page builder section."
 msgstr "Das Theme gibt meist den Beitragstitel als H1 aus, deshalb sollten Überschriften im Inhalt bei H2 beginnen und jeweils nur eine Ebene tiefer gehen. Ändern Sie die Überschriftenebenen im Block-Editor (Block Überschrift, Ebenensteuerung). Zusätzliche H1 stammen oft vom Website-Titel im Header, einem Widget oder einem Page-Builder-Abschnitt."
 
-#: includes/Modules/Fixes/Registry.php:237
+#: includes/Modules/Fixes/Registry.php:291
 msgid "Show a modified date from the last 180 days."
 msgstr "Zeigen Sie ein Änderungsdatum aus den letzten 180 Tagen."
 
-#: includes/Modules/Fixes/Registry.php:238
+#: includes/Modules/Fixes/Registry.php:292
 msgid "Review and update the content, then save: WordPress bumps the modified date. Make sure the theme or your SEO plugin exposes it (dateModified in JSON-LD, article:modified_time or a time element); the structured data fallback of this plugin adds both dates when no SEO plugin is active."
 msgstr "Prüfen und aktualisieren Sie den Inhalt und speichern Sie dann: WordPress setzt das Änderungsdatum neu. Stellen Sie sicher, dass das Theme oder Ihr SEO-Plugin es ausgibt (dateModified im JSON-LD, article:modified_time oder ein time-Element). Der Fallback für strukturierte Daten dieses Plugins ergänzt beide Daten, wenn kein SEO-Plugin aktiv ist."
 
-#: includes/Modules/Fixes/Registry.php:247
+#: includes/Modules/Fixes/Registry.php:301
 msgid "Show who wrote the page."
 msgstr "Zeigen Sie, wer die Seite geschrieben hat."
 
-#: includes/Modules/Fixes/Registry.php:248
+#: includes/Modules/Fixes/Registry.php:302
 msgid "Display the author byline in the theme (most themes have a setting for it), fill in the display name and bio of the author account, and expose Person schema through your SEO plugin or the structured data fallback. AI systems weigh named authors when choosing sources."
 msgstr "Blenden Sie im Theme die Autorenzeile ein (die meisten Themes haben dafür eine Einstellung), füllen Sie Anzeigename und Biografie des Autorenkontos aus und geben Sie über Ihr SEO-Plugin oder den Fallback für strukturierte Daten ein Person-Schema aus. KI-Systeme gewichten namentlich genannte Autorinnen und Autoren bei der Wahl ihrer Quellen."
 
-#: includes/Modules/Fixes/Registry.php:250
+#: includes/Modules/Fixes/Registry.php:304
 msgid "Users"
 msgstr "Benutzer"
 
-#: includes/Modules/Fixes/Registry.php:260
+#: includes/Modules/Fixes/Registry.php:314
 msgid "The structured data on this page is missing or does not parse."
 msgstr "Die strukturierten Daten auf dieser Seite fehlen oder lassen sich nicht verarbeiten."
 
-#: includes/Modules/Fixes/Registry.php:261
+#: includes/Modules/Fixes/Registry.php:315
 msgid "Structured data comes from your SEO plugin, the theme or a page builder. Validate the page with the Schema Markup Validator and fix the block that fails to parse; every block needs @context and @type. When no plugin prints JSON-LD, turn on the structured data fallback of this plugin."
 msgstr "Strukturierte Daten stammen von Ihrem SEO-Plugin, dem Theme oder einem Page Builder. Prüfen Sie die Seite mit dem Schema Markup Validator und korrigieren Sie den Block, der sich nicht verarbeiten lässt. Jeder Block braucht @context und @type. Gibt kein Plugin JSON-LD aus, schalten Sie den Fallback für strukturierte Daten dieses Plugins ein."
 
-#: includes/Modules/Fixes/Registry.php:262
+#: includes/Modules/Fixes/Registry.php:316
 msgid "Schema Markup Validator"
 msgstr "Schema Markup Validator"
 
-#: includes/Modules/Fixes/Registry.php:270
+#: includes/Modules/Fixes/Registry.php:324
 msgid "URLs in the structured data point to another host."
 msgstr "URLs in den strukturierten Daten zeigen auf einen anderen Host."
 
-#: includes/Modules/Fixes/Registry.php:271
+#: includes/Modules/Fixes/Registry.php:325
 msgid "This usually follows a domain change or a staging copy: the SEO plugin or the theme still carries the old domain in its organisation, logo or sameAs settings. Update those settings, or run a search and replace for the old domain in the database."
 msgstr "Das folgt meist auf einen Domainwechsel oder eine Staging-Kopie: Das SEO-Plugin oder das Theme trägt in seinen Einstellungen für Organisation, Logo oder sameAs noch die alte Domain. Aktualisieren Sie diese Einstellungen oder führen Sie in der Datenbank ein Suchen und Ersetzen für die alte Domain aus."
 
-#: includes/Modules/Fixes/Registry.php:280
+#: includes/Modules/Fixes/Registry.php:334
 msgid "Complete the Product schema."
 msgstr "Vervollständigen Sie das Product-Schema."
 
-#: includes/Modules/Fixes/Registry.php:281
+#: includes/Modules/Fixes/Registry.php:335
 msgid "Fill in SKU, GTIN or MPN, description, category, brand, several images, ratings and reviews on the product. WooCommerce prints them from the product data; other shops need the fields in their schema settings."
 msgstr "Füllen Sie am Produkt SKU, GTIN oder MPN, Beschreibung, Kategorie, Marke, mehrere Bilder, Bewertungen und Rezensionen aus. WooCommerce gibt sie aus den Produktdaten aus, andere Shops brauchen die Felder in ihren Schema-Einstellungen."
 
-#: includes/Modules/Fixes/Registry.php:290
+#: includes/Modules/Fixes/Registry.php:344
 msgid "Set og:type to \"product\" on product pages."
 msgstr "Setzen Sie og:type auf Produktseiten auf „product“."
 
-#: includes/Modules/Fixes/Registry.php:291
+#: includes/Modules/Fixes/Registry.php:345
 msgid "Your SEO plugin or shop plugin sets the Open Graph type. Change it to product for this page type so social and AI previews match the Product structured data."
 msgstr "Ihr SEO- oder Shop-Plugin setzt den Open-Graph-Typ. Ändern Sie ihn für diesen Seitentyp auf product, damit Social- und KI-Vorschauen zu den strukturierten Product-Daten passen."
 
-#: includes/Modules/Fixes/Registry.php:300
+#: includes/Modules/Fixes/Registry.php:354
 msgid "Declare every linked social profile in sameAs."
 msgstr "Deklarieren Sie jedes verlinkte Social-Profil in sameAs."
 
-#: includes/Modules/Fixes/Registry.php:301
+#: includes/Modules/Fixes/Registry.php:355
 msgid "Add the social profile URLs linked on the page to the organisation or person settings of your SEO plugin (Yoast: Site representation, Rank Math: Social meta, SEOPress: Knowledge graph). Remove stale profiles from the page."
 msgstr "Ergänzen Sie die auf der Seite verlinkten Social-Profil-URLs in den Organisations- oder Personeneinstellungen Ihres SEO-Plugins (Yoast: Site representation, Rank Math: Social meta, SEOPress: Knowledge graph). Entfernen Sie veraltete Profile von der Seite."
 
-#: includes/Modules/Fixes/Registry.php:310
+#: includes/Modules/Fixes/Registry.php:364
 msgid "robots.txt blocks Googlebot or Bingbot."
 msgstr "Die robots.txt blockiert Googlebot oder Bingbot."
 
-#: includes/Modules/Fixes/Registry.php:311
+#: includes/Modules/Fixes/Registry.php:365
 msgid "Untick Settings, Reading, Discourage search engines from indexing this site. If a physical robots.txt exists in the web root, remove the Disallow rules for Googlebot, Bingbot or the wildcard."
 msgstr "Entfernen Sie unter Einstellungen, Lesen den Haken bei „Suchmaschinen davon abhalten, diese Website zu indexieren“. Existiert im Web-Root eine physische robots.txt, entfernen Sie dort die Disallow-Regeln für Googlebot, Bingbot oder die Wildcard."
 
-#: includes/Modules/Fixes/Registry.php:320
+#: includes/Modules/Fixes/Registry.php:374
 msgid "Allow the major AI crawlers and give them explicit rules."
 msgstr "Lassen Sie die wichtigsten KI-Crawler zu und geben Sie ihnen explizite Regeln."
 
-#: includes/Modules/Fixes/Registry.php:321
+#: includes/Modules/Fixes/Registry.php:375
 msgid "The AI crawlers helper under Indexing and Crawlers adds one User-agent block per bot to the virtual robots.txt. Allow GPTBot, ClaudeBot, Google-Extended and PerplexityBot; with at least three explicit blocks the explicit policy check passes. A physical robots.txt in the web root has to be edited by hand; the helper shows the block to paste."
 msgstr "Der Helfer für KI-Crawler unter Indexierung und Crawler ergänzt in der virtuellen robots.txt pro Bot einen User-agent-Block. Lassen Sie GPTBot, ClaudeBot, Google-Extended und PerplexityBot zu. Mit mindestens drei expliziten Blöcken besteht die Prüfung auf eine explizite Richtlinie. Eine physische robots.txt im Web-Root müssen Sie von Hand bearbeiten, der Helfer zeigt den Block zum Einfügen."
 
-#: includes/Modules/Fixes/Registry.php:322
+#: includes/Modules/Fixes/Registry.php:376
 msgid "AI crawlers helper"
 msgstr "Helfer für KI-Crawler"
 
-#: includes/Modules/Fixes/Registry.php:330
+#: includes/Modules/Fixes/Registry.php:384
 msgid "Publish a valid XML sitemap and declare it in robots.txt."
 msgstr "Veröffentlichen Sie eine gültige XML-Sitemap und deklarieren Sie sie in der robots.txt."
 
-#: includes/Modules/Fixes/Registry.php:331
+#: includes/Modules/Fixes/Registry.php:385
 msgid "WordPress serves /wp-sitemap.xml and declares it in the virtual robots.txt unless an SEO plugin replaces it (Yoast, Rank Math and SEOPress have their own sitemap switch) or a plugin disabled core sitemaps. Make sure exactly one sitemap is enabled, that it lists your published pages with lastmod dates, and that robots.txt carries a Sitemap: line with its URL."
 msgstr "WordPress liefert /wp-sitemap.xml aus und deklariert sie in der virtuellen robots.txt, sofern sie nicht ein SEO-Plugin ersetzt (Yoast, Rank Math und SEOPress haben einen eigenen Sitemap-Schalter) oder ein Plugin die Core-Sitemaps deaktiviert hat. Stellen Sie sicher, dass genau eine Sitemap aktiv ist, dass sie Ihre veröffentlichten Seiten mit lastmod-Daten auflistet und dass die robots.txt eine Sitemap:-Zeile mit ihrer URL enthält."
 
-#: includes/Modules/Fixes/Registry.php:333
+#: includes/Modules/Fixes/Registry.php:387
 msgid "Open /wp-sitemap.xml"
 msgstr "/wp-sitemap.xml öffnen"
 
-#: includes/Modules/Fixes/Registry.php:334
+#: includes/Modules/Fixes/Registry.php:388
 msgid "robots.txt helper"
 msgstr "robots.txt-Helfer"
 
-#: includes/Modules/Fixes/Registry.php:344
+#: includes/Modules/Fixes/Registry.php:398
 msgid "Serve an llms.txt at the site root."
 msgstr "Liefern Sie im Website-Root eine llms.txt aus."
 
-#: includes/Modules/Fixes/Registry.php:345
+#: includes/Modules/Fixes/Registry.php:399
 msgid "Write the file under Indexing and Crawlers, llms.txt: a title line, a short summary of what the site offers and grouped links with one-line descriptions. When Ayzeo is connected, a deep scan of the home page generates a draft."
 msgstr "Schreiben Sie die Datei unter Indexierung und Crawler, llms.txt: eine Titelzeile, eine kurze Zusammenfassung dessen, was die Website bietet, und gruppierte Links mit einzeiligen Beschreibungen. Wenn Ayzeo verbunden ist, erzeugt ein Tiefen-Scan der Startseite einen Entwurf."
 
-#: includes/Modules/Fixes/Registry.php:346
+#: includes/Modules/Fixes/Registry.php:400
 msgid "llms.txt editor"
 msgstr "llms.txt-Editor"
 
-#: includes/Modules/Fixes/Registry.php:354
+#: includes/Modules/Fixes/Registry.php:408
+msgid "Publish an AI instructions page at /ai-instructions."
+msgstr "Veröffentlichen Sie eine KI-Anweisungsseite unter /ai-instructions."
+
+#: includes/Modules/Fixes/Registry.php:409
+msgid "Create a page with the slug ai-instructions that states in short declarative sentences what the company does, who it is for, what it costs and how it should be described. Keep it public and indexable (no noindex, not blocked in robots.txt), add it to the sitemap and link it from the footer and from llms.txt. When Ayzeo is connected, a deep scan of the home page drafts the page for you; fill in every bracketed placeholder before publishing."
+msgstr "Erstellen Sie eine Seite mit dem Slug ai-instructions, die in kurzen, klaren Aussagesätzen beschreibt, was das Unternehmen tut, für wen es gedacht ist, was es kostet und wie es beschrieben werden soll. Halten Sie die Seite öffentlich und indexierbar (kein noindex, nicht in der robots.txt gesperrt), nehmen Sie sie in die Sitemap auf und verlinken Sie sie aus dem Footer und aus der llms.txt. Wenn Ayzeo verbunden ist, entwirft ein Tiefen-Scan der Startseite die Seite für Sie; füllen Sie vor der Veröffentlichung jeden Platzhalter in eckigen Klammern aus."
+
+#: includes/Modules/Fixes/Registry.php:411
+msgid "Add a page"
+msgstr "Seite hinzufügen"
+
+#: includes/Modules/Fixes/Registry.php:421
 msgid "Send at least four security headers."
 msgstr "Senden Sie mindestens vier Security-Header."
 
-#: includes/Modules/Fixes/Registry.php:355
+#: includes/Modules/Fixes/Registry.php:422
 msgid "Security headers are set by the web server or the host, not by WordPress. Add Strict-Transport-Security, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy and a Content-Security-Policy in the server configuration (.htaccess on Apache, the server block on nginx) or in the security settings of your host or CDN."
 msgstr "Security-Header setzt der Webserver oder der Hoster, nicht WordPress. Ergänzen Sie Strict-Transport-Security, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy und eine Content-Security-Policy in der Serverkonfiguration (.htaccess bei Apache, der Server-Block bei nginx) oder in den Sicherheitseinstellungen Ihres Hosters oder CDNs."
 
-#: includes/Modules/Fixes/Registry.php:356
+#: includes/Modules/Fixes/Registry.php:423
 msgid "Ayzeo WordPress guide"
 msgstr "Ayzeo-WordPress-Leitfaden"
 
-#: includes/Modules/Fixes/Registry.php:364
+#: includes/Modules/Fixes/Registry.php:431
 msgid "Redirect every http:// request to https://."
 msgstr "Leiten Sie jede http://-Anfrage auf https:// weiter."
 
-#: includes/Modules/Fixes/Registry.php:365
+#: includes/Modules/Fixes/Registry.php:432
 msgid "Set the WordPress Address and Site Address under Settings, General to https, then add a permanent redirect from http to https at the host, the CDN or in .htaccess. Most hosts offer a one-click \"force HTTPS\" switch."
 msgstr "Stellen Sie WordPress-Adresse und Website-Adresse unter Einstellungen, Allgemein auf https um und richten Sie dann beim Hoster, im CDN oder in der .htaccess eine permanente Weiterleitung von http auf https ein. Die meisten Hoster bieten dafür einen Schalter „HTTPS erzwingen“ mit einem Klick."
 
-#: includes/Modules/Fixes/Registry.php:374
+#: includes/Modules/Fixes/Registry.php:441
 msgid "Redirect each host variant to the final URL in one or two hops."
 msgstr "Leiten Sie jede Host-Variante in einem oder zwei Sprüngen auf die Ziel-URL weiter."
 
-#: includes/Modules/Fixes/Registry.php:375
+#: includes/Modules/Fixes/Registry.php:442
 msgid "Chains appear when http redirects to https on the wrong host first, or when a CDN and the server both redirect. Point http://, http://www, https:// and https://www straight at the canonical https host in the server or CDN configuration."
 msgstr "Ketten entstehen, wenn http zuerst auf https des falschen Hosts weiterleitet oder wenn ein CDN und der Server beide weiterleiten. Richten Sie http://, http://www, https:// und https://www in der Server- oder CDN-Konfiguration direkt auf den kanonischen https-Host aus."
 
-#: includes/Modules/Fixes/Registry.php:384
+#: includes/Modules/Fixes/Registry.php:451
 msgid "Load every script, style and image over https."
 msgstr "Laden Sie jedes Skript, jedes Stylesheet und jedes Bild über https."
 
-#: includes/Modules/Fixes/Registry.php:385
+#: includes/Modules/Fixes/Registry.php:452
 msgid "Replace http:// URLs in the content, widgets and theme settings with https://, or run a search and replace for http://your-domain in the database after an https migration."
 msgstr "Ersetzen Sie http://-URLs in Inhalten, Widgets und Theme-Einstellungen durch https://, oder führen Sie nach einer https-Umstellung in der Datenbank ein Suchen und Ersetzen für http://ihre-domain aus."
 
-#: includes/Modules/Fixes/Registry.php:394
+#: includes/Modules/Fixes/Registry.php:461
 msgid "Defer scripts and non-critical styles in the head."
 msgstr "Stellen Sie Skripte und unkritische Styles im Head zurück."
 
-#: includes/Modules/Fixes/Registry.php:395
+#: includes/Modules/Fixes/Registry.php:462
 msgid "Add defer or async to head scripts (WordPress 6.3 supports a strategy when scripts are registered) and let a performance plugin inline critical CSS and delay the rest. Check which plugins add the blocking files and whether they are needed on every page."
 msgstr "Ergänzen Sie bei Head-Skripten defer oder async (WordPress 6.3 unterstützt beim Registrieren von Skripten eine Strategie) und lassen Sie ein Performance-Plugin kritisches CSS inline einbetten und den Rest verzögern. Prüfen Sie, welche Plugins die blockierenden Dateien einbinden und ob sie auf jeder Seite gebraucht werden."
 
-#: includes/Modules/Fixes/Registry.php:404
+#: includes/Modules/Fixes/Registry.php:471
 msgid "Fix or remove the internal links that answer with an error."
 msgstr "Reparieren oder entfernen Sie die internen Links, die mit einem Fehler antworten."
 
-#: includes/Modules/Fixes/Registry.php:405
+#: includes/Modules/Fixes/Registry.php:472
 msgid "The evidence lists the failing URLs. Update the link target, restore the missing page or add a redirect for the old address."
 msgstr "Die Belege listen die fehlerhaften URLs auf. Aktualisieren Sie das Linkziel, stellen Sie die fehlende Seite wieder her oder richten Sie eine Weiterleitung für die alte Adresse ein."
 
@@ -3580,27 +3713,27 @@ msgstr "Übermittelt URLs mit einem eigenen Key an IndexNow."
 msgid "Its IndexNow integration is switched on."
 msgstr "Seine IndexNow-Integration ist eingeschaltet."
 
-#: includes/Modules/IndexNow/Coexistence.php:146
+#: includes/Modules/IndexNow/Coexistence.php:163
 msgid "The Instant Indexing module is active."
 msgstr "Das Modul Instant Indexing ist aktiv."
 
-#: includes/Modules/IndexNow/Coexistence.php:164
+#: includes/Modules/IndexNow/Coexistence.php:181
 msgid "The plugin submits URLs to IndexNow."
 msgstr "Das Plugin übermittelt URLs an IndexNow."
 
-#: includes/Modules/IndexNow/Coexistence.php:180
+#: includes/Modules/IndexNow/Coexistence.php:197
 msgid "The IndexNow addon is active."
 msgstr "Das IndexNow-Addon ist aktiv."
 
-#: includes/Modules/IndexNow/Coexistence.php:203
+#: includes/Modules/IndexNow/Coexistence.php:220
 msgid "Its IndexNow option is switched on."
 msgstr "Seine IndexNow-Option ist eingeschaltet."
 
-#: includes/Modules/IndexNow/Coexistence.php:242
+#: includes/Modules/IndexNow/Coexistence.php:259
 msgid "Instant Indexing is configured for Bing."
 msgstr "Instant Indexing ist für Bing konfiguriert."
 
-#: includes/Modules/IndexNow/Coexistence.php:259
+#: includes/Modules/IndexNow/Coexistence.php:276
 msgid "The official IndexNow plugin is active."
 msgstr "Das offizielle IndexNow-Plugin ist aktiv."
 
@@ -3707,163 +3840,165 @@ msgid "Not eligible."
 msgstr "Kommt nicht infrage."
 
 #: includes/Modules/IndexNow/IndexNowModule.php:165
-#: includes/Modules/IndexNow/IndexNowModule.php:626
+#: includes/Modules/IndexNow/IndexNowModule.php:627
 #: includes/Modules/IndexNow/views/overview-card.php:23
 #: includes/Modules/IndexNow/views/widget.php:22
 msgid "IndexNow"
 msgstr "IndexNow"
 
-#: includes/Modules/IndexNow/IndexNowModule.php:356
+#: includes/Modules/IndexNow/IndexNowModule.php:357
 msgid "Another plugin already submits to IndexNow on this site. Tick \"Enable anyway\" to run both."
 msgstr "Ein anderes Plugin übermittelt auf dieser Website bereits an IndexNow. Setzen Sie den Haken bei „Trotzdem aktivieren“, um beide zu betreiben."
 
-#: includes/Modules/IndexNow/IndexNowModule.php:366
+#: includes/Modules/IndexNow/IndexNowModule.php:367
 msgid "IndexNow is on. New and updated pages are submitted within about a minute of publishing."
 msgstr "IndexNow ist eingeschaltet. Neue und aktualisierte Seiten werden etwa eine Minute nach dem Veröffentlichen übermittelt."
 
-#: includes/Modules/IndexNow/IndexNowModule.php:369
+#: includes/Modules/IndexNow/IndexNowModule.php:370
 msgid "IndexNow is off. Nothing is submitted until you enable it again."
 msgstr "IndexNow ist ausgeschaltet. Es wird nichts übermittelt, bis Sie es wieder aktivieren."
 
-#: includes/Modules/IndexNow/IndexNowModule.php:402
+#: includes/Modules/IndexNow/IndexNowModule.php:403
 msgid "A new key was generated and hosted. Verify it, then submissions continue with the new key."
 msgstr "Ein neuer Key wurde erzeugt und auf Ihrer Website hinterlegt. Verifizieren Sie ihn, danach läuft die Übermittlung mit dem neuen Key weiter."
 
 #. translators: %s: number of URLs
-#: includes/Modules/IndexNow/IndexNowModule.php:426
+#: includes/Modules/IndexNow/IndexNowModule.php:427
 #, php-format
 msgid "Key verified. %s URL goes out with the next dispatch."
 msgid_plural "Key verified. %s URLs go out with the next dispatch."
 msgstr[0] "Key verifiziert. %s URL wird mit der nächsten Übermittlung gesendet."
 msgstr[1] "Key verifiziert. %s URLs werden mit der nächsten Übermittlung gesendet."
 
-#: includes/Modules/IndexNow/IndexNowModule.php:442
+#: includes/Modules/IndexNow/IndexNowModule.php:443
 msgid "The post could not be found."
 msgstr "Der Beitrag konnte nicht gefunden werden."
 
-#: includes/Modules/IndexNow/IndexNowModule.php:458
+#: includes/Modules/IndexNow/IndexNowModule.php:459
 msgid "Queued. The URL is sent with the next dispatch, within about a minute."
 msgstr "In die Warteschlange gestellt. Die URL wird mit der nächsten Übermittlung gesendet, in etwa einer Minute."
 
 #. translators: 1: queued URLs, 2: scanned posts, 3: skipped posts
-#: includes/Modules/IndexNow/IndexNowModule.php:479
+#: includes/Modules/IndexNow/IndexNowModule.php:480
 #, php-format
 msgid "%1$s URLs queued from %2$s published posts (%3$s not eligible or already queued). They are sent in batches of up to 10,000 with the next dispatch."
 msgstr "%1$s URLs aus %2$s veröffentlichten Beiträgen in die Warteschlange gestellt (%3$s kommen nicht infrage oder stehen bereits in der Warteschlange). Sie werden in Paketen von bis zu 10.000 mit der nächsten Übermittlung gesendet."
 
-#: includes/Modules/IndexNow/IndexNowModule.php:519
+#: includes/Modules/IndexNow/IndexNowModule.php:520
 msgid "Submissions are paused. Verify the key and resume first."
 msgstr "Die Übermittlung ist pausiert. Verifizieren Sie zuerst den Key und setzen Sie sie fort."
 
-#: includes/Modules/IndexNow/IndexNowModule.php:525
+#: includes/Modules/IndexNow/IndexNowModule.php:526
 msgid "A dispatch is already running. Refresh the log in a moment."
 msgstr "Eine Übermittlung läuft bereits. Aktualisieren Sie das Protokoll gleich noch einmal."
 
-#: includes/Modules/IndexNow/IndexNowModule.php:528
+#: includes/Modules/IndexNow/IndexNowModule.php:529
 msgid "Nothing is pending."
 msgstr "Es steht nichts aus."
 
 #. translators: %s: number of URLs
-#: includes/Modules/IndexNow/IndexNowModule.php:532
+#: includes/Modules/IndexNow/IndexNowModule.php:533
 #, php-format
 msgid "%s URL sent."
 msgid_plural "%s URLs sent."
 msgstr[0] "%s URL gesendet."
 msgstr[1] "%s URLs gesendet."
 
-#: includes/Modules/IndexNow/IndexNowModule.php:551
+#: includes/Modules/IndexNow/IndexNowModule.php:552
 msgid "IndexNow is switched off. Enable it on the Indexing and Crawlers screen first."
 msgstr "IndexNow ist ausgeschaltet. Aktivieren Sie es zuerst auf der Seite Indexierung und Crawler."
 
 #. translators: 1: plugin names, 2: link to the IndexNow tab
-#: includes/Modules/IndexNow/IndexNowModule.php:602
+#: includes/Modules/IndexNow/IndexNowModule.php:603
 #, php-format
 msgid "IndexNow stays off: %1$s already submits to IndexNow on this site. Enable it anyway on the <a href=\"%2$s\">IndexNow tab</a>."
 msgstr "IndexNow bleibt ausgeschaltet: %1$s übermittelt auf dieser Website bereits an IndexNow. Aktivieren Sie es trotzdem im <a href=\"%2$s\">IndexNow-Tab</a>."
 
-#: includes/Modules/IndexNow/IndexNowModule.php:627
+#: includes/Modules/IndexNow/IndexNowModule.php:628
 msgid "Tell Bing and every IndexNow engine about new, updated and removed pages within minutes."
 msgstr "Informieren Sie Bing und alle IndexNow-Suchmaschinen innerhalb von Minuten über neue, aktualisierte und entfernte Seiten."
 
 #. translators: %s: link to the IndexNow tab
-#: includes/Modules/IndexNow/IndexNowModule.php:739
+#: includes/Modules/IndexNow/IndexNowModule.php:740
 #, php-format
 msgid "Ayzeo IndexNow is paused: the IndexNow endpoint could not verify your key file (HTTP 403). <a href=\"%s\">Check the key and resume submissions</a>."
 msgstr "Ayzeo IndexNow ist pausiert: Der IndexNow-Endpunkt konnte Ihre Key-Datei nicht verifizieren (HTTP 403). <a href=\"%s\">Key prüfen und Übermittlung fortsetzen</a>."
 
-#: includes/Modules/IndexNow/IndexNowModule.php:810
+#: includes/Modules/IndexNow/IndexNowModule.php:811
 #: includes/Modules/IndexNow/views/indexnow-tab.php:33
 #: includes/Modules/IndexNow/views/widget.php:25
-#: includes/Modules/Robots/views/robots-tab.php:30
+#: includes/Modules/Robots/views/robots-tab.php:30 assets/js/indexnow.js:51
+#: assets/js/robots.js:61
 msgid "Off"
 msgstr "Aus"
 
-#: includes/Modules/IndexNow/IndexNowModule.php:815
+#: includes/Modules/IndexNow/IndexNowModule.php:816
 msgid "No public URL"
 msgstr "Keine öffentliche URL"
 
-#: includes/Modules/IndexNow/IndexNowModule.php:820
+#: includes/Modules/IndexNow/IndexNowModule.php:821
 msgid "Not submitted yet"
 msgstr "Noch nicht übermittelt"
 
-#: includes/Modules/IndexNow/IndexNowModule.php:879
+#: includes/Modules/IndexNow/IndexNowModule.php:880
 msgid "Submit to IndexNow now"
 msgstr "Jetzt an IndexNow übermitteln"
 
-#: includes/Modules/IndexNow/IndexNowModule.php:970
+#: includes/Modules/IndexNow/IndexNowModule.php:971
 msgid "Gave up after repeated failures."
 msgstr "Nach wiederholten Fehlschlägen abgebrochen."
 
-#: includes/Modules/IndexNow/IndexNowModule.php:985
+#: includes/Modules/IndexNow/IndexNowModule.php:986
 #: includes/Modules/IndexNow/views/indexnow-tab.php:138
 msgid "Add"
 msgstr "Hinzufügen"
 
-#: includes/Modules/IndexNow/IndexNowModule.php:1005
+#: includes/Modules/IndexNow/IndexNowModule.php:1006
 #: includes/Modules/IndexNow/views/indexnow-tab.php:122
 #: includes/Modules/IndexNow/views/overview-card.php:51
+#: assets/js/indexnow.js:310
 msgid "Pending"
 msgstr "Ausstehend"
 
-#: includes/Modules/IndexNow/IndexNowModule.php:1006
+#: includes/Modules/IndexNow/IndexNowModule.php:1007
 msgid "Sent"
 msgstr "Gesendet"
 
-#: includes/Modules/IndexNow/IndexNowModule.php:1008
+#: includes/Modules/IndexNow/IndexNowModule.php:1009
 msgid "Skipped"
 msgstr "Übersprungen"
 
-#: includes/Modules/IndexNow/IndexNowModule.php:1009
+#: includes/Modules/IndexNow/IndexNowModule.php:1010
 #: includes/Modules/IndexNow/views/indexnow-tab.php:29
 #: includes/Modules/IndexNow/views/overview-card.php:56
-#: includes/Modules/IndexNow/views/widget.php:36
+#: includes/Modules/IndexNow/views/widget.php:36 assets/js/indexnow.js:46
 msgid "Paused"
 msgstr "Pausiert"
 
-#: includes/Modules/IndexNow/IndexNowModule.php:1022
+#: includes/Modules/IndexNow/IndexNowModule.php:1023
 msgid "Physical file in the web root"
 msgstr "Physische Datei im Web-Root"
 
-#: includes/Modules/IndexNow/IndexNowModule.php:1024
+#: includes/Modules/IndexNow/IndexNowModule.php:1025
 msgid "Served by WordPress through a rewrite rule"
 msgstr "Von WordPress über eine Rewrite-Regel ausgeliefert"
 
-#: includes/Modules/IndexNow/IndexNowModule.php:1026
+#: includes/Modules/IndexNow/IndexNowModule.php:1027
 msgid "Served by WordPress through a query parameter (pretty permalinks are off)"
 msgstr "Von WordPress über einen Query-Parameter ausgeliefert (sprechende Permalinks sind aus)"
 
-#: includes/Modules/IndexNow/IndexNowModule.php:1028
+#: includes/Modules/IndexNow/IndexNowModule.php:1029
 msgid "Not generated yet"
 msgstr "Noch nicht erzeugt"
 
 #. translators: %s: human readable time difference
-#: includes/Modules/IndexNow/IndexNowModule.php:1074
+#: includes/Modules/IndexNow/IndexNowModule.php:1075
 #, php-format
 msgid "in %s"
 msgstr "in %s"
 
 #. translators: %s: human readable time difference
-#: includes/Modules/IndexNow/IndexNowModule.php:1077
+#: includes/Modules/IndexNow/IndexNowModule.php:1078
 #, php-format
 msgid "%s ago"
 msgstr "vor %s"
@@ -3897,7 +4032,8 @@ msgid "Automatic submission"
 msgstr "Automatische Übermittlung"
 
 #: includes/Modules/IndexNow/views/indexnow-tab.php:31
-#: includes/Modules/Robots/views/robots-tab.php:28
+#: includes/Modules/Robots/views/robots-tab.php:28 assets/js/indexnow.js:49
+#: assets/js/robots.js:60
 msgid "On"
 msgstr "Ein"
 
@@ -4047,6 +4183,7 @@ msgid "Verify key file"
 msgstr "Key-Datei verifizieren"
 
 #: includes/Modules/IndexNow/views/indexnow-tab.php:200
+#: assets/js/indexnow.js:202
 msgid "Generate new key"
 msgstr "Neuen Key erzeugen"
 
@@ -4076,6 +4213,7 @@ msgid "No submissions yet. Publish a post or use \"Submit all published URLs now
 msgstr "Noch keine Übermittlungen. Veröffentlichen Sie einen Beitrag oder nutzen Sie „Jetzt alle veröffentlichten URLs übermitteln“."
 
 #: includes/Modules/IndexNow/views/overview-card.php:24
+#: assets/js/indexnow.js:285
 msgid "Open IndexNow"
 msgstr "IndexNow öffnen"
 
@@ -4159,15 +4297,17 @@ msgid_plural "%s URLs submitted in the last 7 days"
 msgstr[0] "%s URL in den letzten 7 Tagen übermittelt"
 msgstr[1] "%s URLs in den letzten 7 Tagen übermittelt"
 
-#: includes/Modules/IndexNow/views/widget.php:38
-msgid "last status"
-msgstr "letzter Status"
+#. translators: %s: HTTP status or status label of the last submission
+#: includes/Modules/IndexNow/views/widget.php:41
+#, php-format
+msgid "last status %s"
+msgstr "letzter Status %s"
 
-#: includes/Modules/IndexNow/views/widget.php:40
+#: includes/Modules/IndexNow/views/widget.php:45
 msgid "Log"
 msgstr "Protokoll"
 
-#: includes/Modules/IndexNow/views/widget.php:54
+#: includes/Modules/IndexNow/views/widget.php:59
 #: includes/Modules/Overview/views/dashboard-widget-shell.php:29
 msgid "Open the Ayzeo overview"
 msgstr "Die Ayzeo-Übersicht öffnen"
@@ -4180,7 +4320,7 @@ msgstr "llms.txt"
 msgid "A plain-text summary of your site for AI assistants, served at /llms.txt."
 msgstr "Eine Zusammenfassung Ihrer Website als reiner Text für KI-Assistenten, ausgeliefert unter /llms.txt."
 
-#: includes/Modules/Llms/LlmsModule.php:184
+#: includes/Modules/Llms/LlmsModule.php:184 assets/js/llms.js:61
 msgid "llms.txt saved."
 msgstr "llms.txt gespeichert."
 
@@ -4221,26 +4361,27 @@ msgid "Generating runs a platform scan of your home page and replaces the conten
 msgstr "Beim Erzeugen läuft ein Plattform-Scan Ihrer Startseite, und der Inhalt oben wird durch die vorgeschlagene llms.txt ersetzt."
 
 #: includes/Modules/Overview/DashboardWidget.php:123
-#: includes/Modules/Overview/OverviewModule.php:238
-#: includes/Modules/Overview/Summary.php:38
+#: includes/Modules/Overview/OverviewModule.php:272
+#: includes/Modules/Overview/Summary.php:38 assets/js/overview.js:337
 msgid "Visibility share"
 msgstr "Sichtbarkeitsanteil"
 
 #: includes/Modules/Overview/DashboardWidget.php:124
-#: includes/Modules/Overview/OverviewModule.php:239
-#: includes/Modules/Overview/Summary.php:39
+#: includes/Modules/Overview/OverviewModule.php:273
+#: includes/Modules/Overview/Summary.php:39 assets/js/overview.js:338
+#: assets/js/overview.js:451
 msgid "Mention rate"
 msgstr "Erwähnungsrate"
 
 #: includes/Modules/Overview/DashboardWidget.php:125
-#: includes/Modules/Overview/OverviewModule.php:240
-#: includes/Modules/Overview/Summary.php:40
+#: includes/Modules/Overview/OverviewModule.php:274
+#: includes/Modules/Overview/Summary.php:40 assets/js/overview.js:459
 msgid "Citation rate"
 msgstr "Zitationsrate"
 
 #: includes/Modules/Overview/DashboardWidget.php:126
-#: includes/Modules/Overview/OverviewModule.php:241
-#: includes/Modules/Overview/Summary.php:41
+#: includes/Modules/Overview/OverviewModule.php:275
+#: includes/Modules/Overview/Summary.php:41 assets/js/overview.js:339
 msgid "Avg. position"
 msgstr "Durchschn. Position"
 
@@ -4258,7 +4399,6 @@ msgid_plural "%1$s pages audited on %2$s"
 msgstr[0] "%1$s Seite geprüft am %2$s"
 msgstr[1] "%1$s Seiten geprüft am %2$s"
 
-#. translators: 1: number of pages, 2: date
 #: includes/Modules/Overview/DashboardWidget.php:199
 #: includes/Modules/Overview/DashboardWidget.php:223
 msgid "Local site audit"
@@ -4286,37 +4426,46 @@ msgstr "Marken-Ranking auf Ayzeo"
 msgid "Citation analytics on Ayzeo"
 msgstr "Zitations-Analytics auf Ayzeo"
 
-#: includes/Modules/Overview/Summary.php:84
-#: includes/Modules/Overview/views/geo-section.php:66
+#: includes/Modules/Overview/Summary.php:90
+#: includes/Modules/Overview/views/geo-section.php:67 assets/js/overview.js:340
 msgid "Sentiment"
 msgstr "Sentiment"
 
-#: includes/Modules/Overview/Summary.php:86
-#: includes/Modules/Overview/Summary.php:127
+#: includes/Modules/Overview/Summary.php:92
+#: includes/Modules/Overview/Summary.php:133
 msgid "No data yet"
 msgstr "Noch keine Daten"
 
-#: includes/Modules/Overview/Summary.php:124
-#: includes/Modules/Overview/Summary.php:208
+#: includes/Modules/Overview/Summary.php:130
+#: includes/Modules/Overview/Summary.php:214
 msgid "Not mentioned yet"
 msgstr "Noch nicht erwähnt"
 
-#: includes/Modules/Overview/Summary.php:159
+#: includes/Modules/Overview/Summary.php:165
 msgid "vs. previous 7 days"
 msgstr "vs. vorherige 7 Tage"
 
-#: includes/Modules/Overview/Summary.php:163
+#: includes/Modules/Overview/Summary.php:169
 msgid "No change"
 msgstr "Keine Veränderung"
 
 #. translators: %s: signed number of percentage points, e.g. +1.3
-#: includes/Modules/Overview/Summary.php:176
+#: includes/Modules/Overview/Summary.php:182
 #, php-format
 msgid "%s pts"
 msgstr "%s Pkt."
 
+#: includes/Modules/Overview/Summary.php:259
+#, php-format
+msgid "Latest results from %s. No prompt runs in the selected range."
+msgstr "Letzte Ergebnisse vom %s. Im gewählten Zeitraum wurden keine Prompts ausgeführt."
+
+#: includes/Modules/Overview/Summary.php:260
+msgid "Latest results. No prompt runs in the selected range."
+msgstr "Letzte Ergebnisse. Im gewählten Zeitraum wurden keine Prompts ausgeführt."
+
 #. translators: 1: start date, 2: end date
-#: includes/Modules/Overview/Summary.php:302
+#: includes/Modules/Overview/Summary.php:354
 #, php-format
 msgid "%1$s to %2$s"
 msgstr "%1$s bis %2$s"
@@ -4367,7 +4516,7 @@ msgid "Time range"
 msgstr "Zeitraum"
 
 #: includes/Modules/Overview/views/geo-section.php:35
-#: includes/Modules/Overview/views/geo-section.php:99
+#: includes/Modules/Overview/views/geo-section.php:100
 msgid "Full analysis on Ayzeo"
 msgstr "Vollständige Analyse auf Ayzeo"
 
@@ -4375,36 +4524,36 @@ msgstr "Vollständige Analyse auf Ayzeo"
 msgid "Ayzeo reports that this project is no longer on a Pro plan. Upgrade to keep AI visibility, mention and citation rates, competitor ranking and prompt tracking in WordPress."
 msgstr "Ayzeo meldet, dass dieses Projekt nicht mehr im Pro-Tarif ist. Führen Sie ein Upgrade durch, um KI-Sichtbarkeit, Erwähnungs- und Zitationsrate, Wettbewerber-Ranking und Prompt-Tracking in WordPress zu behalten."
 
-#: includes/Modules/Overview/views/geo-section.php:76
+#: includes/Modules/Overview/views/geo-section.php:77
 msgid "Trend"
 msgstr "Trend"
 
-#: includes/Modules/Overview/views/geo-section.php:80
+#: includes/Modules/Overview/views/geo-section.php:81
 msgid "Visibility, mention and citation rate per day"
 msgstr "Sichtbarkeits-, Erwähnungs- und Zitationsrate pro Tag"
 
-#: includes/Modules/Overview/views/geo-section.php:89
-msgid "No daily data in this range yet"
-msgstr "Noch keine Tagesdaten in diesem Zeitraum"
-
 #: includes/Modules/Overview/views/geo-section.php:90
-msgid "Run your prompts a few times and the trend appears here."
-msgstr "Führen Sie Ihre Prompts einige Male aus, dann erscheint hier der Trend."
+msgid "No prompt runs in the selected range"
+msgstr "Im gewählten Zeitraum wurden keine Prompts ausgeführt"
 
-#: includes/Modules/Overview/views/geo-section.php:98
+#: includes/Modules/Overview/views/geo-section.php:91 assets/js/overview.js:402
+msgid "Choose a longer range or run your prompts on Ayzeo; the trend appears once a day has results."
+msgstr "Wählen Sie einen längeren Zeitraum oder führen Sie Ihre Prompts auf Ayzeo aus. Der Trend erscheint, sobald ein Tag Ergebnisse hat."
+
+#: includes/Modules/Overview/views/geo-section.php:99
 msgid "Top competitors"
 msgstr "Top-Wettbewerber"
 
-#: includes/Modules/Overview/views/geo-section.php:112
+#: includes/Modules/Overview/views/geo-section.php:113
 msgid "Prompt snapshot"
 msgstr "Prompt-Momentaufnahme"
 
-#: includes/Modules/Overview/views/geo-section.php:115
+#: includes/Modules/Overview/views/geo-section.php:114
 msgid "Manage prompts"
 msgstr "Prompts verwalten"
 
 #. translators: %s: number of tracked prompts
-#: includes/Modules/Overview/views/geo-section.php:121
+#: includes/Modules/Overview/views/geo-section.php:119
 #, php-format
 msgid "%s tracked prompt."
 msgid_plural "%s tracked prompts."
@@ -4443,53 +4592,53 @@ msgstr "Sonstige"
 msgid "Crawlers without a declared purpose."
 msgstr "Crawler ohne angegebenen Zweck."
 
-#: includes/Modules/Robots/RobotsModule.php:145
+#: includes/Modules/Robots/RobotsModule.php:146
 msgid "AI crawlers"
 msgstr "KI-Crawler"
 
-#: includes/Modules/Robots/RobotsModule.php:146
+#: includes/Modules/Robots/RobotsModule.php:147
 msgid "Declare an explicit policy for every AI crawler in your robots.txt so models and AI search engines can read and cite your site."
 msgstr "Legen Sie in Ihrer robots.txt für jeden KI-Crawler eine explizite Richtlinie fest, damit Modelle und KI-Suchmaschinen Ihre Website lesen und zitieren können."
 
-#: includes/Modules/Robots/RobotsModule.php:193
+#: includes/Modules/Robots/RobotsModule.php:194 assets/js/robots.js:71
 msgid "Your robots.txt already declares every bot. Nothing to paste."
 msgstr "Ihre robots.txt deklariert bereits jeden Bot. Es gibt nichts einzufügen."
 
-#: includes/Modules/Robots/RobotsModule.php:241
+#: includes/Modules/Robots/RobotsModule.php:242
 msgid "Saved. The helper is off; robots.txt is left as it is."
 msgstr "Gespeichert. Der Helfer ist aus, die robots.txt bleibt unverändert."
 
 #. translators: %s: bot names
-#: includes/Modules/Robots/RobotsModule.php:245
+#: includes/Modules/Robots/RobotsModule.php:246
 #, php-format
 msgid "Saved. You block %s, so the platform check \"Allows AI crawlers\" fails for this site."
 msgstr "Gespeichert. Sie blockieren %s, deshalb schlägt die Plattform-Prüfung „Lässt KI-Crawler zu“ für diese Website fehl."
 
-#: includes/Modules/Robots/RobotsModule.php:249
+#: includes/Modules/Robots/RobotsModule.php:250
 msgid "Saved. Paste the block into your robots.txt file; WordPress cannot edit it for you."
 msgstr "Gespeichert. Fügen Sie den Block in Ihre robots.txt-Datei ein, WordPress kann sie nicht für Sie bearbeiten."
 
-#: includes/Modules/Robots/RobotsModule.php:251
+#: includes/Modules/Robots/RobotsModule.php:252
 msgid "Saved. Your robots.txt now declares every AI crawler explicitly."
 msgstr "Gespeichert. Ihre robots.txt deklariert jetzt jeden KI-Crawler explizit."
 
-#: includes/Modules/Robots/RobotsModule.php:276
+#: includes/Modules/Robots/RobotsModule.php:277
 msgid "The Site Audit is not available in this version yet."
 msgstr "Das Site Audit ist in dieser Version noch nicht verfügbar."
 
-#: includes/Modules/Robots/RobotsModule.php:282
+#: includes/Modules/Robots/RobotsModule.php:283
 msgid "Site Audit requested. Open the Site Audit screen to follow it."
 msgstr "Site Audit angefordert. Öffnen Sie die Site-Audit-Seite, um es zu verfolgen."
 
-#: includes/Modules/Robots/RobotsModule.php:289
+#: includes/Modules/Robots/RobotsModule.php:290
 msgid "The platform health check is not available in this version yet."
 msgstr "Der Plattform-Health-Check ist in dieser Version noch nicht verfügbar."
 
-#: includes/Modules/Robots/RobotsModule.php:297
+#: includes/Modules/Robots/RobotsModule.php:298
 msgid "Ayzeo health check requested for your home page. The result appears on the Overview when it is done."
 msgstr "Ayzeo Health-Check für Ihre Startseite angefordert. Das Ergebnis erscheint in der Übersicht, sobald er fertig ist."
 
-#: includes/Modules/Robots/RobotsModule.php:299
+#: includes/Modules/Robots/RobotsModule.php:300
 msgid "Unknown target."
 msgstr "Unbekanntes Ziel."
 
@@ -4517,19 +4666,19 @@ msgstr "Wichtig"
 msgid "Key bot"
 msgstr "Kern-Bot"
 
-#: includes/Modules/Robots/views/robots-tab.php:71
+#: includes/Modules/Robots/views/robots-tab.php:71 assets/js/robots.js:88
 msgid "explicit allow in robots.txt"
 msgstr "explizit erlaubt in der robots.txt"
 
-#: includes/Modules/Robots/views/robots-tab.php:74
+#: includes/Modules/Robots/views/robots-tab.php:74 assets/js/robots.js:89
 msgid "explicit disallow in robots.txt"
 msgstr "explizit verboten in der robots.txt"
 
-#: includes/Modules/Robots/views/robots-tab.php:77
+#: includes/Modules/Robots/views/robots-tab.php:77 assets/js/robots.js:90
 msgid "covered by the * group only"
 msgstr "nur durch die *-Gruppe abgedeckt"
 
-#: includes/Modules/Robots/views/robots-tab.php:80
+#: includes/Modules/Robots/views/robots-tab.php:80 assets/js/robots.js:92
 msgid "not mentioned in robots.txt"
 msgstr "nicht in der robots.txt erwähnt"
 
@@ -4627,14 +4776,11 @@ msgstr "Für diese URL läuft bereits ein Scan. Es wird darauf gewartet."
 msgid "The deep scan did not finish."
 msgstr "Der Tiefen-Scan wurde nicht abgeschlossen."
 
-#. translators: %s: score in percent
 #: assets/js/analysis.js:225
-#, php-format
 msgid "Deep scan results: %s%%"
 msgstr "Ergebnisse des Tiefen-Scans: %s%%"
 
-#: assets/js/analysis.js:387
-#: assets/js/analysis.js:395
+#: assets/js/analysis.js:387 assets/js/analysis.js:395
 msgid "Scanning on Ayzeo (one to a few minutes)"
 msgstr "Scan läuft auf Ayzeo (ein bis einige Minuten)"
 
@@ -4656,7 +4802,6 @@ msgstr "Diesen Vorschlag anwenden?"
 
 #. translators: %s: snippet label
 #: assets/js/analysis.js:457
-#, php-format
 msgid "%s will be applied to your site by the Ayzeo fix engine. You can review and revert it from the Site Audit."
 msgstr "%s wird von der Ayzeo-Korrektur-Engine auf Ihre Website angewendet. Sie können die Änderung im Site Audit prüfen und rückgängig machen."
 
@@ -4677,7 +4822,6 @@ msgid "Deep scan requested."
 msgstr "Tiefen-Scan angefordert."
 
 #: assets/js/audit.js:285
-#, php-format
 msgid "Now: %s"
 msgstr "Aktuell: %s"
 
@@ -4709,14 +4853,9 @@ msgstr "Audit abbrechen"
 msgid "Audit cancelled."
 msgstr "Audit abgebrochen."
 
-#: assets/js/audit.js:422
-#: assets/js/audit.js:472
-#: assets/js/audit.js:491
-#: assets/js/indexnow.js:145
-#: assets/js/indexnow.js:146
-#: assets/js/llms.js:60
-#: assets/js/robots.js:110
-#: assets/js/robots.js:111
+#: assets/js/audit.js:422 assets/js/audit.js:472 assets/js/audit.js:491
+#: assets/js/indexnow.js:145 assets/js/indexnow.js:146 assets/js/llms.js:60
+#: assets/js/robots.js:110 assets/js/robots.js:111
 msgid "Saved."
 msgstr "Gespeichert."
 
@@ -4734,7 +4873,6 @@ msgstr "Ihre Website"
 
 #. translators: %s: number of sources
 #: assets/js/content.js:77
-#, php-format
 msgid "Sources the AI considered (%s)"
 msgstr "Von der KI berücksichtigte Quellen (%s)"
 
@@ -4782,13 +4920,11 @@ msgstr "Die SEO-Meta-Tags werden dabei mitgespeichert."
 msgid "Created."
 msgstr "Erstellt."
 
-#: assets/js/fixes.js:34
-#: assets/js/fixes.js:64
+#: assets/js/fixes.js:34 assets/js/fixes.js:64
 msgid "Fix"
 msgstr "Korrektur"
 
-#: assets/js/fixes.js:42
-#: assets/js/fixes.js:171
+#: assets/js/fixes.js:42 assets/js/fixes.js:171
 msgid "Revert"
 msgstr "Rückgängig machen"
 
@@ -4801,12 +4937,12 @@ msgid "Apply this fix?"
 msgstr "Diese Korrektur anwenden?"
 
 #: assets/js/fixes.js:147
-msgid "The change is logged and can be reverted from the same dialog."
-msgstr "Die Änderung wird protokolliert und lässt sich im selben Dialog rückgängig machen."
-
-#: assets/js/fixes.js:147
 msgid "This changes a site-wide setting. You can revert it from the same dialog."
 msgstr "Das ändert eine website-weite Einstellung. Sie können sie im selben Dialog rückgängig machen."
+
+#: assets/js/fixes.js:147
+msgid "The change is logged and can be reverted from the same dialog."
+msgstr "Die Änderung wird protokolliert und lässt sich im selben Dialog rückgängig machen."
 
 #: assets/js/fixes.js:169
 msgid "Revert this fix?"
@@ -4816,14 +4952,11 @@ msgstr "Diese Korrektur rückgängig machen?"
 msgid "The values recorded before the fix are restored."
 msgstr "Die vor der Korrektur gespeicherten Werte werden wiederhergestellt."
 
-#: assets/js/indexnow.js:142
-#: assets/js/llms.js:54
-#: assets/js/robots.js:107
+#: assets/js/indexnow.js:142 assets/js/llms.js:54 assets/js/robots.js:107
 msgid "Saving."
 msgstr "Wird gespeichert."
 
 #: assets/js/indexnow.js:187
-#, php-format
 msgid "(HTTP %s)"
 msgstr "(HTTP %s)"
 
@@ -4855,8 +4988,7 @@ msgstr "Jeder veröffentlichte, infrage kommende Beitrag der ausgewählten Inhal
 msgid "Queue everything"
 msgstr "Alles in die Warteschlange"
 
-#: assets/js/indexnow.js:247
-#: assets/js/indexnow.js:306
+#: assets/js/indexnow.js:247 assets/js/indexnow.js:306
 msgid "Queued."
 msgstr "In die Warteschlange gestellt."
 
@@ -4880,9 +5012,7 @@ msgstr "gerade eben"
 msgid "Scanning, this takes up to a few minutes"
 msgstr "Scan läuft, das dauert bis zu einigen Minuten"
 
-#. translators: %s: score in percent
 #: assets/js/list-actions.js:42
-#, php-format
 msgid "Scan complete. Score: %s%%."
 msgstr "Scan abgeschlossen. Score: %s%%."
 
@@ -4922,149 +5052,127 @@ msgstr "Beim Erzeugen läuft ein Plattform-Scan Ihrer Startseite, und der Inhalt
 msgid "Generate and replace"
 msgstr "Erzeugen und ersetzen"
 
-#: assets/js/overview.js:151
-#: assets/js/overview.js:525
+#: assets/js/overview.js:152 assets/js/overview.js:543
 msgid "Unavailable"
 msgstr "Nicht verfügbar"
 
-#: assets/js/overview.js:254
+#: assets/js/overview.js:255
 msgid "Run your prompts to collect data."
 msgstr "Führen Sie Ihre Prompts aus, um Daten zu sammeln."
 
-#: assets/js/overview.js:256
+#: assets/js/overview.js:257
 msgid "Not enough days for a trend yet."
 msgstr "Noch nicht genug Tage für einen Trend."
 
-#: assets/js/overview.js:276
-#: assets/js/overview.js:325
+#: assets/js/overview.js:277 assets/js/overview.js:343
 msgid "Positive, neutral and negative mentions"
 msgstr "Positive, neutrale und negative Erwähnungen"
 
-#. translators: 1: positive count, 2: neutral count, 3: negative count
-#: assets/js/overview.js:281
-#, php-format
+#: assets/js/overview.js:282
 msgid "%1$s positive, %2$s neutral, %3$s negative"
 msgstr "%1$s positiv, %2$s neutral, %3$s negativ"
 
-#: assets/js/overview.js:282
+#: assets/js/overview.js:283
 msgid "No sentiment data yet."
 msgstr "Noch keine Sentiment-Daten."
 
-#: assets/js/overview.js:297
+#: assets/js/overview.js:315
 msgid "You"
 msgstr "Ihre Marke"
 
-#: assets/js/overview.js:312
+#: assets/js/overview.js:330
 msgid "No prompt runs in the selected range, so there is no ranking for it. Choose a longer range or run your prompts on Ayzeo."
 msgstr "Im gewählten Zeitraum wurden keine Prompts ausgeführt, deshalb gibt es dafür kein Ranking. Wählen Sie einen längeren Zeitraum oder führen Sie Ihre Prompts auf Ayzeo aus."
 
-#: assets/js/overview.js:313
+#: assets/js/overview.js:331
 msgid "No competitor data yet. Run your prompts to build the ranking."
 msgstr "Noch keine Wettbewerberdaten. Führen Sie Ihre Prompts aus, um das Ranking aufzubauen."
 
-#: assets/js/overview.js:318
+#: assets/js/overview.js:336
 msgid "Brand"
 msgstr "Marke"
 
-#: assets/js/overview.js:332
+#: assets/js/overview.js:350
 msgid "No data"
 msgstr "Keine Daten"
 
 #. translators: %s: ranking metric label
-#: assets/js/overview.js:338
-#, php-format
+#: assets/js/overview.js:356
 msgid "Ranked by %s on Ayzeo."
 msgstr "Sortiert nach %s auf Ayzeo."
 
-#. translators: %s: date of the latest prompt run
-#: assets/js/overview.js:381
-#, php-format
+#: assets/js/overview.js:399
 msgid "The KPI tiles show the latest results from %s instead. Choose a longer range or run your prompts on Ayzeo."
 msgstr "Die KPI-Kacheln zeigen stattdessen die letzten Ergebnisse vom %s. Wählen Sie einen längeren Zeitraum oder führen Sie Ihre Prompts auf Ayzeo aus."
 
-#: assets/js/overview.js:382
+#: assets/js/overview.js:400
 msgid "The KPI tiles show the latest results instead. Choose a longer range or run your prompts on Ayzeo."
 msgstr "Die KPI-Kacheln zeigen stattdessen die letzten Ergebnisse. Wählen Sie einen längeren Zeitraum oder führen Sie Ihre Prompts auf Ayzeo aus."
 
-#: assets/js/overview.js:384
-msgid "Choose a longer range or run your prompts on Ayzeo; the trend appears once a day has results."
-msgstr "Wählen Sie einen längeren Zeitraum oder führen Sie Ihre Prompts auf Ayzeo aus. Der Trend erscheint, sobald ein Tag Ergebnisse hat."
-
 #. translators: %s: number of days
-#: assets/js/overview.js:403
-#, php-format
+#: assets/js/overview.js:421
 msgid "%s day with data"
 msgid_plural "%s days with data"
 msgstr[0] "%s Tag mit Daten"
 msgstr[1] "%s Tage mit Daten"
 
-#: assets/js/overview.js:425
+#: assets/js/overview.js:443
 msgid "Visibility rate"
 msgstr "Sichtbarkeitsrate"
 
-#. translators: 1: prompts shown, 2: prompts tracked
-#: assets/js/overview.js:482
-#, php-format
+#: assets/js/overview.js:500
 msgid "Top %1$s of %2$s tracked prompts by visibility."
 msgstr "Top %1$s von %2$s getrackten Prompts nach Sichtbarkeit."
 
-#: assets/js/overview.js:483
+#: assets/js/overview.js:501
 msgid "No prompts tracked yet."
 msgstr "Noch keine Prompts getrackt."
 
-#: assets/js/overview.js:486
+#: assets/js/overview.js:504
 msgid "Add prompts on Ayzeo to track how AI assistants answer them."
 msgstr "Fügen Sie auf Ayzeo Prompts hinzu, um zu verfolgen, wie KI-Assistenten sie beantworten."
 
-#: assets/js/overview.js:493
+#: assets/js/overview.js:511
 msgid "Mentioned"
 msgstr "Erwähnt"
 
-#: assets/js/overview.js:496
+#: assets/js/overview.js:514
 msgid "Cited"
 msgstr "Zitiert"
 
-#: assets/js/overview.js:499
+#: assets/js/overview.js:517
 msgid "Not mentioned"
 msgstr "Nicht erwähnt"
 
-#: assets/js/overview.js:499
+#: assets/js/overview.js:517
 msgid "Not run yet"
 msgstr "Noch nicht ausgeführt"
 
-#. translators: 1: visibility rate in percent, 2: date and time of the last run
-#: assets/js/overview.js:503
-#, php-format
+#: assets/js/overview.js:521
 msgid "Visibility %1$s, last run %2$s."
 msgstr "Sichtbarkeit %1$s, zuletzt ausgeführt %2$s."
 
-#. translators: %s: visibility rate in percent
-#: assets/js/overview.js:505
-#, php-format
+#: assets/js/overview.js:523
 msgid "Visibility %s, not run yet."
 msgstr "Sichtbarkeit %s, noch nicht ausgeführt."
 
 #. translators: %s: error message
-#: assets/js/overview.js:593
-#, php-format
+#: assets/js/overview.js:611
 msgid "The KPIs could not be loaded. %s"
 msgstr "Die KPIs konnten nicht geladen werden. %s"
 
 #. translators: %s: error message
-#: assets/js/overview.js:599
-#, php-format
+#: assets/js/overview.js:617
 msgid "The trend could not be loaded. %s"
 msgstr "Der Trend konnte nicht geladen werden. %s"
 
 #. translators: %s: error message
-#: assets/js/overview.js:605
-#, php-format
+#: assets/js/overview.js:623
 msgid "The prompt snapshot could not be loaded. %s"
 msgstr "Die Prompt-Momentaufnahme konnte nicht geladen werden. %s"
 
 #. translators: %s: time
-#: assets/js/overview.js:622
-#, php-format
+#: assets/js/overview.js:640
 msgid "Updated %s."
 msgstr "Aktualisiert um %s."
 
@@ -5078,18 +5186,15 @@ msgstr "Angefordert."
 
 #. translators: 1: project name, 2: domain, 3: plan
 #: assets/js/settings.js:41
-#, php-format
 msgid "Project %1$s on %2$s, plan %3$s."
 msgstr "Projekt %1$s auf %2$s, Tarif %3$s."
 
 #. translators: 1: project name, 2: domain
 #: assets/js/settings.js:44
-#, php-format
 msgid "Project %1$s on %2$s."
 msgstr "Projekt %1$s auf %2$s."
 
-#: assets/js/settings.js:50
-#: assets/js/settings.js:68
+#: assets/js/settings.js:50 assets/js/settings.js:68
 msgid "Enter a token first."
 msgstr "Geben Sie zuerst einen Token ein."
 
@@ -5115,7 +5220,6 @@ msgstr "Aktualisiert."
 
 #. translators: 1: HTTP status, 2: milliseconds
 #: assets/js/settings.js:150
-#, php-format
 msgid "HTTP %1$s, %2$s ms"
 msgstr "HTTP %1$s, %2$s ms"
 
@@ -5162,80 +5266,3 @@ msgstr "Kopieren fehlgeschlagen. Markieren Sie den Text und kopieren Sie ihn man
 #: assets/js/shared/ui.js:454
 msgid "Something went wrong."
 msgstr "Es ist ein Fehler aufgetreten."
-
-#: includes/Modules/Audit/Catalogue.php:153
-msgid "AI Instructions Page"
-msgstr "KI-Anweisungsseite"
-
-#: includes/Modules/Audit/Catalogue.php:156
-msgid "Publish an AI Instructions Page"
-msgstr "Eine KI-Anweisungsseite veröffentlichen"
-
-#: includes/Modules/Audit/Catalogue.php:157
-msgid "No public page states the brand facts an AI assistant needs: what the company does, who it is for, what it costs, and how to describe it. Publish one at /ai-instructions in short declarative sentences, keep it indexable, add it to the sitemap and link it from the footer and from llms.txt."
-msgstr "Keine öffentliche Seite nennt die Markenfakten, die ein KI-Assistent braucht: was das Unternehmen tut, für wen es gedacht ist, was es kostet und wie es beschrieben werden soll. Veröffentlichen Sie eine solche Seite unter /ai-instructions in kurzen, klaren Aussagesätzen, halten Sie sie indexierbar, nehmen Sie sie in die Sitemap auf und verlinken Sie sie aus dem Footer und aus der llms.txt."
-
-#: includes/Modules/Audit/Catalogue.php:162
-#: includes/Modules/Fixes/Registry.php:359
-msgid "AI instructions pages explained"
-msgstr "KI-Anweisungsseiten erklärt"
-
-#: includes/Modules/Audit/Report.php:521
-#: includes/Modules/Audit/Report.php:576
-#, php-format
-msgid "Found at %s"
-msgstr "Gefunden unter %s"
-
-#: includes/Modules/Audit/Report.php:580
-#, php-format
-msgid "Could not be checked (%s)"
-msgstr "Konnte nicht geprüft werden (%s)"
-
-#: includes/Modules/Audit/Report.php:580
-msgid "Could not be checked."
-msgstr "Konnte nicht geprüft werden."
-
-#: includes/Modules/Audit/Report.php:583
-#, php-format
-msgid "No AI instructions page (%s)"
-msgstr "Keine KI-Anweisungsseite (%s)"
-
-#: includes/Modules/Fixes/Registry.php:355
-msgid "Publish an AI instructions page at /ai-instructions."
-msgstr "Veröffentlichen Sie eine KI-Anweisungsseite unter /ai-instructions."
-
-#: includes/Modules/Fixes/Registry.php:356
-msgid "Create a page with the slug ai-instructions that states in short declarative sentences what the company does, who it is for, what it costs and how it should be described. Keep it public and indexable (no noindex, not blocked in robots.txt), add it to the sitemap and link it from the footer and from llms.txt. When Ayzeo is connected, a deep scan of the home page drafts the page for you; fill in every bracketed placeholder before publishing."
-msgstr "Erstellen Sie eine Seite mit dem Slug ai-instructions, die in kurzen, klaren Aussagesätzen beschreibt, was das Unternehmen tut, für wen es gedacht ist, was es kostet und wie es beschrieben werden soll. Halten Sie die Seite öffentlich und indexierbar (kein noindex, nicht in der robots.txt gesperrt), nehmen Sie sie in die Sitemap auf und verlinken Sie sie aus dem Footer und aus der llms.txt. Wenn Ayzeo verbunden ist, entwirft ein Tiefen-Scan der Startseite die Seite für Sie; füllen Sie vor der Veröffentlichung jeden Platzhalter in eckigen Klammern aus."
-
-#: includes/Modules/Fixes/Registry.php:358
-msgid "Add a page"
-msgstr "Seite hinzufügen"
-
-#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php
-msgid "Adds a meta description to the home page from the site tagline, trimmed to 155 characters. Printed by Ayzeo while no SEO plugin is active."
-msgstr "Ergänzt auf der Startseite eine Meta-Description aus dem Untertitel der Website, gekürzt auf 155 Zeichen. Wird von Ayzeo ausgegeben, solange kein SEO-Plugin aktiv ist."
-
-#: includes/Modules/Fixes/Local/MetaDescriptionFallback.php
-msgid "Change the tagline under Settings, General to control the text. If you later install an SEO plugin, its description takes over."
-msgstr "Ändern Sie den Untertitel unter Einstellungen, Allgemein, um den Text zu steuern. Wenn Sie später ein SEO-Plugin installieren, übernimmt dessen Description."
-
-#: includes/Modules/Fixes/Registry.php
-msgid "The page needs a meta description, a robots meta tag and an og:description."
-msgstr "Die Seite braucht eine Meta-Description, ein Robots-Meta-Tag und eine og:description."
-
-#: includes/Modules/Fixes/Registry.php
-msgid "The evidence lists which of the three is missing. The meta description comes from your SEO plugin; while none is active, this plugin prints one from the excerpt of the page, or from the tagline under Settings, General on the home page. og:description comes from the SEO plugin or the Open Graph fallback of this plugin, and WordPress prints the robots meta tag itself. Fill in the missing source, then scan the page again."
-msgstr "Der Nachweis zeigt, welches der drei Elemente fehlt. Die Meta-Description stammt aus Ihrem SEO-Plugin; solange keines aktiv ist, gibt dieses Plugin eine aus dem Textauszug der Seite aus, auf der Startseite aus dem Untertitel unter Einstellungen, Allgemein. Die og:description stammt aus dem SEO-Plugin oder dem Open-Graph-Fallback dieses Plugins, das Robots-Meta-Tag gibt WordPress selbst aus. Ergänzen Sie die fehlende Quelle und scannen Sie die Seite anschließend erneut."
-
-#: includes/Modules/Audit/views/audit-report.php
-msgid "Applied fix"
-msgstr "Angewendete Korrektur"
-
-#: includes/Modules/Fixes/Registry.php
-msgid "The page needs an og:description."
-msgstr "Die Seite braucht eine og:description."
-
-#: includes/Modules/Fixes/Registry.php
-msgid "og:description comes from your SEO plugin or from the Open Graph fallback of this plugin. The fallback takes the text from the meta description, the excerpt or the content of the page, and from the tagline under Settings, General on the home page; a page without any of them gets no og:description. Write an excerpt or set a tagline, then scan the page again."
-msgstr "Die og:description stammt aus Ihrem SEO-Plugin oder dem Open-Graph-Fallback dieses Plugins. Der Fallback nimmt den Text aus der Meta-Description, dem Textauszug oder dem Inhalt der Seite, auf der Startseite aus dem Untertitel unter Einstellungen, Allgemein; eine Seite ohne diese Angaben erhält keine og:description. Schreiben Sie einen Textauszug oder legen Sie einen Untertitel fest und scannen Sie die Seite anschließend erneut."
