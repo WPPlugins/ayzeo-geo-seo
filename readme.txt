@@ -4,7 +4,7 @@ Tags: geo, llms-txt, ai-crawlers, indexnow, ai-visibility
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -121,17 +121,12 @@ Used only after you switch IndexNow on. The plugin sends the URLs you publish, u
 
 == Changelog ==
 
-= 1.3.0 =
-* New: "Generate from this site" builds llms.txt from your own pages and posts, without an account and without an AI service. You review the draft and save it.
-* New: "Keep llms.txt up to date" rebuilds the file after you publish, change or remove content. A file you edited by hand is never overwritten.
-* New: llms-full.txt, the full text of the listed pages in one file, built in the background from what a visitor sees.
-* New: AI instructions page. A short form creates a page draft at /ai-instructions that you publish in WordPress.
-* New: "Draft with Ayzeo" writes a first draft of that page. A free Ayzeo account is enough.
-* Changed: a site connected with a free Ayzeo account shows which features need a plan.
+= 1.3.1 =
+* Fixed: "Get the Ayzeo draft" no longer shows an error when the llms.txt of your site is already valid. It now says that Ayzeo suggests no changes, and nothing is replaced.
 
 Older versions: see changelog.txt in the plugin folder.
 
 == Upgrade Notice ==
 
-= 1.3.0 =
-Generates llms.txt and llms-full.txt from your site and adds the AI instructions page, with no account needed for either.
+= 1.3.1 =
+Fixes the message of "Get the Ayzeo draft" for a valid llms.txt. Version 1.3 generates llms.txt and llms-full.txt from your site and adds the AI instructions page.

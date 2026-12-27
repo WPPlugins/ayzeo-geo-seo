@@ -3,9 +3,9 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ayzeo GEO 1.3.0\n"
+"Project-Id-Version: Ayzeo GEO 1.3.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ayzeo-wordpress-plugin\n"
-"POT-Creation-Date: 2026-12-27T13:23:36+00:00\n"
+"POT-Creation-Date: 2026-12-27T15:53:34+00:00\n"
 "PO-Revision-Date: 2026-10-31 12:00+0000\n"
 "Last-Translator: Ayzeo <support@ayzeo.com>\n"
 "Language-Team: Deutsch <de@li.org>\n"
@@ -1158,7 +1158,7 @@ msgid "Page draft updated."
 msgstr "Seitenentwurf aktualisiert."
 
 #: includes/Modules/AiInstructions/AiInstructionsModule.php:203
-#: includes/Modules/Llms/LlmsModule.php:1033
+#: includes/Modules/Llms/LlmsModule.php:1055
 msgid "This ran a moment ago. Wait 15 seconds before running it again."
 msgstr "Das wurde gerade erst ausgeführt. Warten Sie 15 Sekunden, bevor Sie es erneut starten."
 
@@ -4801,16 +4801,20 @@ msgstr "Eine Zusammenfassung Ihrer Website als reiner Text für KI-Assistenten, 
 msgid "llms.txt saved."
 msgstr "llms.txt gespeichert."
 
-#: includes/Modules/Llms/LlmsModule.php:556
+#: includes/Modules/Llms/LlmsModule.php:560
+msgid "Ayzeo checked the llms.txt of your site and suggests no changes: the file is valid. Nothing was replaced. To build a new draft from your pages, use \"Generate from this site\"."
+msgstr "Ayzeo hat die llms.txt Ihrer Website geprüft und schlägt keine Änderung vor: Die Datei ist gültig. Es wurde nichts ersetzt. Einen neuen Entwurf aus Ihren Seiten erstellen Sie mit \"Aus dieser Website erzeugen\"."
+
+#: includes/Modules/Llms/LlmsModule.php:565
 msgid "The scan finished but did not return llms.txt content. Try again later."
 msgstr "Der Scan ist beendet, hat aber keinen llms.txt-Inhalt zurückgegeben. Versuchen Sie es später erneut."
 
-#: includes/Modules/Llms/LlmsModule.php:563
+#: includes/Modules/Llms/LlmsModule.php:572
 msgid "llms.txt generated from the latest scan and saved."
 msgstr "llms.txt aus dem letzten Scan erzeugt und gespeichert."
 
 #. translators: %s: number of links
-#: includes/Modules/Llms/LlmsModule.php:587
+#: includes/Modules/Llms/LlmsModule.php:609
 #, php-format
 msgid "Draft with %s link is ready. Check it, then press Save to publish it."
 msgid_plural "Draft with %s links is ready. Check the list, then press Save to publish it."
@@ -4818,114 +4822,114 @@ msgstr[0] "Der Entwurf mit %s Link ist fertig. Prüfen Sie ihn und klicken Sie d
 msgstr[1] "Der Entwurf mit %s Links ist fertig. Prüfen Sie die Liste und klicken Sie dann auf Speichern, um sie zu veröffentlichen."
 
 #. translators: %s: number of pages
-#: includes/Modules/Llms/LlmsModule.php:593
+#: includes/Modules/Llms/LlmsModule.php:615
 #, php-format
 msgid "%s page was left out, because it is not public, is set to noindex or redirects."
 msgid_plural "%s pages were left out, because they are not public, are set to noindex or redirect."
 msgstr[0] "%s Seite wurde weggelassen, weil sie nicht öffentlich ist, auf noindex steht oder weiterleitet."
 msgstr[1] "%s Seiten wurden weggelassen, weil sie nicht öffentlich sind, auf noindex stehen oder weiterleiten."
 
-#: includes/Modules/Llms/LlmsModule.php:598
+#: includes/Modules/Llms/LlmsModule.php:620
 msgid "If these pages are public, a firewall is refusing your server's own requests."
 msgstr "Wenn diese Seiten öffentlich sind, lehnt eine Firewall die eigenen Anfragen Ihres Servers ab."
 
-#: includes/Modules/Llms/LlmsModule.php:616
+#: includes/Modules/Llms/LlmsModule.php:638
 msgid "Your server cannot reach its own home page, so it cannot check what visitors see. Ask your host to allow requests from the server to itself (loopback requests)."
 msgstr "Ihr Server erreicht die eigene Startseite nicht und kann daher nicht prüfen, was Besucher sehen. Bitten Sie Ihren Hoster, Anfragen des Servers an sich selbst zu erlauben (Loopback-Anfragen)."
 
-#: includes/Modules/Llms/LlmsModule.php:619
+#: includes/Modules/Llms/LlmsModule.php:641
 msgid "Your server is busy, limits requests or answers with an error right now. Wait a few minutes and try again."
 msgstr "Ihr Server ist gerade ausgelastet, begrenzt Anfragen oder antwortet mit einem Fehler. Warten Sie einige Minuten und versuchen Sie es erneut."
 
 #. translators: %s: address
-#: includes/Modules/Llms/LlmsModule.php:623
+#: includes/Modules/Llms/LlmsModule.php:645
 #, php-format
 msgid "Your home page redirects to %s, which is not the address of this site. Correct the address under Settings, General, then try again."
 msgstr "Ihre Startseite leitet auf %s um. Das ist nicht die Adresse dieser Website. Korrigieren Sie die Adresse unter Einstellungen, Allgemein und versuchen Sie es dann erneut."
 
-#: includes/Modules/Llms/LlmsModule.php:626
+#: includes/Modules/Llms/LlmsModule.php:648
 msgid "Your home page is set to noindex, so there is nothing to list."
 msgstr "Ihre Startseite steht auf noindex, daher gibt es nichts aufzulisten."
 
-#: includes/Modules/Llms/LlmsModule.php:629
+#: includes/Modules/Llms/LlmsModule.php:651
 msgid "All pages answered with the same text. A coming soon page, a maintenance mode or a firewall can be the reason."
 msgstr "Alle Seiten haben mit demselben Text geantwortet. Der Grund kann eine „Coming Soon“-Seite, ein Wartungsmodus oder eine Firewall sein."
 
-#: includes/Modules/Llms/LlmsModule.php:631
+#: includes/Modules/Llms/LlmsModule.php:653
 msgid "Your site does not answer public visitors, so there is nothing to list."
 msgstr "Ihre Website antwortet öffentlichen Besuchern nicht, daher gibt es nichts aufzulisten."
 
-#: includes/Modules/Llms/LlmsModule.php:650
+#: includes/Modules/Llms/LlmsModule.php:672
 msgid "Unknown setting."
 msgstr "Unbekannte Einstellung."
 
-#: includes/Modules/Llms/LlmsModule.php:665
-#: includes/Modules/Llms/LlmsModule.php:979
+#: includes/Modules/Llms/LlmsModule.php:687
+#: includes/Modules/Llms/LlmsModule.php:1001
 msgid "Automatic updates are off."
 msgstr "Die automatische Aktualisierung ist aus."
 
-#: includes/Modules/Llms/LlmsModule.php:669
+#: includes/Modules/Llms/LlmsModule.php:691
 msgid "Automatic updates resumed. The file is replaced in the background, at most five minutes after the last build. On a site with few visitors it can take longer."
 msgstr "Automatische Aktualisierung fortgesetzt. Die Datei wird im Hintergrund ersetzt, spätestens fünf Minuten nach der letzten Erstellung. Auf einer Website mit wenigen Besuchern kann es länger dauern."
 
-#: includes/Modules/Llms/LlmsModule.php:681
+#: includes/Modules/Llms/LlmsModule.php:703
 msgid "Publish llms-full.txt first."
 msgstr "Veröffentlichen Sie zuerst die llms-full.txt."
 
-#: includes/Modules/Llms/LlmsModule.php:684
+#: includes/Modules/Llms/LlmsModule.php:706
 msgid "llms-full.txt is being rebuilt in the background."
 msgstr "Die llms-full.txt wird im Hintergrund neu erstellt."
 
-#: includes/Modules/Llms/LlmsModule.php:706
+#: includes/Modules/Llms/LlmsModule.php:728
 msgid "The check of your home page found a problem. The note below the switch says which."
 msgstr "Die Prüfung Ihrer Startseite hat ein Problem gefunden. Der Hinweis unter dem Schalter sagt, welches."
 
-#: includes/Modules/Llms/LlmsModule.php:737
+#: includes/Modules/Llms/LlmsModule.php:759
 msgid "llms-full.txt was taken offline, because its pages could not be checked for three days in a row. It comes back with the next check that works."
 msgstr "Die llms-full.txt wurde offline genommen, weil ihre Seiten drei Tage in Folge nicht geprüft werden konnten. Sie kommt mit der nächsten erfolgreichen Prüfung zurück."
 
 #. translators: %s: date and time
-#: includes/Modules/Llms/LlmsModule.php:740
+#: includes/Modules/Llms/LlmsModule.php:762
 #, php-format
 msgid "llms-full.txt is offline, because its pages were last checked on %s, more than three days ago. It comes back with the next check that works."
 msgstr "Die llms-full.txt ist offline, weil ihre Seiten zuletzt am %s geprüft wurden, also vor mehr als drei Tagen. Sie erscheint wieder nach der nächsten erfolgreichen Prüfung."
 
-#: includes/Modules/Llms/LlmsModule.php:744
+#: includes/Modules/Llms/LlmsModule.php:766
 msgid "Automatic updates are off. The file changes only when you save it."
 msgstr "Die automatische Aktualisierung ist aus. Die Datei ändert sich nur, wenn Sie sie speichern."
 
-#: includes/Modules/Llms/LlmsModule.php:746
+#: includes/Modules/Llms/LlmsModule.php:768
 msgid "The file is not changed while search engine visibility is discouraged under Settings, Reading."
 msgstr "Die Datei wird nicht geändert, solange die Sichtbarkeit für Suchmaschinen unter Einstellungen, Lesen eingeschränkt ist."
 
-#: includes/Modules/Llms/LlmsModule.php:748
+#: includes/Modules/Llms/LlmsModule.php:770
 msgid "Paused. The current file is not changed automatically."
 msgstr "Pausiert. Die aktuelle Datei wird nicht automatisch geändert."
 
-#: includes/Modules/Llms/LlmsModule.php:752
+#: includes/Modules/Llms/LlmsModule.php:774
 msgid "A rebuild is scheduled. It runs in the background once your changes have settled, at most once every five minutes. On a site with few visitors it can take longer."
 msgstr "Eine Neuerstellung ist geplant. Sie läuft im Hintergrund, sobald Ihre Änderungen abgeschlossen sind, höchstens einmal alle fünf Minuten. Auf einer Website mit wenigen Besuchern kann es länger dauern."
 
-#: includes/Modules/Llms/LlmsModule.php:754
+#: includes/Modules/Llms/LlmsModule.php:776
 msgid "The file is rebuilt after the next change to a listed page."
 msgstr "Die Datei wird nach der nächsten Änderung an einer aufgeführten Seite neu erstellt."
 
 #. translators: %s: date and time
-#: includes/Modules/Llms/LlmsModule.php:757
+#: includes/Modules/Llms/LlmsModule.php:779
 #, php-format
 msgid "Last generated on %s."
 msgstr "Zuletzt erzeugt am %s."
 
-#: includes/Modules/Llms/LlmsModule.php:761
+#: includes/Modules/Llms/LlmsModule.php:783
 msgid "Not published. The address answers with a 404 page."
 msgstr "Nicht veröffentlicht. Die Adresse antwortet mit einer 404-Seite."
 
-#: includes/Modules/Llms/LlmsModule.php:763
+#: includes/Modules/Llms/LlmsModule.php:785
 msgid "The file is offline while search engine visibility is discouraged under Settings, Reading."
 msgstr "Die Datei ist offline, solange die Sichtbarkeit für Suchmaschinen unter Einstellungen, Lesen eingeschränkt ist."
 
 #. translators: 1: number of pages, 2: file size, 3: date and time
-#: includes/Modules/Llms/LlmsModule.php:768
+#: includes/Modules/Llms/LlmsModule.php:790
 #, php-format
 msgid "%1$s page, %2$s, built on %3$s."
 msgid_plural "%1$s pages, %2$s, built on %3$s."
@@ -4933,136 +4937,136 @@ msgstr[0] "%1$s Seite, %2$s, erstellt am %3$s."
 msgstr[1] "%1$s Seiten, %2$s, erstellt am %3$s."
 
 #. translators: %s: number of pages
-#: includes/Modules/Llms/LlmsModule.php:775
+#: includes/Modules/Llms/LlmsModule.php:797
 #, php-format
 msgid "%s page has little or no readable text."
 msgid_plural "%s pages have little or no readable text."
 msgstr[0] "%s Seite hat wenig oder keinen lesbaren Text."
 msgstr[1] "%s Seiten haben wenig oder keinen lesbaren Text."
 
-#: includes/Modules/Llms/LlmsModule.php:780
+#: includes/Modules/Llms/LlmsModule.php:802
 msgid "A new version is being built. The current file stays online until it is ready."
 msgstr "Eine neue Version wird erstellt. Die aktuelle Datei bleibt online, bis sie fertig ist."
 
-#: includes/Modules/Llms/LlmsModule.php:785
+#: includes/Modules/Llms/LlmsModule.php:807
 msgid "The file is being built in the background. The address answers with a 404 page until it is ready."
 msgstr "Die Datei wird im Hintergrund erstellt. Bis sie fertig ist, antwortet die Adresse mit einer 404-Seite."
 
-#: includes/Modules/Llms/LlmsModule.php:787
+#: includes/Modules/Llms/LlmsModule.php:809
 msgid "There is no file at the moment. Press \"Rebuild now\" to build it."
 msgstr "Zurzeit gibt es keine Datei. Klicken Sie auf \"Jetzt neu erstellen\", um sie zu erzeugen."
 
 #. translators: %s: date and time
-#: includes/Modules/Llms/LlmsModule.php:823
+#: includes/Modules/Llms/LlmsModule.php:845
 #, php-format
 msgid "The background task was due on %s and has not started. Usually the scheduled tasks of the site (WP-Cron) are not running. Ask your host, or set up a system cron job that calls wp-cron.php."
 msgstr "Die Hintergrundaufgabe war am %s fällig und hat nicht begonnen. Meist laufen dann die geplanten Aufgaben der Website (WP-Cron) nicht. Fragen Sie Ihren Hoster oder richten Sie einen System-Cronjob ein, der wp-cron.php aufruft."
 
 #. translators: 1: date and time, 2: address of a page, or several
-#: includes/Modules/Llms/LlmsModule.php:838
+#: includes/Modules/Llms/LlmsModule.php:860
 #, php-format
 msgid "Left out at the check on %1$s, because the page gave no answer or the check broke off there: %2$s. A later check asks again. If a page stays on this list, repair it or exclude it with the filter ayzeo_llms_exclude_post."
 msgstr "Bei der Prüfung am %1$s ausgelassen, weil die Seite nicht geantwortet hat oder die Prüfung dort abgebrochen ist: %2$s. Eine spätere Prüfung fragt erneut an. Wenn eine Seite auf dieser Liste bleibt, reparieren Sie sie oder schließen Sie sie mit dem Filter ayzeo_llms_exclude_post aus."
 
-#: includes/Modules/Llms/LlmsModule.php:856
+#: includes/Modules/Llms/LlmsModule.php:878
 msgid "No page passed the check, so llms.txt was not changed."
 msgstr "Keine Seite hat die Prüfung bestanden, daher wurde die llms.txt nicht geändert."
 
 #. translators: 1: date and time, 2: address of a page
-#: includes/Modules/Llms/LlmsModule.php:862
+#: includes/Modules/Llms/LlmsModule.php:884
 #, php-format
 msgid "Your server gave no answer on %1$s for the page %2$s (timeout, error or request limit). The files stay as they are for now, and the plugin tries again. If only this page gives no answer, it is left out after a few attempts."
 msgstr "Ihr Server hat am %1$s für die Seite %2$s keine Antwort gegeben (Zeitüberschreitung, Fehler oder Anfragelimit). Die Dateien bleiben vorerst unverändert, und das Plugin versucht es erneut. Wenn nur diese Seite nicht antwortet, wird sie nach einigen Versuchen ausgelassen."
 
 #. translators: %s: date and time
-#: includes/Modules/Llms/LlmsModule.php:866
+#: includes/Modules/Llms/LlmsModule.php:888
 #, php-format
 msgid "Your server was busy, limited requests or answered with an error on %s, so nothing was changed. The plugin tries again later. If this stays, ask your host whether requests from the server to itself are limited."
 msgstr "Ihr Server war am %s ausgelastet, begrenzte Anfragen oder antwortete mit einem Fehler, daher wurde nichts geändert. Das Plugin versucht es später erneut. Wenn das so bleibt, fragen Sie Ihren Hoster, ob Anfragen des Servers an sich selbst begrenzt sind."
 
 #. translators: %s: date and time
-#: includes/Modules/Llms/LlmsModule.php:869
+#: includes/Modules/Llms/LlmsModule.php:891
 #, php-format
 msgid "Your server got no answer from its own home page on %s, so nothing was changed. Ask your host to allow requests from the server to itself (loopback requests)."
 msgstr "Ihr Server bekam am %s keine Antwort von der eigenen Startseite, daher wurde nichts geändert. Bitten Sie Ihren Hoster, Anfragen des Servers an sich selbst zu erlauben (Loopback-Anfragen)."
 
 #. translators: %s: date and time
-#: includes/Modules/Llms/LlmsModule.php:872
+#: includes/Modules/Llms/LlmsModule.php:894
 #, php-format
 msgid "Your site refused the check on %s: no page answered your server the way it answers a visitor. A firewall, a login wall or a maintenance mode can be the reason. llms.txt was not changed, and llms-full.txt stays offline until a check works."
 msgstr "Ihre Website hat die Prüfung am %s abgelehnt: Keine Seite antwortete Ihrem Server so, wie sie einem Besucher antwortet. Eine Firewall, eine Anmeldesperre oder ein Wartungsmodus kann der Grund sein. Die llms.txt wurde nicht geändert, und die llms-full.txt bleibt offline, bis eine Prüfung gelingt."
 
 #. translators: %s: date and time
-#: includes/Modules/Llms/LlmsModule.php:875
+#: includes/Modules/Llms/LlmsModule.php:897
 #, php-format
 msgid "All pages answered the check on %s with the same text. A coming soon page, a maintenance mode or a firewall can be the reason. llms.txt was not changed, and llms-full.txt stays offline until a check works."
 msgstr "Alle Seiten haben bei der Prüfung am %s mit demselben Text geantwortet. Der Grund kann eine „Coming Soon“-Seite, ein Wartungsmodus oder eine Firewall sein. Die llms.txt wurde nicht geändert, und die llms-full.txt bleibt offline, bis eine Prüfung gelingt."
 
 #. translators: %s: date and time
-#: includes/Modules/Llms/LlmsModule.php:878
+#: includes/Modules/Llms/LlmsModule.php:900
 #, php-format
 msgid "Your site began to refuse the check after some pages on %s, most likely because of a firewall. llms.txt was not changed, and llms-full.txt holds only the pages that answered."
 msgstr "Ihre Website hat die Prüfung am %s nach einigen Seiten abgelehnt, höchstwahrscheinlich wegen einer Firewall. Die llms.txt wurde nicht geändert, und die llms-full.txt enthält nur die Seiten, die geantwortet haben."
 
 #. translators: %s: date and time
-#: includes/Modules/Llms/LlmsModule.php:881
+#: includes/Modules/Llms/LlmsModule.php:903
 #, php-format
 msgid "There was no page to list on %s, so nothing was written. Pages set to noindex and pages for members are left out."
 msgstr "Am %s gab es keine Seite zum Auflisten, daher wurde nichts geschrieben. Seiten auf noindex und Seiten für Mitglieder werden ausgelassen."
 
 #. translators: 1: date and time, 2: address
-#: includes/Modules/Llms/LlmsModule.php:884
+#: includes/Modules/Llms/LlmsModule.php:906
 #, php-format
 msgid "On %1$s your home page redirected to %2$s, so it is left out. If that is the address of your site, enter it under Settings, General."
 msgstr "Am %1$s leitete Ihre Startseite auf %2$s um und ist daher nicht enthalten. Wenn das die Adresse Ihrer Website ist, tragen Sie sie unter Einstellungen, Allgemein ein."
 
 #. translators: %s: date and time
-#: includes/Modules/Llms/LlmsModule.php:887
+#: includes/Modules/Llms/LlmsModule.php:909
 #, php-format
 msgid "The last build did not finish (%s), so the file was not changed. The next change to a page or the daily check starts a new one."
 msgstr "Die letzte Erstellung wurde nicht fertig (%s), daher wurde die Datei nicht geändert. Die nächste Änderung an einer Seite oder die tägliche Prüfung startet eine neue."
 
 #. translators: %s: date and time
-#: includes/Modules/Llms/LlmsModule.php:890
+#: includes/Modules/Llms/LlmsModule.php:912
 #, php-format
 msgid "Your home page was set to noindex on %s, so it is left out."
 msgstr "Ihre Startseite stand am %s auf noindex und ist daher nicht enthalten."
 
 #. translators: %s: date and time
-#: includes/Modules/Llms/LlmsModule.php:893
+#: includes/Modules/Llms/LlmsModule.php:915
 #, php-format
 msgid "Your home page did not answer public visitors on %s. Only pages that did are included."
 msgstr "Ihre Startseite antwortete öffentlichen Besuchern am %s nicht. Enthalten sind nur Seiten, die geantwortet haben."
 
-#: includes/Modules/Llms/LlmsModule.php:982
+#: includes/Modules/Llms/LlmsModule.php:1004
 msgid "Automatic updates are on. They start once search engine visibility is no longer discouraged under Settings, Reading."
 msgstr "Die automatische Aktualisierung ist eingeschaltet. Sie beginnt, sobald die Sichtbarkeit für Suchmaschinen unter Einstellungen, Lesen nicht mehr eingeschränkt ist."
 
-#: includes/Modules/Llms/LlmsModule.php:985
+#: includes/Modules/Llms/LlmsModule.php:1007
 msgid "Automatic updates are on, but paused: the current file was not generated from this site."
 msgstr "Die automatische Aktualisierung ist an, aber pausiert: Die aktuelle Datei wurde nicht aus dieser Website erzeugt."
 
-#: includes/Modules/Llms/LlmsModule.php:988
+#: includes/Modules/Llms/LlmsModule.php:1010
 msgid "Automatic updates are on. The first version is written in the background. On a site with few visitors it can take a while."
 msgstr "Die automatische Aktualisierung ist eingeschaltet. Die erste Version wird im Hintergrund geschrieben. Auf einer Website mit wenigen Besuchern kann das eine Weile dauern."
 
-#: includes/Modules/Llms/LlmsModule.php:1010
+#: includes/Modules/Llms/LlmsModule.php:1032
 msgid "llms-full.txt is switched on. It is built once search engine visibility is no longer discouraged under Settings, Reading."
 msgstr "llms-full.txt ist eingeschaltet. Die Datei wird erstellt, sobald die Sichtbarkeit für Suchmaschinen unter Einstellungen, Lesen nicht mehr eingeschränkt ist."
 
-#: includes/Modules/Llms/LlmsModule.php:1013
+#: includes/Modules/Llms/LlmsModule.php:1035
 msgid "llms-full.txt is being built in the background."
 msgstr "Die llms-full.txt wird im Hintergrund erstellt."
 
-#: includes/Modules/Llms/LlmsModule.php:1019
+#: includes/Modules/Llms/LlmsModule.php:1041
 msgid "llms-full.txt is no longer published. Your llms.txt still links it, remove that line."
 msgstr "Die llms-full.txt ist nicht mehr veröffentlicht. Ihre llms.txt verlinkt sie noch, entfernen Sie diese Zeile."
 
-#: includes/Modules/Llms/LlmsModule.php:1021
+#: includes/Modules/Llms/LlmsModule.php:1043
 msgid "llms-full.txt is no longer published."
 msgstr "Die llms-full.txt ist nicht mehr veröffentlicht."
 
-#: includes/Modules/Llms/LlmsModule.php:1045
+#: includes/Modules/Llms/LlmsModule.php:1067
 #: includes/Modules/Llms/views/llms-tab.php:30
 msgid "Search engine visibility is discouraged under Settings, Reading, so there are no pages to list."
 msgstr "Unter Einstellungen, Lesen ist die Sichtbarkeit für Suchmaschinen eingeschränkt, deshalb gibt es keine Seiten zum Auflisten."
@@ -5588,7 +5592,7 @@ msgstr "Den Seitentext ersetzen?"
 msgid "The new text differs from the text in the box. Your WordPress page does not change until you create or update the draft."
 msgstr "Der neue Text unterscheidet sich vom Text im Feld. Ihre WordPress-Seite ändert sich erst, wenn Sie den Entwurf erstellen oder aktualisieren."
 
-#: assets/js/ai-instructions.js:98 assets/js/llms.js:260
+#: assets/js/ai-instructions.js:98 assets/js/llms.js:268
 msgid "Replace the text"
 msgstr "Text ersetzen"
 
@@ -5901,43 +5905,43 @@ msgstr "Laden Sie die Seite neu, um den aktuellen Stand zu sehen."
 msgid "Scanning your home page. This takes 30 seconds to a few minutes."
 msgstr "Ihre Startseite wird gescannt. Das dauert 30 Sekunden bis einige Minuten."
 
-#: assets/js/llms.js:206
+#: assets/js/llms.js:214
 msgid "Generated."
 msgstr "Erzeugt."
 
-#: assets/js/llms.js:207
+#: assets/js/llms.js:215
 msgid "llms.txt generated."
 msgstr "llms.txt erzeugt."
 
-#: assets/js/llms.js:224 assets/js/llms.js:331
+#: assets/js/llms.js:232 assets/js/llms.js:339
 msgid "Replace the current llms.txt?"
 msgstr "Die aktuelle llms.txt ersetzen?"
 
-#: assets/js/llms.js:225
+#: assets/js/llms.js:233
 msgid "Generating runs a platform scan of your home page and replaces the editor content with the suggested file. It is saved immediately."
 msgstr "Beim Erzeugen läuft ein Plattform-Scan Ihrer Startseite, und der Inhalt im Editor wird durch die vorgeschlagene Datei ersetzt. Sie wird sofort gespeichert."
 
-#: assets/js/llms.js:226
+#: assets/js/llms.js:234
 msgid "Generate and replace"
 msgstr "Erzeugen und ersetzen"
 
-#: assets/js/llms.js:251
+#: assets/js/llms.js:259
 msgid "Checking your published pages. This can take about ten seconds."
 msgstr "Ihre veröffentlichten Seiten werden geprüft. Das kann etwa zehn Sekunden dauern."
 
-#: assets/js/llms.js:258
+#: assets/js/llms.js:266
 msgid "Replace the text in the editor?"
 msgstr "Den Text im Editor ersetzen?"
 
-#: assets/js/llms.js:259
+#: assets/js/llms.js:267
 msgid "The new draft differs from the text in the editor. Your published llms.txt does not change until you press Save."
 msgstr "Der neue Entwurf unterscheidet sich vom Text im Editor. Ihre veröffentlichte llms.txt ändert sich erst, wenn Sie auf Speichern klicken."
 
-#: assets/js/llms.js:332
+#: assets/js/llms.js:340
 msgid "The published file is replaced with a version generated from this site. Copy your text first if you want to keep it."
 msgstr "Die veröffentlichte Datei wird durch eine aus dieser Website erzeugte Version ersetzt. Kopieren Sie Ihren Text vorher, wenn Sie ihn behalten möchten."
 
-#: assets/js/llms.js:333
+#: assets/js/llms.js:341
 msgid "Resume and replace"
 msgstr "Fortsetzen und ersetzen"
 

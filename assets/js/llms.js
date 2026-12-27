@@ -199,6 +199,14 @@
 		lockSwitches( true );
 		setStatus( __( 'Scanning your home page. This takes 30 seconds to a few minutes.' ) );
 		api.post( 'ayzeo_run_llms_txt_analysis' ).then( function ( data ) {
+			if ( data.unchanged ) {
+				// The scan found a valid file and suggests nothing: the
+				// editor and the live file stay as they are.
+				applyStatus( data.status );
+				setStatus( data.message, 'success' );
+				ui.toast( data.message, 'success' );
+				return;
+			}
 			saved = data.llms_txt || '';
 			setText( saved );
 			show( 'ayzeo-llms-summary-hint', false );

@@ -3,7 +3,7 @@
 Tested up to: 7.2
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 
 WordPress plugin "Ayzeo GEO" (slug `ayzeo-geo-seo`). Analyze SEO and AI readiness, run AI visibility queries, and generate optimized content pages.
@@ -166,6 +166,9 @@ bash zip-plugin.sh               # build the distributable zip
 The plugin is organised in modules (`includes/Modules/*`) on top of a small foundation (`includes/Plugin.php`, `includes/Admin`, `includes/Api`). `CLAUDE.md` documents the module and screen contracts.
 
 ## Changelog
+
+### Version 1.3.1
+- "Get the Ayzeo draft" (`LlmsModule::ajax_generate()`): the platform suggests llms.txt content only for a missing or invalid file. A scan that finds a valid file now answers `unchanged` with a message instead of the error "did not return llms.txt content"; the editor and the live file stay as they are (`LlmsModule::scan_found_valid_file()`).
 
 ### Version 1.3.0
 - Module `Llms` rebuilt: "Generate from this site" (`Generator::draft()`), automatic updates of llms.txt with a hand-edit guard (`PostWatcher`, `Scheduler`, `Rebuild`, `State`) and `/llms-full.txt` (`FullBuilder`). No account and no AI service are involved.

@@ -553,6 +553,15 @@ final class LlmsModule extends Module {
 
 		$suggested = $response->get( 'analysis.results.suggested_llmstxt_content' );
 		if ( ! is_string( $suggested ) || '' === trim( $suggested ) ) {
+			if ( self::scan_found_valid_file( (array) $response->get( 'analysis.results', array() ) ) ) {
+				// The platform writes a draft only for a missing or invalid
+				// file, so this is an answer, not a failure: nothing changes.
+				return array(
+					'message'   => __( 'Ayzeo checked the llms.txt of your site and suggests no changes: the file is valid. Nothing was replaced. To build a new draft from your pages, use "Generate from this site".', 'ayzeo-geo-seo' ),
+					'unchanged' => true,
+					'status'    => $this->status(),
+				);
+			}
 			throw new AjaxError( esc_html__( 'The scan finished but did not return llms.txt content. Try again later.', 'ayzeo-geo-seo' ), 'invalid_response', 502 );
 		}
 
@@ -564,6 +573,19 @@ final class LlmsModule extends Module {
 			'llms_txt' => $suggested,
 			'status'   => $this->status(),
 		);
+	}
+
+	/**
+	 * Whether a scan without an llms.txt draft found a file that needs none.
+	 * The platform suggests content only when the file is missing or invalid.
+	 *
+	 * @param array $results Flat results of the platform scan.
+	 * @return bool
+	 */
+	public static function scan_found_valid_file( array $results ) {
+		return isset( $results['has_ai_llmstxt'], $results['is_llmstxt_valid'] )
+			&& true === $results['has_ai_llmstxt']
+			&& true === $results['is_llmstxt_valid'];
 	}
 
 	/* ---------- Local generation ---------- */
