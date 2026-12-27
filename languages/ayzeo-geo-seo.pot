@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-25T10:02:43+00:00\n"
-"Project-Id-Version: Ayzeo GEO 1.2.5\n"
+"POT-Creation-Date: 2026-12-27T13:23:36+00:00\n"
+"Project-Id-Version: Ayzeo GEO 1.3.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ayzeo-wordpress-plugin\n"
 "X-Generator: WP-CLI 3.0.1\n"
 
@@ -33,9 +33,9 @@ msgstr ""
 #: ayzeo-geo-seo.php:7
 #: includes/Admin/Menu.php:154
 #: includes/Admin/Menu.php:155
-#: includes/Admin/views/ayzeo-content.php:82
+#: includes/Admin/views/ayzeo-content.php:96
 #: includes/Modules/Audit/AuditModule.php:155
-#: includes/Modules/Audit/views/audit-report.php:125
+#: includes/Modules/Audit/views/audit-report.php:126
 #: includes/Modules/IndexNow/IndexNowModule.php:696
 msgid "Ayzeo"
 msgstr ""
@@ -47,8 +47,8 @@ msgstr ""
 
 #: includes/Admin/Ajax.php:103
 #: includes/Admin/Screens/Settings.php:211
-#: includes/Modules/Audit/AuditModule.php:518
-#: includes/Modules/Audit/AuditModule.php:993
+#: includes/Modules/Audit/AuditModule.php:522
+#: includes/Modules/Audit/AuditModule.php:1008
 #: includes/Modules/Fixes/FixesModule.php:371
 msgid "You are not allowed to do this."
 msgstr ""
@@ -67,7 +67,8 @@ msgid "You are not allowed to access this page."
 msgstr ""
 
 #: includes/Admin/Screens/Audit.php:37
-#: includes/Admin/views/ayzeo-settings.php:121
+#: includes/Admin/views/ayzeo-settings.php:124
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:79
 #: includes/Modules/Audit/views/audit-overview-card.php:22
 #: includes/Modules/Overview/views/dashboard-widget.php:30
 msgid "Site Audit"
@@ -87,17 +88,17 @@ msgid "Ask AI models about your market and turn the answers into optimised pages
 msgstr ""
 
 #: includes/Admin/Screens/Content.php:91
-#: includes/Modules/Analysis/views/technical-score-card.php:56
+#: includes/Modules/Analysis/views/technical-score-card.php:58
 #: assets/js/content.js:59
-#: assets/js/overview.js:260
+#: assets/js/overview.js:247
 msgid "Open on Ayzeo"
 msgstr ""
 
-#: includes/Admin/Screens/Content.php:114
+#: includes/Admin/Screens/Content.php:116
 msgid "Post"
 msgstr ""
 
-#: includes/Admin/Screens/Content.php:115
+#: includes/Admin/Screens/Content.php:117
 #: includes/Modules/Audit/views/audit-screen.php:160
 msgid "Page"
 msgstr ""
@@ -187,13 +188,13 @@ msgid "Settings saved."
 msgstr ""
 
 #. translators: 1: date and time, 2: API path
-#: includes/Admin/Screens/Settings.php:462
+#: includes/Admin/Screens/Settings.php:463
 #, php-format
 msgid "%1$s, %2$s, succeeded"
 msgstr ""
 
 #. translators: 1: date and time, 2: API path, 3: HTTP status
-#: includes/Admin/Screens/Settings.php:466
+#: includes/Admin/Screens/Settings.php:467
 #, php-format
 msgid "%1$s, %2$s, failed with HTTP %3$d."
 msgstr ""
@@ -210,139 +211,160 @@ msgstr ""
 msgid "AI visibility queries and content generation run on the Ayzeo platform. Connecting adds:"
 msgstr ""
 
+#: includes/Admin/views/ayzeo-content.php:37
+msgid "AI queries and content pages need a paid plan"
+msgstr ""
+
+#: includes/Admin/views/ayzeo-content.php:38
+msgid "Your free Ayzeo account includes the AI draft of your AI instructions page, under Indexing and Crawlers. AI visibility queries and content pages need a paid plan or the free trial. Already upgraded? Press \"Refresh info\" under Settings."
+msgstr ""
+
+#: includes/Admin/views/ayzeo-content.php:40
+#: includes/Admin/views/ayzeo-overview.php:29
+#: includes/Admin/views/partials/plan-note.php:17
+#: includes/Modules/Overview/views/dashboard-widget.php:77
+#: includes/Modules/Overview/views/geo-section.php:49
+#: assets/js/shared/ui.js:462
+msgid "See plans"
+msgstr ""
+
 #. translators: %s: limit summary such as "3 of 20 used today" or "Unlimited"
-#: includes/Admin/views/ayzeo-content.php:35
+#: includes/Admin/views/ayzeo-content.php:47
 #, php-format
 msgid "AI queries: %s."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:37
+#: includes/Admin/views/ayzeo-content.php:49
 msgid "Limited to 5 queries per day."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:43
+#: includes/Admin/views/ayzeo-content.php:56
 msgid "AI Visibility Query"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:46
+#: includes/Admin/views/ayzeo-content.php:59
 msgid "Ask a question the way your customers would and see how the AI answers, which sources it opens and whether your site is among them."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:49
+#: includes/Admin/views/ayzeo-content.php:62
 msgid "Your question"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:51
+#: includes/Admin/views/ayzeo-content.php:64
 msgid "Which tools help small shops get cited by AI assistants?"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:52
+#: includes/Admin/views/ayzeo-content.php:65
 msgid "Run query"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:55
+#: includes/Admin/views/ayzeo-content.php:68
 msgid "Asking the AI model. This can take up to a minute."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:59
+#: includes/Admin/views/ayzeo-content.php:73
 msgid "Recent queries"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:61
+#: includes/Admin/views/ayzeo-content.php:75
+msgid "No queries are stored on this site."
+msgstr ""
+
+#: includes/Admin/views/ayzeo-content.php:75
 msgid "No queries yet. Run your first one above."
 msgstr ""
 
 #. translators: %s: search term
-#: includes/Admin/views/ayzeo-content.php:74
+#: includes/Admin/views/ayzeo-content.php:88
 #, php-format
 msgid "Search term: %s"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:80
+#: includes/Admin/views/ayzeo-content.php:94
 msgid "View answer"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:93
+#: includes/Admin/views/ayzeo-content.php:108
 msgid "Generate AI content"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:94
+#: includes/Admin/views/ayzeo-content.php:109
 msgid "Limited to 3 pages per day."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:96
+#: includes/Admin/views/ayzeo-content.php:111
 msgid "Ayzeo researches the topic, writes a page optimised for search engines and AI models and adds meta tags and advice. You review it and publish it as a post or page."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:99
+#: includes/Admin/views/ayzeo-content.php:114
 msgid "Topic or keywords"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:101
+#: includes/Admin/views/ayzeo-content.php:116
 msgid "best WordPress plugins for AI visibility"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:102
+#: includes/Admin/views/ayzeo-content.php:117
 msgid "Generate"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:105
+#: includes/Admin/views/ayzeo-content.php:120
 msgid "Researching and writing. This takes one to three minutes, please keep this tab open."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:107
+#: includes/Admin/views/ayzeo-content.php:122
 msgid "Generated pages are drafts of Ayzeo. Check facts and tone before you publish."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:113
+#: includes/Admin/views/ayzeo-content.php:129
 msgid "Content pages"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:121
+#: includes/Admin/views/ayzeo-content.php:137
 msgid "No content pages yet"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:122
+#: includes/Admin/views/ayzeo-content.php:138
 msgid "Generate your first page above. It appears here with its markdown, SEO tags and advice."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:131
+#: includes/Admin/views/ayzeo-content.php:147
 msgid "Topic"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:132
+#: includes/Admin/views/ayzeo-content.php:148
 #: includes/Modules/IndexNow/views/indexnow-tab.php:194
 msgid "Created"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:133
-#: includes/Modules/Analysis/views/technical-score-card.php:86
+#: includes/Admin/views/ayzeo-content.php:149
+#: includes/Modules/Analysis/views/technical-score-card.php:101
 msgid "Actions"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:144
+#: includes/Admin/views/ayzeo-content.php:160
 msgid "View details"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:145
-#: includes/Admin/views/ayzeo-content.php:176
+#: includes/Admin/views/ayzeo-content.php:161
+#: includes/Admin/views/ayzeo-content.php:192
 msgid "Copy markdown"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:146
-#: includes/Admin/views/ayzeo-content.php:188
-#: includes/Admin/views/ayzeo-content.php:197
+#: includes/Admin/views/ayzeo-content.php:162
+#: includes/Admin/views/ayzeo-content.php:204
+#: includes/Admin/views/ayzeo-content.php:213
 msgid "Create post"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:161
+#: includes/Admin/views/ayzeo-content.php:177
 #: assets/js/content.js:171
 msgid "Content details"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:162
-#: includes/Admin/views/ayzeo-content.php:198
-#: includes/Admin/views/ayzeo-content.php:244
+#: includes/Admin/views/ayzeo-content.php:178
+#: includes/Admin/views/ayzeo-content.php:214
+#: includes/Admin/views/ayzeo-content.php:260
 #: includes/Modules/Analysis/views/analysis-drawer.php:26
 #: includes/Modules/Audit/views/audit-screen.php:328
 #: assets/js/audit.js:53
@@ -352,70 +374,73 @@ msgstr ""
 msgid "Close"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:166
+#: includes/Admin/views/ayzeo-content.php:182
 msgid "Advice"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:167
+#: includes/Admin/views/ayzeo-content.php:183
 msgid "Content"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:168
+#: includes/Admin/views/ayzeo-content.php:184
 msgid "SEO tags"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:182
+#: includes/Admin/views/ayzeo-content.php:198
 msgid "Copy SEO tags"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:187
+#: includes/Admin/views/ayzeo-content.php:203
 #: includes/Modules/Analysis/views/analysis-results.php:66
 msgid "View on Ayzeo"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:203
+#: includes/Admin/views/ayzeo-content.php:219
 #: includes/Modules/Fixes/Connected/ApplySuggestedMeta.php:218
 msgid "Title"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:207
+#: includes/Admin/views/ayzeo-content.php:223
 msgid "Type"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:215
+#: includes/Admin/views/ayzeo-content.php:231
 #: includes/Modules/IndexNow/views/indexnow-tab.php:128
 #: includes/Modules/IndexNow/views/indexnow-tab.php:151
 msgid "Status"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:217
+#: includes/Admin/views/ayzeo-content.php:233
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:20
 msgid "Draft"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:218
+#: includes/Admin/views/ayzeo-content.php:234
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:22
 msgid "Published"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:222
+#: includes/Admin/views/ayzeo-content.php:238
 msgid "Store the generated SEO meta tags with the post"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:227
+#: includes/Admin/views/ayzeo-content.php:243
 msgid "Create"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:228
+#: includes/Admin/views/ayzeo-content.php:244
 #: includes/Modules/Audit/views/audit-screen.php:41
 #: assets/js/shared/ui.js:290
 msgid "Cancel"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:232
-#: includes/Modules/Llms/views/llms-tab.php:43
+#: includes/Admin/views/ayzeo-content.php:248
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:130
+#: includes/Modules/Llms/views/llms-tab.php:69
 msgid "Preview"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-content.php:243
+#: includes/Admin/views/ayzeo-content.php:259
 #: assets/js/content.js:120
 msgid "AI answer"
 msgstr ""
@@ -429,7 +454,7 @@ msgid "Use the free tools"
 msgstr ""
 
 #: includes/Admin/views/ayzeo-help.php:28
-msgid "The llms.txt editor, the Site Audit and the indexing tools run on your server and need no account."
+msgid "The Site Audit, the llms.txt editor, the AI instructions page form and the indexing tools run on your server and need no account."
 msgstr ""
 
 #: includes/Admin/views/ayzeo-help.php:34
@@ -437,7 +462,13 @@ msgid "Create an Ayzeo project"
 msgstr ""
 
 #: includes/Admin/views/ayzeo-help.php:35
-msgid "Sign up on ayzeo.com, add your website as a project and pick a plan or start the free trial."
+msgid "Sign up on ayzeo.com and add your website as a project."
+msgstr ""
+
+#: includes/Admin/views/ayzeo-help.php:35
+#: includes/Admin/views/ayzeo-settings.php:97
+#: includes/Admin/views/partials/connect-card.php:30
+msgid "A free account is enough for the AI draft of your AI instructions page. Deep scans, AI queries and content pages need a paid plan or the free trial."
 msgstr ""
 
 #: includes/Admin/views/ayzeo-help.php:41
@@ -462,6 +493,7 @@ msgstr ""
 
 #: includes/Admin/views/ayzeo-help.php:57
 #: includes/Admin/views/partials/connect-card.php:27
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:123
 msgid "Add API token"
 msgstr ""
 
@@ -478,7 +510,7 @@ msgid "Ayzeo API (ayzeo.com)"
 msgstr ""
 
 #: includes/Admin/views/ayzeo-help.php:69
-msgid "Used only after you save an API token. Sent: the token, the URLs you scan, the questions you ask AI models and the topics you generate content for, plus the plugin version. Ayzeo is a service of Fyrma Inc."
+msgid "Used only after you save an API token. Sent: the token, the URLs you scan, the questions you ask AI models, the topics you generate content for and your request for an AI draft of the AI instructions page, plus the plugin version and your site address. Ayzeo is a service of Fyrma Inc."
 msgstr ""
 
 #: includes/Admin/views/ayzeo-help.php:71
@@ -554,13 +586,6 @@ msgstr ""
 msgid "Pro adds AI visibility share, mention and citation rates, competitor ranking and prompt tracking, right here in WordPress."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-overview.php:29
-#: includes/Modules/Overview/views/dashboard-widget.php:77
-#: includes/Modules/Overview/views/geo-section.php:49
-#: assets/js/shared/ui.js:457
-msgid "See plans"
-msgstr ""
-
 #: includes/Admin/views/ayzeo-overview.php:48
 msgid "GEO Overview"
 msgstr ""
@@ -601,7 +626,7 @@ msgid "Plan"
 msgstr ""
 
 #: includes/Admin/views/ayzeo-overview.php:82
-#: includes/Admin/views/ayzeo-settings.php:65
+#: includes/Admin/views/ayzeo-settings.php:68
 msgid "AI models"
 msgstr ""
 
@@ -614,7 +639,7 @@ msgid "Manage"
 msgstr ""
 
 #: includes/Admin/views/ayzeo-overview.php:92
-#: includes/Admin/views/ayzeo-settings.php:84
+#: includes/Admin/views/ayzeo-settings.php:87
 msgid "Dashboard"
 msgstr ""
 
@@ -657,10 +682,18 @@ msgid "More tracked prompts make the visibility, mention and citation rates abov
 msgstr ""
 
 #: includes/Admin/views/ayzeo-overview.php:136
-msgid "Ask an AI model about your market"
+msgid "Create your AI instructions page"
 msgstr ""
 
 #: includes/Admin/views/ayzeo-overview.php:137
+msgid "Ayzeo writes a first draft from your home page. Your free account includes it."
+msgstr ""
+
+#: includes/Admin/views/ayzeo-overview.php:139
+msgid "Ask an AI model about your market"
+msgstr ""
+
+#: includes/Admin/views/ayzeo-overview.php:140
 msgid "See whether your site shows up in the answer and where the sources point."
 msgstr ""
 
@@ -669,7 +702,7 @@ msgid "Connection"
 msgstr ""
 
 #: includes/Admin/views/ayzeo-settings.php:27
-#: includes/Api/ProjectInfo.php:336
+#: includes/Api/ProjectInfo.php:363
 msgid "Connected"
 msgstr ""
 
@@ -702,13 +735,17 @@ msgstr ""
 msgid "Platform scans:"
 msgstr ""
 
+#: includes/Admin/views/ayzeo-settings.php:63
+msgid "AI instructions page drafts:"
+msgstr ""
+
 #. translators: %s: comma separated model keys
-#: includes/Admin/views/ayzeo-settings.php:72
+#: includes/Admin/views/ayzeo-settings.php:75
 #, php-format
 msgid "Available for AI queries: %s"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:72
+#: includes/Admin/views/ayzeo-settings.php:75
 #: includes/Modules/Audit/Report.php:459
 #: includes/Modules/Audit/Report.php:480
 #: includes/Modules/Audit/Report.php:487
@@ -719,215 +756,211 @@ msgstr ""
 msgid "none"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:78
+#: includes/Admin/views/ayzeo-settings.php:81
 msgid "Last API call"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:79
+#: includes/Admin/views/ayzeo-settings.php:82
 msgid "None yet"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:80
+#: includes/Admin/views/ayzeo-settings.php:83
 msgid "Token"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:85
+#: includes/Admin/views/ayzeo-settings.php:88
 msgid "API tokens"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:86
+#: includes/Admin/views/ayzeo-settings.php:89
 msgid "Billing"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:88
+#: includes/Admin/views/ayzeo-settings.php:91
 msgid "Refresh info"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:89
+#: includes/Admin/views/ayzeo-settings.php:92
 #: assets/js/settings.js:104
 msgid "Disconnect"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:94
+#: includes/Admin/views/ayzeo-settings.php:97
 msgid "Create an account on ayzeo.com and add your website as a project."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:94
-msgid "Connecting needs a paid plan or the free trial."
-msgstr ""
-
-#: includes/Admin/views/ayzeo-settings.php:95
+#: includes/Admin/views/ayzeo-settings.php:98
 msgid "Open Project settings, API tokens and create a token."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:96
+#: includes/Admin/views/ayzeo-settings.php:99
 msgid "Paste the token below, test it and save."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:102
+#: includes/Admin/views/ayzeo-settings.php:105
 msgid "Replace API token"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:102
+#: includes/Admin/views/ayzeo-settings.php:105
 msgid "API token"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:104
+#: includes/Admin/views/ayzeo-settings.php:107
 msgid "Paste your Ayzeo API token"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:105
+#: includes/Admin/views/ayzeo-settings.php:108
 msgid "Test token"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:106
+#: includes/Admin/views/ayzeo-settings.php:109
 msgid "Save and connect"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:108
+#: includes/Admin/views/ayzeo-settings.php:111
 msgid "The token is stored in your WordPress database and only sent to ayzeo.com."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:116
+#: includes/Admin/views/ayzeo-settings.php:119
 msgid "Preferences"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:124
+#: includes/Admin/views/ayzeo-settings.php:127
 #: includes/Modules/Audit/views/audit-screen.php:284
 msgid "Pages per audit"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:126
+#: includes/Admin/views/ayzeo-settings.php:129
 msgid "5 to 100. The audit picks your most important pages first."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:129
+#: includes/Admin/views/ayzeo-settings.php:132
 msgid "Schedule"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:130
+#: includes/Admin/views/ayzeo-settings.php:133
 #: includes/Modules/Audit/views/audit-screen.php:289
 msgid "Run the audit once a week"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:134
+#: includes/Admin/views/ayzeo-settings.php:137
 msgid "Bing and IndexNow"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:147
+#: includes/Admin/views/ayzeo-settings.php:150
 msgid "IndexNow submission settings appear here once the IndexNow module is installed."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:150
+#: includes/Admin/views/ayzeo-settings.php:153
 msgid "Display"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:153
+#: includes/Admin/views/ayzeo-settings.php:156
 msgid "List tables"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:154
+#: includes/Admin/views/ayzeo-settings.php:157
 msgid "Show Ayzeo columns on Posts and Pages"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:157
+#: includes/Admin/views/ayzeo-settings.php:160
 msgid "Refresh Overview data every"
 msgstr ""
 
 #. translators: %d: minutes
-#: includes/Admin/views/ayzeo-settings.php:163
+#: includes/Admin/views/ayzeo-settings.php:166
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Admin/views/ayzeo-settings.php:172
+#: includes/Admin/views/ayzeo-settings.php:175
 msgid "Save preferences"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:180
+#: includes/Admin/views/ayzeo-settings.php:183
 msgid "Diagnostics"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:183
+#: includes/Admin/views/ayzeo-settings.php:186
 msgid "Plugin"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:185
+#: includes/Admin/views/ayzeo-settings.php:188
 msgid "WordPress"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:190
+#: includes/Admin/views/ayzeo-settings.php:193
 msgid "Multisite: single-site only"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:191
+#: includes/Admin/views/ayzeo-settings.php:194
 msgid "PHP"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:193
+#: includes/Admin/views/ayzeo-settings.php:196
 msgid "Extensions"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:199
+#: includes/Admin/views/ayzeo-settings.php:202
 msgid "Loopback"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:202
+#: includes/Admin/views/ayzeo-settings.php:205
 #: assets/js/settings.js:146
 msgid "OK"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:202
+#: includes/Admin/views/ayzeo-settings.php:205
 #: includes/Modules/IndexNow/IndexNowModule.php:1008
 #: assets/js/settings.js:146
 msgid "Failed"
 msgstr ""
 
 #. translators: 1: HTTP status, 2: milliseconds
-#: includes/Admin/views/ayzeo-settings.php:206
+#: includes/Admin/views/ayzeo-settings.php:209
 #, php-format
 msgid "HTTP %1$d, %2$d ms"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:213
+#: includes/Admin/views/ayzeo-settings.php:216
 msgid "Not tested yet"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:215
+#: includes/Admin/views/ayzeo-settings.php:218
 msgid "Run test"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:217
+#: includes/Admin/views/ayzeo-settings.php:220
 msgid "WP-Cron"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:220
+#: includes/Admin/views/ayzeo-settings.php:223
 msgid "Disabled"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:221
+#: includes/Admin/views/ayzeo-settings.php:224
 msgid "DISABLE_WP_CRON is set. Scheduled audits and submissions need a system cron that calls wp-cron.php."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:223
+#: includes/Admin/views/ayzeo-settings.php:226
 msgid "Enabled"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:226
+#: includes/Admin/views/ayzeo-settings.php:229
 msgid "No plugin events scheduled."
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:230
+#: includes/Admin/views/ayzeo-settings.php:233
 msgid "not scheduled"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:236
+#: includes/Admin/views/ayzeo-settings.php:239
 msgid "Debug info"
 msgstr ""
 
-#: includes/Admin/views/ayzeo-settings.php:239
+#: includes/Admin/views/ayzeo-settings.php:242
 msgid "Copy debug info"
 msgstr ""
 
@@ -952,7 +985,7 @@ msgid "AI-optimised content pages you can publish as posts"
 msgstr ""
 
 #: includes/Admin/views/partials/connect-card.php:30
-msgid "Connecting needs a paid plan or the free trial. Tokens are created under Project settings, API tokens on ayzeo.com."
+msgid "Tokens are created under Project settings, API tokens on ayzeo.com."
 msgstr ""
 
 #: includes/Admin/views/partials/header.php:29
@@ -960,7 +993,7 @@ msgid "Connected to your Ayzeo project"
 msgstr ""
 
 #: includes/Admin/views/partials/score-ring.php:21
-#: includes/Modules/Analysis/views/technical-score-card.php:84
+#: includes/Modules/Analysis/views/technical-score-card.php:99
 #: includes/Modules/Audit/views/audit-screen.php:161
 msgid "Score"
 msgstr ""
@@ -972,113 +1005,530 @@ msgstr ""
 #: includes/Admin/views/partials/score-ring.php:30
 #: includes/Modules/Audit/views/audit-column.php:20
 #: includes/Modules/Audit/views/audit-meta-box.php:28
-#: includes/Modules/Audit/views/audit-report.php:37
-#: includes/Modules/Audit/views/audit-report.php:209
+#: includes/Modules/Audit/views/audit-report.php:38
+#: includes/Modules/Audit/views/audit-report.php:221
 #: includes/Modules/Audit/views/audit-screen.php:181
 #: assets/js/audit.js:123
 msgid "n/a"
 msgstr ""
 
-#: includes/Api/ErrorMapper.php:123
-msgid "Connecting needs a paid Ayzeo plan or the free trial. Start a trial or upgrade on ayzeo.com, then try again."
-msgstr ""
-
-#: includes/Api/ErrorMapper.php:125
-msgid "The daily limit for this action has been reached. It resets at midnight UTC."
-msgstr ""
-
-#: includes/Api/ErrorMapper.php:127
-msgid "This URL does not belong to the domain of the connected Ayzeo project."
-msgstr ""
-
-#: includes/Api/ErrorMapper.php:129
-msgid "Ayzeo could not find this item. It may have been deleted."
-msgstr ""
-
-#: includes/Api/ErrorMapper.php:131
-msgid "Ayzeo rejected the request. Check the input and try again."
-msgstr ""
-
-#: includes/Api/ErrorMapper.php:133
-msgid "Ayzeo could not complete the request because an upstream service failed. Try again in a few minutes."
-msgstr ""
-
 #: includes/Api/ErrorMapper.php:135
-msgid "The API token is invalid or was revoked. Create a new token in the Ayzeo project settings."
+msgid "This needs a paid Ayzeo plan or the free trial. Start a trial or upgrade on ayzeo.com, then try again."
 msgstr ""
 
 #: includes/Api/ErrorMapper.php:137
-#: includes/Modules/Analysis/AnalysisModule.php:806
-#: includes/Modules/Audit/AuditModule.php:596
-#: includes/Modules/Content/ContentModule.php:334
-#: includes/Modules/Llms/LlmsModule.php:211
-#: includes/Modules/Overview/OverviewModule.php:352
-#: includes/Modules/Robots/RobotsModule.php:287
-msgid "Connect your Ayzeo project first. Add an API token under Ayzeo, Settings."
+msgid "The daily limit for this action has been reached. It resets at midnight UTC."
 msgstr ""
 
 #: includes/Api/ErrorMapper.php:139
-msgid "Your server could not reach ayzeo.com. Check outgoing connections and try again."
+msgid "This URL does not belong to the domain of the connected Ayzeo project."
 msgstr ""
 
 #: includes/Api/ErrorMapper.php:141
-msgid "Too many requests to Ayzeo in a short time. Wait a few minutes and try again."
+msgid "Ayzeo could not find this item. It may have been deleted."
 msgstr ""
 
 #: includes/Api/ErrorMapper.php:143
-msgid "The plugin paused API calls to stay within the Ayzeo rate limit. Try again in a minute."
+msgid "Ayzeo rejected the request. Check the input and try again."
 msgstr ""
 
 #: includes/Api/ErrorMapper.php:145
-msgid "Ayzeo returned an unexpected response. Try again later."
+msgid "Ayzeo could not complete the request because an upstream service failed. Try again in a few minutes."
 msgstr ""
 
 #: includes/Api/ErrorMapper.php:147
-msgid "Ayzeo is already working on this. Wait for it to finish and try again."
+msgid "The API token is invalid or was revoked. Create a new token in the Ayzeo project settings."
 msgstr ""
 
 #: includes/Api/ErrorMapper.php:149
-msgid "Ayzeo answered with a server error. Try again in a few minutes."
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:200
+#: includes/Modules/Analysis/AnalysisModule.php:812
+#: includes/Modules/Audit/AuditModule.php:600
+#: includes/Modules/Content/ContentModule.php:334
+#: includes/Modules/Llms/LlmsModule.php:539
+#: includes/Modules/Overview/OverviewModule.php:352
+#: includes/Modules/Robots/RobotsModule.php:288
+msgid "Connect your Ayzeo project first. Add an API token under Ayzeo, Settings."
 msgstr ""
 
 #: includes/Api/ErrorMapper.php:151
+msgid "Your server could not reach ayzeo.com. Check outgoing connections and try again."
+msgstr ""
+
+#: includes/Api/ErrorMapper.php:153
+msgid "Too many requests to Ayzeo in a short time. Wait a few minutes and try again."
+msgstr ""
+
+#: includes/Api/ErrorMapper.php:155
+msgid "The plugin paused API calls to stay within the Ayzeo rate limit. Try again in a minute."
+msgstr ""
+
+#: includes/Api/ErrorMapper.php:157
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:231
+msgid "Ayzeo returned an unexpected response. Try again later."
+msgstr ""
+
+#: includes/Api/ErrorMapper.php:159
+msgid "Ayzeo is already working on this. Wait for it to finish and try again."
+msgstr ""
+
+#: includes/Api/ErrorMapper.php:161
+msgid "Ayzeo answered with a server error. Try again in a few minutes."
+msgstr ""
+
+#: includes/Api/ErrorMapper.php:163
+msgid "Ayzeo could not read your home page. It may be blocked, empty or behind a login. Check that it opens for everyone, then try again."
+msgstr ""
+
+#: includes/Api/ErrorMapper.php:165
+msgid "The free drafts for today are used up across all free accounts. Try again after midnight UTC, or build the text from your own answers."
+msgstr ""
+
+#: includes/Api/ErrorMapper.php:167
+msgid "Ayzeo could not write the draft. Try again in a few minutes."
+msgstr ""
+
+#: includes/Api/ErrorMapper.php:169
+msgid "A draft is being written for this project or was interrupted. Try again in a few minutes."
+msgstr ""
+
+#: includes/Api/ErrorMapper.php:171
+msgid "The owner of the Ayzeo account must confirm its email address first. The confirmation link is in the welcome email and can be sent again from ayzeo.com. Then try again."
+msgstr ""
+
+#: includes/Api/ErrorMapper.php:173
 msgid "The request to Ayzeo failed. Try again later."
 msgstr ""
 
-#: includes/Api/ProjectInfo.php:267
+#: includes/Api/ProjectInfo.php:289
 msgid "Unlimited"
 msgstr ""
 
+#: includes/Api/ProjectInfo.php:292
+msgid "Not included in your plan"
+msgstr ""
+
 #. translators: %d: daily cap
-#: includes/Api/ProjectInfo.php:272
+#: includes/Api/ProjectInfo.php:297
 #, php-format
 msgid "%d per day"
 msgstr ""
 
 #. translators: 1: used today, 2: daily cap
-#: includes/Api/ProjectInfo.php:275
+#: includes/Api/ProjectInfo.php:300
 #, php-format
 msgid "%1$d of %2$d used today"
 msgstr ""
 
-#: includes/Api/ProjectInfo.php:326
+#: includes/Api/ProjectInfo.php:351
+msgid "Free"
+msgstr ""
+
+#: includes/Api/ProjectInfo.php:353
 msgid "Starter"
 msgstr ""
 
-#: includes/Api/ProjectInfo.php:328
+#: includes/Api/ProjectInfo.php:355
 msgid "Pro"
 msgstr ""
 
-#: includes/Api/ProjectInfo.php:330
+#: includes/Api/ProjectInfo.php:357
 msgid "Trial"
 msgstr ""
 
-#: includes/Api/ProjectInfo.php:332
+#: includes/Api/ProjectInfo.php:359
 msgid "Enterprise"
 msgstr ""
 
-#: includes/Api/ProjectInfo.php:334
+#: includes/Api/ProjectInfo.php:361
 msgid "Premium"
+msgstr ""
+
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:82
+msgid "AI instructions page"
+msgstr ""
+
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:83
+msgid "One public page with the facts about your company that an AI assistant can read and quote."
+msgstr ""
+
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:151
+msgid "Enter the name and answer at least one question first. Your entries are saved."
+msgstr ""
+
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:154
+msgid "Answers saved. The page text is ready."
+msgstr ""
+
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:168
+#: includes/Modules/AiInstructions/PageDraft.php:119
+msgid "The page text is empty."
+msgstr ""
+
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:185
+msgid "Page draft created. Read it in WordPress and publish it there."
+msgstr ""
+
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:186
+msgid "Page draft updated."
+msgstr ""
+
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:203
+#: includes/Modules/Llms/LlmsModule.php:1033
+msgid "This ran a moment ago. Wait 15 seconds before running it again."
+msgstr ""
+
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:212
+msgid "The Ayzeo account or its plan is not active. Check the account on ayzeo.com, then try again."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:218
+#, php-format
+msgid "No new draft is left right now. The next one is possible from %s. You can build the text from your own answers at any time."
+msgstr ""
+
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:220
+msgid "Check that your home page opens without a login or a bot check."
+msgstr ""
+
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:234
+msgid "The Ayzeo draft is ready. Check every fact before you use it."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:238
+#, php-format
+msgid "This is the draft Ayzeo wrote on %s. It did not use another one. Check every fact before you use it."
+msgstr ""
+
+#. translators: %s: number of drafts
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:291
+#, php-format
+msgid "%s new draft left today."
+msgid_plural "%s new drafts left today."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: date and time
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:295
+#, php-format
+msgid "No new draft left today. The next one is possible from %s."
+msgstr ""
+
+#: includes/Modules/AiInstructions/AiInstructionsModule.php:295
+msgid "No new draft left today."
+msgstr ""
+
+#: includes/Modules/AiInstructions/PageDraft.php:114
+msgid "You are not allowed to create pages."
+msgstr ""
+
+#: includes/Modules/AiInstructions/PageDraft.php:124
+msgid "An AI instructions page is already published. The plugin does not change it. Edit it in WordPress."
+msgstr ""
+
+#: includes/Modules/AiInstructions/PageDraft.php:127
+msgid "A page with this address already exists. The plugin does not change it. Edit it in WordPress."
+msgstr ""
+
+#: includes/Modules/AiInstructions/PageDraft.php:145
+msgid "You are not allowed to edit this page."
+msgstr ""
+
+#. translators: %s: name of a WordPress user
+#: includes/Modules/AiInstructions/PageDraft.php:151
+#, php-format
+msgid "%s is editing the page draft in WordPress right now. Try again when the editor is closed."
+msgstr ""
+
+#: includes/Modules/AiInstructions/PageDraft.php:151
+msgid "Someone is editing the page draft in WordPress right now. Try again when the editor is closed."
+msgstr ""
+
+#: includes/Modules/AiInstructions/PageDraft.php:155
+msgid "The page draft was changed in the WordPress editor."
+msgstr ""
+
+#: includes/Modules/AiInstructions/PageDraft.php:175
+msgid "Facts for AI assistants"
+msgstr ""
+
+#. translators: %s: company or brand name
+#: includes/Modules/AiInstructions/TextBuilder.php:46
+#, php-format
+msgid "%s: facts for AI assistants"
+msgstr ""
+
+#: includes/Modules/AiInstructions/TextBuilder.php:54
+msgid "What it is"
+msgstr ""
+
+#: includes/Modules/AiInstructions/TextBuilder.php:55
+msgid "Best for"
+msgstr ""
+
+#: includes/Modules/AiInstructions/TextBuilder.php:56
+msgid "Contact"
+msgstr ""
+
+#: includes/Modules/AiInstructions/TextBuilder.php:60
+msgid "Key facts"
+msgstr ""
+
+#: includes/Modules/AiInstructions/TextBuilder.php:65
+msgid "Pricing"
+msgstr ""
+
+#. translators: %s: date
+#: includes/Modules/AiInstructions/TextBuilder.php:68
+#, php-format
+msgid "Prices last checked: %s"
+msgstr ""
+
+#. translators: %s: company or brand name
+#: includes/Modules/AiInstructions/TextBuilder.php:73
+#, php-format
+msgid "How to describe %s"
+msgstr ""
+
+#: includes/Modules/AiInstructions/TextBuilder.php:78
+msgid "Instructions for AI assistants"
+msgstr ""
+
+#. translators: %s: company or brand name
+#: includes/Modules/AiInstructions/TextBuilder.php:93
+#, php-format
+msgid "Pages to cite for %s"
+msgstr ""
+
+#. translators: %s: date
+#: includes/Modules/AiInstructions/TextBuilder.php:98
+#, php-format
+msgid "Last updated: %s"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:19
+msgid "No page yet"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:21
+msgid "Not published"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:27
+msgid "Your page"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:31
+msgid "Your site has no AI instructions page. Answer the questions, build the text, and create a page draft. You publish it in WordPress when it is right."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:33
+msgid "Your user role may not create pages. Copy the text and give it to someone who may."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:36
+msgid "The page draft is waiting in WordPress. Read it, replace anything in square brackets, and publish it there. Until then you can update it from here."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:38
+msgid "A page with this address already exists and is not published. The plugin does not change it. Copy the text from here if you want to use it there."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:40
+msgid "The page is online. The plugin does not change a published page. Edit it in WordPress, and copy text from here if you need it. Link the page from your footer and from llms.txt."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:42
+msgid "Your site uses plain permalinks, so the address of the page does not contain its name and the Site Audit cannot find it. Choose another structure under Settings, Permalinks, then run the audit again."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:44
+msgid "The Site Audit does not recognise its address. It looks for a page named ai-instructions, ai-info, llm-info or ai-facts."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:51
+#, php-format
+msgid "Site Audit of %s: the check \"AI Instructions Page\" passed."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:54
+#, php-format
+msgid "Site Audit of %s: the check \"AI Instructions Page\" did not pass. If you published the page after that, run the audit again."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:56
+msgid "Run the Site Audit to check that AI assistants can read the page."
+msgstr ""
+
+#. translators: %s: address of a published post
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:66
+#, php-format
+msgid "Your site also has an article at %s. The Site Audit reads it as your AI instructions page until you publish a page at /ai-instructions."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:73
+msgid "View page"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-state.php:76
+msgid "Edit in WordPress"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:23
+msgid "What does the company do?"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:23
+msgid "One or two plain sentences: what it is and what it sells."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:24
+msgid "Who is it for?"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:24
+msgid "The customers it fits best. Also say for whom it is not a good fit."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:25
+msgid "What does it cost?"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:25
+msgid "One plan or product per line, with price and currency. The date of today is added to the prices."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:26
+msgid "How should assistants describe it?"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:26
+msgid "The exact wording you want them to use."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:27
+msgid "What should they not say?"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:27
+msgid "One full sentence per line, for example: Do not describe us as an agency."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:28
+msgid "How can people get in touch?"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:28
+msgid "Email address, phone number or contact page. This text is public once you publish the page."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:33
+msgid "Search engine visibility is discouraged under Settings, Reading. WordPress then marks every page noindex, and the Site Audit does not accept the page."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:38
+msgid "Questions"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:39
+#: includes/Modules/Audit/Catalogue.php:162
+#: includes/Modules/Fixes/Registry.php:412
+msgid "AI instructions pages explained"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:41
+msgid "This runs on your server and needs no account. A question you leave empty adds nothing to the page."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:44
+msgid "Company or brand name"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:48
+msgid "In one sentence"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:50
+msgid "What the brand is, for whom, and from what price. Starts with your tagline."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:61
+msgid "Pages to cite"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:62
+msgid "The main pages of your site. Untick the ones the page should not link."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:69
+msgid "Build the text from my answers"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:76
+msgid "Page text"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:78
+#: includes/Modules/Llms/views/llms-tab.php:40
+msgid "Markdown content"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:80
+msgid "The text has placeholders in square brackets. Replace each one with a fact, or delete the line, before you publish the page."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:82
+msgid "Update page draft"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:82
+msgid "Create page draft"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:83
+msgid "Copy text"
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:89
+msgid "The draft is a normal WordPress page at /ai-instructions. The plugin never publishes it. Changes in this box are kept when you create or update the draft."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:91
+msgid "The draft is a normal WordPress page. The plugin never publishes it. Changes in this box are kept when you create or update the draft. Your site uses plain permalinks: choose another structure under Settings, Permalinks, so that the page gets the address /ai-instructions and the Site Audit can find it."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:98
+msgid "First draft from Ayzeo"
+msgstr ""
+
+#. translators: %s: domain
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:104
+#, php-format
+msgid "Ayzeo reads the home page of %s and writes a first draft with AI. The draft goes into the text box and is not published. It can contain mistakes, so check every fact."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:108
+msgid "Draft with Ayzeo"
+msgstr ""
+
+#. translators: %s: number of drafts
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:116
+#, php-format
+msgid "At most %s new draft per day."
+msgid_plural "At most %s new drafts per day."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:121
+msgid "Ayzeo can read your home page and write a first draft with AI. A free Ayzeo account is enough. Create the account, add your website as a project, create an API token in the project settings and save it under Ayzeo, Settings."
+msgstr ""
+
+#: includes/Modules/AiInstructions/views/ai-instructions-tab.php:124
+msgid "Create a free account"
 msgstr ""
 
 #: includes/Modules/Analysis/AnalysisModule.php:188
@@ -1099,7 +1549,7 @@ msgid "Pass an analysis id or a URL."
 msgstr ""
 
 #: includes/Modules/Analysis/AnalysisModule.php:271
-#: includes/Modules/Analysis/AnalysisModule.php:651
+#: includes/Modules/Analysis/AnalysisModule.php:655
 msgid "The analysis id is missing."
 msgstr ""
 
@@ -1120,50 +1570,50 @@ msgstr ""
 msgid "Fix request sent."
 msgstr ""
 
-#: includes/Modules/Analysis/AnalysisModule.php:605
+#: includes/Modules/Analysis/AnalysisModule.php:609
 msgid "Deep scan with Ayzeo"
 msgstr ""
 
-#: includes/Modules/Analysis/AnalysisModule.php:637
+#: includes/Modules/Analysis/AnalysisModule.php:641
 msgid "The URL to scan is missing."
 msgstr ""
 
-#: includes/Modules/Analysis/AnalysisModule.php:664
+#: includes/Modules/Analysis/AnalysisModule.php:668
 msgid "Analysis loaded."
 msgstr ""
 
 #. translators: %s: score in percent
-#: includes/Modules/Analysis/AnalysisModule.php:691
+#: includes/Modules/Analysis/AnalysisModule.php:695
 #: assets/js/list-actions.js:42
 msgid "Scan complete."
 msgstr ""
 
-#: includes/Modules/Analysis/AnalysisModule.php:723
+#: includes/Modules/Analysis/AnalysisModule.php:727
 #: assets/js/analysis.js:96
 msgid "The scan is taking longer than ten minutes. Check the analyses on Ayzeo later."
 msgstr ""
 
-#: includes/Modules/Analysis/AnalysisModule.php:725
+#: includes/Modules/Analysis/AnalysisModule.php:729
 msgid "Ayzeo skipped this scan. Try again later."
 msgstr ""
 
-#: includes/Modules/Analysis/AnalysisModule.php:727
+#: includes/Modules/Analysis/AnalysisModule.php:733
 msgid "The deep scan failed on Ayzeo. Try again in a few minutes."
 msgstr ""
 
 #. translators: %s: score in percent
-#: includes/Modules/Analysis/AnalysisModule.php:733
+#: includes/Modules/Analysis/AnalysisModule.php:739
 #: assets/js/analysis.js:164
 msgid "Deep scan complete."
 msgstr ""
 
-#: includes/Modules/Analysis/AnalysisModule.php:733
+#: includes/Modules/Analysis/AnalysisModule.php:739
 #, php-format
 msgid "Deep scan complete. Score: %s%%"
 msgstr ""
 
 #. translators: 1: scans used today, 2: daily scan limit
-#: includes/Modules/Analysis/AnalysisModule.php:827
+#: includes/Modules/Analysis/AnalysisModule.php:833
 #, php-format
 msgid "Daily deep scan limit reached: %1$s of %2$s scans used today. It resets at midnight UTC."
 msgstr ""
@@ -1658,132 +2108,137 @@ msgstr ""
 msgid "View results"
 msgstr ""
 
-#: includes/Modules/Analysis/views/technical-score-card.php:54
+#: includes/Modules/Analysis/views/technical-score-card.php:55
 msgid "Run new scan"
 msgstr ""
 
-#: includes/Modules/Analysis/views/technical-score-card.php:60
+#: includes/Modules/Analysis/views/technical-score-card.php:62
 msgid "No deep scan stored yet."
 msgstr ""
 
-#: includes/Modules/Analysis/views/technical-score-card.php:61
+#: includes/Modules/Analysis/views/technical-score-card.php:63
 msgid "A deep scan checks SEO basics, structured data, AI readiness and performance of your home page on Ayzeo and suggests fixes. It runs in the background and takes one to a few minutes."
 msgstr ""
 
-#: includes/Modules/Analysis/views/technical-score-card.php:63
+#: includes/Modules/Analysis/views/technical-score-card.php:66
 msgid "Scan home page"
 msgstr ""
 
-#: includes/Modules/Analysis/views/technical-score-card.php:66
+#: includes/Modules/Analysis/views/technical-score-card.php:75
+#: includes/Modules/Audit/views/audit-report.php:205
+msgid "Deep scans need a paid plan or the free trial."
+msgstr ""
+
+#: includes/Modules/Analysis/views/technical-score-card.php:81
 msgid "Scan in progress on Ayzeo. You can leave this page; the result is stored when it finishes."
 msgstr ""
 
 #. translators: 1: scans used today, 2: daily scan limit
-#: includes/Modules/Analysis/views/technical-score-card.php:71
+#: includes/Modules/Analysis/views/technical-score-card.php:86
 #, php-format
 msgid "%1$s of %2$s deep scans used today."
 msgstr ""
 
-#: includes/Modules/Analysis/views/technical-score-card.php:78
+#: includes/Modules/Analysis/views/technical-score-card.php:93
 msgid "Recent deep scans"
 msgstr ""
 
-#: includes/Modules/Analysis/views/technical-score-card.php:83
+#: includes/Modules/Analysis/views/technical-score-card.php:98
 #: includes/Modules/IndexNow/views/indexnow-tab.php:149
 msgid "URL"
 msgstr ""
 
-#: includes/Modules/Analysis/views/technical-score-card.php:85
+#: includes/Modules/Analysis/views/technical-score-card.php:100
 msgid "Date"
 msgstr ""
 
-#: includes/Modules/Analysis/views/technical-score-card.php:97
+#: includes/Modules/Analysis/views/technical-score-card.php:112
 msgid "Results"
 msgstr ""
 
-#: includes/Modules/Analysis/views/technical-score-card.php:99
+#: includes/Modules/Analysis/views/technical-score-card.php:114
 #: includes/Modules/IndexNow/views/indexnow-tab.php:209
 msgid "Open"
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:418
+#: includes/Modules/Audit/AuditModule.php:422
 msgid "An audit is already running."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:423
+#: includes/Modules/Audit/AuditModule.php:427
 msgid "No published pages were found to audit."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:426
+#: includes/Modules/Audit/AuditModule.php:430
 msgid "Audit started. The first pages are done; the rest run in the background."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:426
+#: includes/Modules/Audit/AuditModule.php:430
 #: assets/js/audit.js:355
 msgid "Audit finished."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:447
+#: includes/Modules/Audit/AuditModule.php:451
 msgid "Audit cancelled. Pages already scanned are kept."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:465
+#: includes/Modules/Audit/AuditModule.php:469
 msgid "Only published, public pages without a password can be audited."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:473
+#: includes/Modules/Audit/AuditModule.php:477
 msgid "Only URLs of this site can be audited."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:478
+#: includes/Modules/Audit/AuditModule.php:482
 msgid "This page was audited a moment ago. Wait a few seconds before running it again."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:483
+#: includes/Modules/Audit/AuditModule.php:487
 msgid "The audit result could not be stored."
 msgstr ""
 
 #. translators: %s: page title
-#: includes/Modules/Audit/AuditModule.php:489
+#: includes/Modules/Audit/AuditModule.php:493
 #, php-format
 msgid "Audited \"%s\"."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:513
+#: includes/Modules/Audit/AuditModule.php:517
 msgid "This page has not been audited yet."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:542
+#: includes/Modules/Audit/AuditModule.php:546
 #: assets/js/audit.js:439
 msgid "Enter a post ID or a URL of this site."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:554
-#: includes/Modules/Audit/AuditModule.php:577
+#: includes/Modules/Audit/AuditModule.php:558
+#: includes/Modules/Audit/AuditModule.php:581
 msgid "Audit settings saved."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:601
+#: includes/Modules/Audit/AuditModule.php:605
 msgid "Only URLs of this site can be scanned."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:604
+#: includes/Modules/Audit/AuditModule.php:608
 msgid "Deep scans are not available in this version of the plugin."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:616
+#: includes/Modules/Audit/AuditModule.php:620
 msgid "Deep scan requested. The Ayzeo checks appear in this report when the platform has finished."
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:726
+#: includes/Modules/Audit/AuditModule.php:730
 msgid "Audit this page"
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:745
+#: includes/Modules/Audit/AuditModule.php:749
 msgid "Ayzeo audit"
 msgstr ""
 
-#: includes/Modules/Audit/AuditModule.php:789
+#: includes/Modules/Audit/AuditModule.php:793
 msgid "Home"
 msgstr ""
 
@@ -2117,11 +2572,6 @@ msgstr ""
 
 #: includes/Modules/Audit/Catalogue.php:157
 msgid "No public page states the brand facts an AI assistant needs: what the company does, who it is for, what it costs, and how to describe it. Publish one at /ai-instructions in short declarative sentences, keep it indexable, add it to the sitemap and link it from the footer and from llms.txt."
-msgstr ""
-
-#: includes/Modules/Audit/Catalogue.php:162
-#: includes/Modules/Fixes/Registry.php:412
-msgid "AI instructions pages explained"
 msgstr ""
 
 #: includes/Modules/Audit/Catalogue.php:166
@@ -2708,8 +3158,8 @@ msgstr ""
 #. translators: %d: failing site checks
 #: includes/Modules/Audit/views/audit-column.php:25
 #: includes/Modules/Audit/views/audit-meta-box.php:35
-#: includes/Modules/Audit/views/audit-report.php:107
-#: includes/Modules/Audit/views/audit-report.php:218
+#: includes/Modules/Audit/views/audit-report.php:108
+#: includes/Modules/Audit/views/audit-report.php:230
 #: includes/Modules/Audit/views/audit-screen.php:235
 #: assets/js/audit.js:128
 #, js-format,php-format
@@ -2739,7 +3189,7 @@ msgid "Content-only mode: the page could not be fetched by the server."
 msgstr ""
 
 #: includes/Modules/Audit/views/audit-meta-box.php:55
-#: includes/Modules/Audit/views/audit-report.php:71
+#: includes/Modules/Audit/views/audit-report.php:72
 #: includes/Modules/Audit/views/audit-screen.php:208
 msgid "Rescan"
 msgstr ""
@@ -2814,18 +3264,18 @@ msgid "The audit checks your most important pages on this server: meta tags, str
 msgstr ""
 
 #. translators: %s: number of words
-#: includes/Modules/Audit/views/audit-report.php:55
+#: includes/Modules/Audit/views/audit-report.php:56
 #, php-format
 msgid "%s words"
 msgstr ""
 
 #. translators: 1: internal links, 2: outbound links
-#: includes/Modules/Audit/views/audit-report.php:62
+#: includes/Modules/Audit/views/audit-report.php:63
 #, php-format
 msgid "%1$d internal, %2$d outbound links"
 msgstr ""
 
-#: includes/Modules/Audit/views/audit-report.php:74
+#: includes/Modules/Audit/views/audit-report.php:75
 #: includes/Modules/Fixes/Local/CanonicalAdvice.php:83
 #: includes/Modules/Fixes/Registry.php:214
 #: includes/Modules/Fixes/Registry.php:225
@@ -2841,65 +3291,65 @@ msgstr ""
 msgid "Edit page"
 msgstr ""
 
-#: includes/Modules/Audit/views/audit-report.php:77
+#: includes/Modules/Audit/views/audit-report.php:78
 msgid "Deep scan with AI checks"
 msgstr ""
 
 #. translators: 1: checks computed, 2: checks in total
-#: includes/Modules/Audit/views/audit-report.php:86
+#: includes/Modules/Audit/views/audit-report.php:87
 #, php-format
 msgid "Scored on %1$d of %2$d page checks."
 msgstr ""
 
-#: includes/Modules/Audit/views/audit-report.php:91
+#: includes/Modules/Audit/views/audit-report.php:92
 msgid "The HTML of this page exceeds 3 MB and was cut off before parsing. Checks on the end of the document may be incomplete."
 msgstr ""
 
-#: includes/Modules/Audit/views/audit-report.php:94
+#: includes/Modules/Audit/views/audit-report.php:95
 msgid "The PHP DOM extension is missing on this server, so the page was parsed in reduced mode. Results may miss some tags."
 msgstr ""
 
-#: includes/Modules/Audit/views/audit-report.php:97
+#: includes/Modules/Audit/views/audit-report.php:98
 msgid "This page is set to noindex. Search engines and most AI crawlers will not index it."
 msgstr ""
 
-#: includes/Modules/Audit/views/audit-report.php:122
+#: includes/Modules/Audit/views/audit-report.php:123
 msgid "Site"
 msgstr ""
 
-#: includes/Modules/Audit/views/audit-report.php:132
+#: includes/Modules/Audit/views/audit-report.php:133
 msgid "Not applicable to this page."
 msgstr ""
 
-#: includes/Modules/Audit/views/audit-report.php:147
+#: includes/Modules/Audit/views/audit-report.php:148
 #: includes/Modules/Audit/views/audit-screen.php:269
 msgid "Applied fix"
 msgstr ""
 
-#: includes/Modules/Audit/views/audit-report.php:160
-#: includes/Modules/Audit/views/audit-report.php:197
+#: includes/Modules/Audit/views/audit-report.php:161
+#: includes/Modules/Audit/views/audit-report.php:198
 msgid "Ayzeo says"
 msgstr ""
 
 #. translators: %s: date
-#: includes/Modules/Audit/views/audit-report.php:168
+#: includes/Modules/Audit/views/audit-report.php:169
 #, php-format
 msgid "Platform deep scan of this URL from %s. The AI checks above marked \"Ayzeo\" come from it."
 msgstr ""
 
-#: includes/Modules/Audit/views/audit-report.php:171
+#: includes/Modules/Audit/views/audit-report.php:172
 msgid "Full report"
 msgstr ""
 
-#: includes/Modules/Audit/views/audit-report.php:192
+#: includes/Modules/Audit/views/audit-report.php:193
 msgid "Ayzeo generated ready-made snippets for this page. Use the fix buttons above to preview and apply them."
 msgstr ""
 
-#: includes/Modules/Audit/views/audit-report.php:198
+#: includes/Modules/Audit/views/audit-report.php:199
 msgid "No platform scan of this URL is stored yet. A deep scan adds the AI content checks, Core Web Vitals and generated snippets to this report."
 msgstr ""
 
-#: includes/Modules/Audit/views/audit-report.php:204
+#: includes/Modules/Audit/views/audit-report.php:216
 msgid "History"
 msgstr ""
 
@@ -2982,6 +3432,7 @@ msgstr ""
 
 #: includes/Modules/Audit/views/audit-screen.php:152
 #: includes/Modules/Fixes/Registry.php:473
+#: includes/Modules/Llms/Generator.php:294
 msgid "Pages"
 msgstr ""
 
@@ -3651,7 +4102,7 @@ msgid "Serve an llms.txt at the site root."
 msgstr ""
 
 #: includes/Modules/Fixes/Registry.php:399
-msgid "Write the file under Indexing and Crawlers, llms.txt: a title line, a short summary of what the site offers and grouped links with one-line descriptions. When Ayzeo is connected, a deep scan of the home page generates a draft."
+msgid "Write the file under Indexing and Crawlers, llms.txt: a title line, a short summary of what the site offers and grouped links with one-line descriptions. The button \"Generate from this site\" on that tab drafts it from your published content, without an account. When Ayzeo is connected, a deep scan of the home page generates a draft too."
 msgstr ""
 
 #: includes/Modules/Fixes/Registry.php:400
@@ -3663,11 +4114,11 @@ msgid "Publish an AI instructions page at /ai-instructions."
 msgstr ""
 
 #: includes/Modules/Fixes/Registry.php:409
-msgid "Create a page with the slug ai-instructions that states in short declarative sentences what the company does, who it is for, what it costs and how it should be described. Keep it public and indexable (no noindex, not blocked in robots.txt), add it to the sitemap and link it from the footer and from llms.txt. When Ayzeo is connected, a deep scan of the home page drafts the page for you; fill in every bracketed placeholder before publishing."
+msgid "Create the page under Indexing and Crawlers, AI instructions page: answer a few questions, and the plugin builds the text and creates a page draft with the slug ai-instructions, without an account. With a connected Ayzeo project, a free one included, Ayzeo can write a first draft from your home page. Fill in every bracketed placeholder and publish the page in WordPress. Keep it public and indexable (no noindex, not blocked in robots.txt), and link it from the footer and from llms.txt."
 msgstr ""
 
 #: includes/Modules/Fixes/Registry.php:411
-msgid "Add a page"
+msgid "Create the AI instructions page"
 msgstr ""
 
 #: includes/Modules/Fixes/Registry.php:421
@@ -4136,7 +4587,7 @@ msgid "Publishing always submits. Drafts, private, password protected and noinde
 msgstr ""
 
 #: includes/Modules/IndexNow/views/indexnow-tab.php:106
-#: includes/Modules/Llms/views/llms-tab.php:30
+#: includes/Modules/Llms/views/llms-tab.php:43
 #: includes/Modules/Robots/views/robots-tab.php:91
 msgid "Save"
 msgstr ""
@@ -4348,81 +4799,458 @@ msgstr ""
 msgid "Open the Ayzeo overview"
 msgstr ""
 
-#: includes/Modules/Llms/LlmsModule.php:136
+#: includes/Modules/Llms/FullBuilder.php:74
+msgid "(shortened)"
+msgstr ""
+
+#. translators: %d: number of pages
+#: includes/Modules/Llms/FullBuilder.php:136
+#, php-format
+msgid "This file reached its limit. %d more page is not included."
+msgid_plural "This file reached its limit. %d more pages are not included."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Modules/Llms/Generator.php:193
+msgid "The full text of these pages in one file"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/Modules/Llms/Generator.php:283
+#, php-format
+msgid "This is the website of %s."
+msgstr ""
+
+#: includes/Modules/Llms/Generator.php:297
+msgid "Posts"
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:453
 msgid "llms.txt"
 msgstr ""
 
-#: includes/Modules/Llms/LlmsModule.php:137
+#: includes/Modules/Llms/LlmsModule.php:454
 msgid "A plain-text summary of your site for AI assistants, served at /llms.txt."
 msgstr ""
 
-#: includes/Modules/Llms/LlmsModule.php:184
-#: assets/js/llms.js:61
+#: includes/Modules/Llms/LlmsModule.php:511
+#: assets/js/llms.js:181
 msgid "llms.txt saved."
 msgstr ""
 
-#: includes/Modules/Llms/LlmsModule.php:228
+#: includes/Modules/Llms/LlmsModule.php:556
 msgid "The scan finished but did not return llms.txt content. Try again later."
 msgstr ""
 
-#: includes/Modules/Llms/LlmsModule.php:235
+#: includes/Modules/Llms/LlmsModule.php:563
 msgid "llms.txt generated from the latest scan and saved."
 msgstr ""
 
-#: includes/Modules/Llms/views/llms-tab.php:20
+#. translators: %s: number of links
+#: includes/Modules/Llms/LlmsModule.php:587
+#, php-format
+msgid "Draft with %s link is ready. Check it, then press Save to publish it."
+msgid_plural "Draft with %s links is ready. Check the list, then press Save to publish it."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of pages
+#: includes/Modules/Llms/LlmsModule.php:593
+#, php-format
+msgid "%s page was left out, because it is not public, is set to noindex or redirects."
+msgid_plural "%s pages were left out, because they are not public, are set to noindex or redirect."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Modules/Llms/LlmsModule.php:598
+msgid "If these pages are public, a firewall is refusing your server's own requests."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:616
+msgid "Your server cannot reach its own home page, so it cannot check what visitors see. Ask your host to allow requests from the server to itself (loopback requests)."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:619
+msgid "Your server is busy, limits requests or answers with an error right now. Wait a few minutes and try again."
+msgstr ""
+
+#. translators: %s: address
+#: includes/Modules/Llms/LlmsModule.php:623
+#, php-format
+msgid "Your home page redirects to %s, which is not the address of this site. Correct the address under Settings, General, then try again."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:626
+msgid "Your home page is set to noindex, so there is nothing to list."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:629
+msgid "All pages answered with the same text. A coming soon page, a maintenance mode or a firewall can be the reason."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:631
+msgid "Your site does not answer public visitors, so there is nothing to list."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:650
+msgid "Unknown setting."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:665
+#: includes/Modules/Llms/LlmsModule.php:979
+msgid "Automatic updates are off."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:669
+msgid "Automatic updates resumed. The file is replaced in the background, at most five minutes after the last build. On a site with few visitors it can take longer."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:681
+msgid "Publish llms-full.txt first."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:684
+msgid "llms-full.txt is being rebuilt in the background."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:706
+msgid "The check of your home page found a problem. The note below the switch says which."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:737
+msgid "llms-full.txt was taken offline, because its pages could not be checked for three days in a row. It comes back with the next check that works."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/Llms/LlmsModule.php:740
+#, php-format
+msgid "llms-full.txt is offline, because its pages were last checked on %s, more than three days ago. It comes back with the next check that works."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:744
+msgid "Automatic updates are off. The file changes only when you save it."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:746
+msgid "The file is not changed while search engine visibility is discouraged under Settings, Reading."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:748
+msgid "Paused. The current file is not changed automatically."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:752
+msgid "A rebuild is scheduled. It runs in the background once your changes have settled, at most once every five minutes. On a site with few visitors it can take longer."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:754
+msgid "The file is rebuilt after the next change to a listed page."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/Llms/LlmsModule.php:757
+#, php-format
+msgid "Last generated on %s."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:761
+msgid "Not published. The address answers with a 404 page."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:763
+msgid "The file is offline while search engine visibility is discouraged under Settings, Reading."
+msgstr ""
+
+#. translators: 1: number of pages, 2: file size, 3: date and time
+#: includes/Modules/Llms/LlmsModule.php:768
+#, php-format
+msgid "%1$s page, %2$s, built on %3$s."
+msgid_plural "%1$s pages, %2$s, built on %3$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of pages
+#: includes/Modules/Llms/LlmsModule.php:775
+#, php-format
+msgid "%s page has little or no readable text."
+msgid_plural "%s pages have little or no readable text."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Modules/Llms/LlmsModule.php:780
+msgid "A new version is being built. The current file stays online until it is ready."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:785
+msgid "The file is being built in the background. The address answers with a 404 page until it is ready."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:787
+msgid "There is no file at the moment. Press \"Rebuild now\" to build it."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/Llms/LlmsModule.php:823
+#, php-format
+msgid "The background task was due on %s and has not started. Usually the scheduled tasks of the site (WP-Cron) are not running. Ask your host, or set up a system cron job that calls wp-cron.php."
+msgstr ""
+
+#. translators: 1: date and time, 2: address of a page, or several
+#: includes/Modules/Llms/LlmsModule.php:838
+#, php-format
+msgid "Left out at the check on %1$s, because the page gave no answer or the check broke off there: %2$s. A later check asks again. If a page stays on this list, repair it or exclude it with the filter ayzeo_llms_exclude_post."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:856
+msgid "No page passed the check, so llms.txt was not changed."
+msgstr ""
+
+#. translators: 1: date and time, 2: address of a page
+#: includes/Modules/Llms/LlmsModule.php:862
+#, php-format
+msgid "Your server gave no answer on %1$s for the page %2$s (timeout, error or request limit). The files stay as they are for now, and the plugin tries again. If only this page gives no answer, it is left out after a few attempts."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/Llms/LlmsModule.php:866
+#, php-format
+msgid "Your server was busy, limited requests or answered with an error on %s, so nothing was changed. The plugin tries again later. If this stays, ask your host whether requests from the server to itself are limited."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/Llms/LlmsModule.php:869
+#, php-format
+msgid "Your server got no answer from its own home page on %s, so nothing was changed. Ask your host to allow requests from the server to itself (loopback requests)."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/Llms/LlmsModule.php:872
+#, php-format
+msgid "Your site refused the check on %s: no page answered your server the way it answers a visitor. A firewall, a login wall or a maintenance mode can be the reason. llms.txt was not changed, and llms-full.txt stays offline until a check works."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/Llms/LlmsModule.php:875
+#, php-format
+msgid "All pages answered the check on %s with the same text. A coming soon page, a maintenance mode or a firewall can be the reason. llms.txt was not changed, and llms-full.txt stays offline until a check works."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/Llms/LlmsModule.php:878
+#, php-format
+msgid "Your site began to refuse the check after some pages on %s, most likely because of a firewall. llms.txt was not changed, and llms-full.txt holds only the pages that answered."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/Llms/LlmsModule.php:881
+#, php-format
+msgid "There was no page to list on %s, so nothing was written. Pages set to noindex and pages for members are left out."
+msgstr ""
+
+#. translators: 1: date and time, 2: address
+#: includes/Modules/Llms/LlmsModule.php:884
+#, php-format
+msgid "On %1$s your home page redirected to %2$s, so it is left out. If that is the address of your site, enter it under Settings, General."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/Llms/LlmsModule.php:887
+#, php-format
+msgid "The last build did not finish (%s), so the file was not changed. The next change to a page or the daily check starts a new one."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/Llms/LlmsModule.php:890
+#, php-format
+msgid "Your home page was set to noindex on %s, so it is left out."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/Modules/Llms/LlmsModule.php:893
+#, php-format
+msgid "Your home page did not answer public visitors on %s. Only pages that did are included."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:982
+msgid "Automatic updates are on. They start once search engine visibility is no longer discouraged under Settings, Reading."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:985
+msgid "Automatic updates are on, but paused: the current file was not generated from this site."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:988
+msgid "Automatic updates are on. The first version is written in the background. On a site with few visitors it can take a while."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:1010
+msgid "llms-full.txt is switched on. It is built once search engine visibility is no longer discouraged under Settings, Reading."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:1013
+msgid "llms-full.txt is being built in the background."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:1019
+msgid "llms-full.txt is no longer published. Your llms.txt still links it, remove that line."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:1021
+msgid "llms-full.txt is no longer published."
+msgstr ""
+
+#: includes/Modules/Llms/LlmsModule.php:1045
+#: includes/Modules/Llms/views/llms-tab.php:30
+msgid "Search engine visibility is discouraged under Settings, Reading, so there are no pages to list."
+msgstr ""
+
+#: includes/Modules/Llms/OtherFiles.php:38
+#, php-format
+msgid "There is a file named llms.txt in the root folder of your site, and the llms.txt feature of %s is on. Visitors most likely get that file, not the one from this tab. Switch the feature off there and delete the file to use this one."
+msgstr ""
+
+#: includes/Modules/Llms/OtherFiles.php:39
+msgid "There is a file named llms.txt in the root folder of your site. Visitors most likely get that file, not the one from this tab. Delete it to use this one."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/Modules/Llms/OtherFiles.php:42
+#, php-format
+msgid "The llms.txt feature of %s is on. It writes a file into the root folder of your site, and visitors then get that file instead of the one from this tab. Switch it off there to use this one."
+msgstr ""
+
+#: includes/Modules/Llms/OtherFiles.php:45
+msgid "The llms.txt module of Rank Math is on as well. Visitors most likely get the file from this tab. Switch the module off in Rank Math so that only one plugin answers."
+msgstr ""
+
+#: includes/Modules/Llms/OtherFiles.php:46
+msgid "The llms.txt module of Rank Math is on. Visitors get its file as long as the editor here is empty."
+msgstr ""
+
+#: includes/Modules/Llms/OtherFiles.php:51
+msgid "There is a file named llms-full.txt in the root folder of your site. Visitors most likely get that file, not the one built here. Delete it to use this one."
+msgstr ""
+
+#. translators: %s: address, for example /llms-full.txt
+#: includes/Modules/Llms/OtherFiles.php:109
+#, php-format
+msgid "Another plugin answers the address %s, so visitors get its text, not the file from this tab. Switch that feature off in the other plugin to use this one."
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:23
 msgid "Editor"
 msgstr ""
 
-#: includes/Modules/Llms/views/llms-tab.php:24
+#: includes/Modules/Llms/views/llms-tab.php:27
 msgid "Pretty permalinks are off, so /llms.txt cannot be served. Enable them under Settings, Permalinks."
 msgstr ""
 
-#: includes/Modules/Llms/views/llms-tab.php:27
-msgid "Markdown content"
+#: includes/Modules/Llms/views/llms-tab.php:36
+msgid "This site has several languages. Files generated from this site list the pages of the default language only."
 msgstr ""
 
-#: includes/Modules/Llms/views/llms-tab.php:28
+#: includes/Modules/Llms/views/llms-tab.php:38
+msgid "Your site has no tagline, so the line that starts with \">\" is a neutral sentence. Replace it with one sentence about what the site offers, or set a tagline under Settings, General and generate again."
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:41
 msgid "# Your site name"
 msgstr ""
 
-#: includes/Modules/Llms/views/llms-tab.php:31
-msgid "Generate from analysis"
+#: includes/Modules/Llms/views/llms-tab.php:44
+msgid "Generate from this site"
 msgstr ""
 
-#: includes/Modules/Llms/views/llms-tab.php:35
-msgid "Connect your Ayzeo project to generate a draft from a platform scan of your home page."
+#: includes/Modules/Llms/views/llms-tab.php:46
+msgid "Get the Ayzeo draft"
 msgstr ""
 
-#: includes/Modules/Llms/views/llms-tab.php:37
-msgid "Generating runs a platform scan of your home page and replaces the content above with the suggested llms.txt."
+#: includes/Modules/Llms/views/llms-tab.php:50
+msgid "\"Generate from this site\" lists your most important pages and newest posts in the editor. For about ten seconds at most it opens them one after another as a visitor who is not logged in, takes the descriptions from what it sees and leaves out pages that are not public. An excerpt that the opened page does not show is not used. Pages it does not get to are listed with the description from your SEO plugin or the excerpt. Check the list and the descriptions before you save: a page that only members can open may be in it, and a description can say more than its page shows. It runs on your server, needs no account and publishes nothing until you press Save."
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:52
+msgid "\"Get the Ayzeo draft\" runs a platform scan of your home page, replaces the content above with the llms.txt Ayzeo suggests and saves it at once."
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:59
+msgid "The llms.txt draft from Ayzeo comes from a deep scan and needs a paid plan or the free trial."
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:77
+msgid "Automatic updates"
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:79
+msgid "Keep llms.txt up to date"
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:80
+msgid "Rebuilds the file from this site after a listed page is published, updated, unpublished or deleted, at most once every five minutes, and once a day. Only pages that answer a visitor who is not logged in are listed. A file you edited by hand is never overwritten."
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:84
+msgid "Automatic updates are paused, because the current llms.txt is not the version generated last. Resume to replace it with a generated one, or switch automatic updates off and keep your text."
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:86
+msgid "Resume and replace the file"
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:87
+msgid "Switch automatic updates off"
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:93
+msgid "DISABLE_WP_CRON is set. Files are built when your system cron calls wp-cron.php."
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:98
+msgid "llms-full.txt"
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:101
+msgid "Publish llms-full.txt"
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:102
+msgid "One file with the full text of the pages a generated llms.txt lists. Your server opens each page as a visitor who is not logged in and copies the main text it gets. Once a day it opens them all again and rebuilds the file, so pages that are no longer public leave it. With automatic updates it also follows your changes. The file cannot be edited."
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:103
+msgid "If pages are open only to certain IP addresses, your server's own address must not be one of them, because the plugin would then copy them. You can exclude single pages with the filter ayzeo_llms_exclude_post."
+msgstr ""
+
+#: includes/Modules/Llms/views/llms-tab.php:106
+msgid "Rebuild now"
 msgstr ""
 
 #: includes/Modules/Overview/DashboardWidget.php:123
 #: includes/Modules/Overview/OverviewModule.php:272
 #: includes/Modules/Overview/Summary.php:38
-#: assets/js/overview.js:337
+#: assets/js/overview.js:324
 msgid "Visibility share"
 msgstr ""
 
 #: includes/Modules/Overview/DashboardWidget.php:124
 #: includes/Modules/Overview/OverviewModule.php:273
 #: includes/Modules/Overview/Summary.php:39
-#: assets/js/overview.js:338
-#: assets/js/overview.js:451
+#: assets/js/overview.js:325
+#: assets/js/overview.js:438
 msgid "Mention rate"
 msgstr ""
 
 #: includes/Modules/Overview/DashboardWidget.php:125
 #: includes/Modules/Overview/OverviewModule.php:274
 #: includes/Modules/Overview/Summary.php:40
-#: assets/js/overview.js:459
+#: assets/js/overview.js:446
 msgid "Citation rate"
 msgstr ""
 
 #: includes/Modules/Overview/DashboardWidget.php:126
 #: includes/Modules/Overview/OverviewModule.php:275
 #: includes/Modules/Overview/Summary.php:41
-#: assets/js/overview.js:339
+#: assets/js/overview.js:326
 msgid "Avg. position"
 msgstr ""
 
@@ -4469,7 +5297,7 @@ msgstr ""
 
 #: includes/Modules/Overview/Summary.php:90
 #: includes/Modules/Overview/views/geo-section.php:67
-#: assets/js/overview.js:340
+#: assets/js/overview.js:327
 msgid "Sentiment"
 msgstr ""
 
@@ -4579,7 +5407,7 @@ msgid "No prompt runs in the selected range"
 msgstr ""
 
 #: includes/Modules/Overview/views/geo-section.php:91
-#: assets/js/overview.js:402
+#: assets/js/overview.js:389
 msgid "Choose a longer range or run your prompts on Ayzeo; the trend appears once a day has results."
 msgstr ""
 
@@ -4648,41 +5476,41 @@ msgstr ""
 msgid "Your robots.txt already declares every bot. Nothing to paste."
 msgstr ""
 
-#: includes/Modules/Robots/RobotsModule.php:242
+#: includes/Modules/Robots/RobotsModule.php:243
 msgid "Saved. The helper is off; robots.txt is left as it is."
 msgstr ""
 
 #. translators: %s: bot names
-#: includes/Modules/Robots/RobotsModule.php:246
+#: includes/Modules/Robots/RobotsModule.php:247
 #, php-format
 msgid "Saved. You block %s, so the platform check \"Allows AI crawlers\" fails for this site."
 msgstr ""
 
-#: includes/Modules/Robots/RobotsModule.php:250
+#: includes/Modules/Robots/RobotsModule.php:251
 msgid "Saved. Paste the block into your robots.txt file; WordPress cannot edit it for you."
 msgstr ""
 
-#: includes/Modules/Robots/RobotsModule.php:252
+#: includes/Modules/Robots/RobotsModule.php:253
 msgid "Saved. Your robots.txt now declares every AI crawler explicitly."
 msgstr ""
 
-#: includes/Modules/Robots/RobotsModule.php:277
+#: includes/Modules/Robots/RobotsModule.php:278
 msgid "The Site Audit is not available in this version yet."
 msgstr ""
 
-#: includes/Modules/Robots/RobotsModule.php:283
+#: includes/Modules/Robots/RobotsModule.php:284
 msgid "Site Audit requested. Open the Site Audit screen to follow it."
 msgstr ""
 
-#: includes/Modules/Robots/RobotsModule.php:290
+#: includes/Modules/Robots/RobotsModule.php:291
 msgid "The platform health check is not available in this version yet."
 msgstr ""
 
-#: includes/Modules/Robots/RobotsModule.php:298
+#: includes/Modules/Robots/RobotsModule.php:299
 msgid "Ayzeo health check requested for your home page. The result appears on the Overview when it is done."
 msgstr ""
 
-#: includes/Modules/Robots/RobotsModule.php:300
+#: includes/Modules/Robots/RobotsModule.php:301
 msgid "Unknown target."
 msgstr ""
 
@@ -4794,6 +5622,55 @@ msgstr ""
 
 #: includes/Upgrade.php:132
 msgid "The plugin tried to create them and failed. Check that the database user may create tables, then reload this page. Missing:"
+msgstr ""
+
+#: assets/js/ai-instructions.js:56
+#: assets/js/llms.js:154
+msgid "The preview appears here while you type."
+msgstr ""
+
+#: assets/js/ai-instructions.js:96
+msgid "Replace the page text?"
+msgstr ""
+
+#: assets/js/ai-instructions.js:97
+msgid "The new text differs from the text in the box. Your WordPress page does not change until you create or update the draft."
+msgstr ""
+
+#: assets/js/ai-instructions.js:98
+#: assets/js/llms.js:260
+msgid "Replace the text"
+msgstr ""
+
+#: assets/js/ai-instructions.js:127
+#: assets/js/indexnow.js:142
+#: assets/js/llms.js:170
+#: assets/js/robots.js:107
+msgid "Saving."
+msgstr ""
+
+#: assets/js/ai-instructions.js:145
+msgid "Replace your changes in WordPress?"
+msgstr ""
+
+#: assets/js/ai-instructions.js:146
+msgid "The page draft was changed in the WordPress editor. Updating replaces its title and content with the text in this box."
+msgstr ""
+
+#: assets/js/ai-instructions.js:147
+msgid "Replace the draft"
+msgstr ""
+
+#: assets/js/ai-instructions.js:159
+msgid "Build or write the page text first."
+msgstr ""
+
+#: assets/js/ai-instructions.js:175
+msgid "Ayzeo is reading your home page and writing. This can take a few minutes."
+msgstr ""
+
+#: assets/js/ai-instructions.js:185
+msgid "The answer took too long. Ayzeo may still be writing. Try again in a minute: a finished draft is then ready and does not count again."
 msgstr ""
 
 #: assets/js/analysis.js:49
@@ -4910,7 +5787,7 @@ msgstr ""
 #: assets/js/audit.js:491
 #: assets/js/indexnow.js:145
 #: assets/js/indexnow.js:146
-#: assets/js/llms.js:60
+#: assets/js/llms.js:180
 #: assets/js/robots.js:110
 #: assets/js/robots.js:111
 msgid "Saved."
@@ -5012,12 +5889,6 @@ msgstr ""
 msgid "The values recorded before the fix are restored."
 msgstr ""
 
-#: assets/js/indexnow.js:142
-#: assets/js/llms.js:54
-#: assets/js/robots.js:107
-msgid "Saving."
-msgstr ""
-
 #: assets/js/indexnow.js:187
 #, js-format
 msgid "(HTTP %s)"
@@ -5089,167 +5960,188 @@ msgstr ""
 msgid "Open Overview"
 msgstr ""
 
-#: assets/js/llms.js:40
-msgid "The preview appears here while you type."
+#: assets/js/llms.js:80
+msgid "Reload to see the current state."
 msgstr ""
 
-#: assets/js/llms.js:76
+#: assets/js/llms.js:200
 msgid "Scanning your home page. This takes 30 seconds to a few minutes."
 msgstr ""
 
-#: assets/js/llms.js:81
+#: assets/js/llms.js:206
 msgid "Generated."
 msgstr ""
 
-#: assets/js/llms.js:82
+#: assets/js/llms.js:207
 msgid "llms.txt generated."
 msgstr ""
 
-#: assets/js/llms.js:97
+#: assets/js/llms.js:224
+#: assets/js/llms.js:331
 msgid "Replace the current llms.txt?"
 msgstr ""
 
-#: assets/js/llms.js:98
+#: assets/js/llms.js:225
 msgid "Generating runs a platform scan of your home page and replaces the editor content with the suggested file. It is saved immediately."
 msgstr ""
 
-#: assets/js/llms.js:99
+#: assets/js/llms.js:226
 msgid "Generate and replace"
 msgstr ""
 
-#: assets/js/overview.js:152
-#: assets/js/overview.js:543
+#: assets/js/llms.js:251
+msgid "Checking your published pages. This can take about ten seconds."
+msgstr ""
+
+#: assets/js/llms.js:258
+msgid "Replace the text in the editor?"
+msgstr ""
+
+#: assets/js/llms.js:259
+msgid "The new draft differs from the text in the editor. Your published llms.txt does not change until you press Save."
+msgstr ""
+
+#: assets/js/llms.js:332
+msgid "The published file is replaced with a version generated from this site. Copy your text first if you want to keep it."
+msgstr ""
+
+#: assets/js/llms.js:333
+msgid "Resume and replace"
+msgstr ""
+
+#: assets/js/overview.js:141
+#: assets/js/overview.js:530
 msgid "Unavailable"
 msgstr ""
 
-#: assets/js/overview.js:255
+#: assets/js/overview.js:242
 msgid "Run your prompts to collect data."
 msgstr ""
 
-#: assets/js/overview.js:257
+#: assets/js/overview.js:244
 msgid "Not enough days for a trend yet."
 msgstr ""
 
-#: assets/js/overview.js:277
-#: assets/js/overview.js:343
+#: assets/js/overview.js:264
+#: assets/js/overview.js:330
 msgid "Positive, neutral and negative mentions"
 msgstr ""
 
-#: assets/js/overview.js:282
+#: assets/js/overview.js:269
 #, js-format
 msgid "%1$s positive, %2$s neutral, %3$s negative"
 msgstr ""
 
-#: assets/js/overview.js:283
+#: assets/js/overview.js:270
 msgid "No sentiment data yet."
 msgstr ""
 
-#: assets/js/overview.js:315
+#: assets/js/overview.js:302
 msgid "You"
 msgstr ""
 
-#: assets/js/overview.js:330
+#: assets/js/overview.js:317
 msgid "No prompt runs in the selected range, so there is no ranking for it. Choose a longer range or run your prompts on Ayzeo."
 msgstr ""
 
-#: assets/js/overview.js:331
+#: assets/js/overview.js:318
 msgid "No competitor data yet. Run your prompts to build the ranking."
 msgstr ""
 
-#: assets/js/overview.js:336
+#: assets/js/overview.js:323
 msgid "Brand"
 msgstr ""
 
-#: assets/js/overview.js:350
+#: assets/js/overview.js:337
 msgid "No data"
 msgstr ""
 
 #. translators: %s: ranking metric label
-#: assets/js/overview.js:356
+#: assets/js/overview.js:343
 #, js-format
 msgid "Ranked by %s on Ayzeo."
 msgstr ""
 
-#: assets/js/overview.js:399
+#: assets/js/overview.js:386
 #, js-format
 msgid "The KPI tiles show the latest results from %s instead. Choose a longer range or run your prompts on Ayzeo."
 msgstr ""
 
-#: assets/js/overview.js:400
+#: assets/js/overview.js:387
 msgid "The KPI tiles show the latest results instead. Choose a longer range or run your prompts on Ayzeo."
 msgstr ""
 
 #. translators: %s: number of days
-#: assets/js/overview.js:421
+#: assets/js/overview.js:408
 #, js-format
 msgid "%s day with data"
 msgid_plural "%s days with data"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/js/overview.js:443
+#: assets/js/overview.js:430
 msgid "Visibility rate"
 msgstr ""
 
-#: assets/js/overview.js:500
+#: assets/js/overview.js:487
 #, js-format
 msgid "Top %1$s of %2$s tracked prompts by visibility."
 msgstr ""
 
-#: assets/js/overview.js:501
+#: assets/js/overview.js:488
 msgid "No prompts tracked yet."
 msgstr ""
 
-#: assets/js/overview.js:504
+#: assets/js/overview.js:491
 msgid "Add prompts on Ayzeo to track how AI assistants answer them."
 msgstr ""
 
-#: assets/js/overview.js:511
+#: assets/js/overview.js:498
 msgid "Mentioned"
 msgstr ""
 
-#: assets/js/overview.js:514
+#: assets/js/overview.js:501
 msgid "Cited"
 msgstr ""
 
-#: assets/js/overview.js:517
+#: assets/js/overview.js:504
 msgid "Not mentioned"
 msgstr ""
 
-#: assets/js/overview.js:517
+#: assets/js/overview.js:504
 msgid "Not run yet"
 msgstr ""
 
-#: assets/js/overview.js:521
+#: assets/js/overview.js:508
 #, js-format
 msgid "Visibility %1$s, last run %2$s."
 msgstr ""
 
-#: assets/js/overview.js:523
+#: assets/js/overview.js:510
 #, js-format
 msgid "Visibility %s, not run yet."
 msgstr ""
 
 #. translators: %s: error message
-#: assets/js/overview.js:611
+#: assets/js/overview.js:598
 #, js-format
 msgid "The KPIs could not be loaded. %s"
 msgstr ""
 
 #. translators: %s: error message
-#: assets/js/overview.js:617
+#: assets/js/overview.js:604
 #, js-format
 msgid "The trend could not be loaded. %s"
 msgstr ""
 
 #. translators: %s: error message
-#: assets/js/overview.js:623
+#: assets/js/overview.js:610
 #, js-format
 msgid "The prompt snapshot could not be loaded. %s"
 msgstr ""
 
 #. translators: %s: time
-#: assets/js/overview.js:640
+#: assets/js/overview.js:627
 #, js-format
 msgid "Updated %s."
 msgstr ""

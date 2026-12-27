@@ -3,10 +3,11 @@
  * Page report (drawer body).
  *
  * @package AyzeoGeoSeo
- * @var array $data report (Report::build()), deep_scan, connected, scanned
+ * @var array $data report (Report::build()), deep_scan, connected, free, billing_url, scanned
  */
 
 use Ayzeo\WP\Admin\Icons;
+use Ayzeo\WP\Admin\View;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -196,6 +197,17 @@ $chip_for = static function ( $severity ) {
 		<section class="ayzeo-audit-group ayzeo-audit-platform">
 			<h3 class="ayzeo-card__subtitle ayzeo-audit-group__title"><?php Icons::render( 'spark' ); ?> <?php esc_html_e( 'Ayzeo says', 'ayzeo-geo-seo' ); ?></h3>
 			<p class="ayzeo-text-muted ayzeo-text-small"><?php esc_html_e( 'No platform scan of this URL is stored yet. A deep scan adds the AI content checks, Core Web Vitals and generated snippets to this report.', 'ayzeo-geo-seo' ); ?></p>
+			<?php
+			if ( $data['free'] ) {
+				View::partial(
+					'plan-note',
+					array(
+						'text' => __( 'Deep scans need a paid plan or the free trial.', 'ayzeo-geo-seo' ),
+						'href' => $data['billing_url'],
+					)
+				);
+			}
+			?>
 		</section>
 	<?php endif; ?>
 

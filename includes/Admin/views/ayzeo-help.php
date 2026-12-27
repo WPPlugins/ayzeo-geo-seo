@@ -25,14 +25,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 					<span class="ayzeo-step__num">1</span>
 					<div class="ayzeo-step__body">
 						<strong><?php esc_html_e( 'Use the free tools', 'ayzeo-geo-seo' ); ?></strong>
-						<p><?php esc_html_e( 'The llms.txt editor, the Site Audit and the indexing tools run on your server and need no account.', 'ayzeo-geo-seo' ); ?></p>
+						<p><?php esc_html_e( 'The Site Audit, the llms.txt editor, the AI instructions page form and the indexing tools run on your server and need no account.', 'ayzeo-geo-seo' ); ?></p>
 					</div>
 				</li>
 				<li class="ayzeo-step">
 					<span class="ayzeo-step__num">2</span>
 					<div class="ayzeo-step__body">
 						<strong><?php esc_html_e( 'Create an Ayzeo project', 'ayzeo-geo-seo' ); ?></strong>
-						<p><?php esc_html_e( 'Sign up on ayzeo.com, add your website as a project and pick a plan or start the free trial.', 'ayzeo-geo-seo' ); ?></p>
+						<p><?php esc_html_e( 'Sign up on ayzeo.com and add your website as a project.', 'ayzeo-geo-seo' ); ?> <?php esc_html_e( 'A free account is enough for the AI draft of your AI instructions page. Deep scans, AI queries and content pages need a paid plan or the free trial.', 'ayzeo-geo-seo' ); ?></p>
 					</div>
 				</li>
 				<li class="ayzeo-step">
@@ -66,7 +66,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 			</div>
 			<p><?php esc_html_e( 'This plugin talks to two services. Nothing is sent before you enable the related feature.', 'ayzeo-geo-seo' ); ?></p>
 			<h3 class="ayzeo-card__subtitle"><?php esc_html_e( 'Ayzeo API (ayzeo.com)', 'ayzeo-geo-seo' ); ?></h3>
-			<p><?php esc_html_e( 'Used only after you save an API token. Sent: the token, the URLs you scan, the questions you ask AI models and the topics you generate content for, plus the plugin version. Ayzeo is a service of Fyrma Inc.', 'ayzeo-geo-seo' ); ?></p>
+			<p><?php esc_html_e( 'Used only after you save an API token. Sent: the token, the URLs you scan, the questions you ask AI models, the topics you generate content for and your request for an AI draft of the AI instructions page, plus the plugin version and your site address. Ayzeo is a service of Fyrma Inc.', 'ayzeo-geo-seo' ); ?></p>
 			<p>
 				<a class="ayzeo-link ayzeo-link--external" href="https://ayzeo.com/terms" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Terms of service', 'ayzeo-geo-seo' ); ?> <?php Icons::render( 'external' ); ?></a>
 				<a class="ayzeo-link ayzeo-link--external ayzeo-ml-16" href="https://ayzeo.com/privacy" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Privacy policy', 'ayzeo-geo-seo' ); ?> <?php Icons::render( 'external' ); ?></a>

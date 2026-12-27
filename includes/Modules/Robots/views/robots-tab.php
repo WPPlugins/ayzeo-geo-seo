@@ -92,7 +92,7 @@ $majors_blocked = array_values( array_intersect( $data['majors'], $data['blocked
 				<span class="ayzeo-status" id="ayzeo-robots-status" role="status" aria-live="polite"></span>
 				<span class="ayzeo-grow"></span>
 				<button type="button" class="ayzeo-btn ayzeo-btn--secondary" data-ayzeo-action="robots-rerun" data-target="audit"><?php Icons::render( 'refresh' ); ?> <?php esc_html_e( 'Re-run Site Audit', 'ayzeo-geo-seo' ); ?></button>
-				<?php if ( $data['connected'] ) : ?>
+				<?php if ( $data['health_check'] ) : ?>
 					<button type="button" class="ayzeo-btn ayzeo-btn--ghost" data-ayzeo-action="robots-rerun" data-target="health"><?php Icons::render( 'spark' ); ?> <?php esc_html_e( 'Re-run Ayzeo health check', 'ayzeo-geo-seo' ); ?></button>
 				<?php endif; ?>
 			</div>

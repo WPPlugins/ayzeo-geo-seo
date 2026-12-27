@@ -245,6 +245,7 @@ final class Settings extends Screen {
 			'limits'       => array(
 				'ai_queries' => $project->limit_summary( 'aiQueriesPerDay', 'aiQueriesUsedToday' ),
 				'scans'      => $project->limit_summary( 'advancedScansPerDay', 'advancedScansUsedToday' ),
+				'drafts'     => $project->limit_summary( 'aiInstructionsDraftsPerDay', 'aiInstructionsDraftsUsedToday' ),
 			),
 			'models'       => array(
 				'enabled'  => $project->enabled_models(),

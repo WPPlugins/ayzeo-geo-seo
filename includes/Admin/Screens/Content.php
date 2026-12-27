@@ -104,6 +104,8 @@ final class Content extends Screen {
 		$project = $this->project();
 		$data    = array(
 			'connected'      => $project->is_connected(),
+			'is_free'        => $project->is_free(),
+			'billing_url'    => $project->deep_link( 'billing' ),
 			'settings_url'   => Menu::url( 'ayzeo-settings' ),
 			'trial_url'      => $project->deep_link( 'trial' ),
 			'dashboard_url'  => $project->deep_link( 'dashboard' ),

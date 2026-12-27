@@ -3,14 +3,14 @@
 Tested up to: 7.2
 Requires at least: 6.5
 Requires PHP: 7.4
-Stable tag: 1.2.6
+Stable tag: 1.3.0
 License: GPLv2 or later
 
 WordPress plugin "Ayzeo GEO" (slug `ayzeo-geo-seo`). Analyze SEO and AI readiness, run AI visibility queries, and generate optimized content pages.
 
 ## Features
 
-The plugin has two halves. Everything in the first half runs on your own server without an Ayzeo account; the second half needs a project on [ayzeo.com](https://ayzeo.com).
+The plugin has two halves. Everything in the first half runs on your own server without an Ayzeo account; the second half needs a project on [ayzeo.com](https://ayzeo.com). The AI draft works with a free Ayzeo account, the rest needs a paid plan or the free trial.
 
 ### Without an account
 
@@ -18,9 +18,15 @@ The plugin has two halves. Everything in the first half runs on your own server 
 - **One click fixes**: JSON-LD from your own content, meta description and Open Graph fallbacks when no SEO plugin provides them, and an alt text helper. Fixes are previewed and revertible.
 - **IndexNow**: automatic submission of new, updated, unpublished and deleted URLs to Bing and the other IndexNow engines, with key file handling, a background queue with retries, a submission log and coexistence detection for Yoast, Rank Math, AIOSEO, SEOPress and the Microsoft IndexNow plugin.
 - **AI crawler policy**: an explicit robots.txt policy for the 18 AI crawlers Ayzeo tracks, or a paste block when a physical robots.txt exists.
-- **llms.txt**: editor with live preview, served at `/llms.txt` exactly as written.
+- **llms.txt**: a draft generated from your published pages and posts as a visitor sees them, an editor with live preview, served at `/llms.txt` exactly as saved. Optional automatic updates that pause when you edited the file by hand.
+- **llms-full.txt**: optional second file with the full text of the listed pages as a visitor who is not logged in sees them, built in the background and served at `/llms-full.txt`.
+- **AI instructions page**: a guided form whose answers become the page text (editable Markdown with preview), saved as a WordPress page draft at `/ai-instructions`. The plugin never publishes it and never changes a page it did not create.
 
-### With an Ayzeo project
+### With a free Ayzeo account
+
+- "Draft with Ayzeo": Ayzeo reads the home page of the project and writes a first draft of the AI instructions page, with a daily limit.
+
+### With a paid Ayzeo plan or the free trial
 
 - Deep scans with AI specific checks and suggested meta tags, JSON-LD and llms.txt content to apply in one click.
 - AI visibility queries: ask a question and see how an AI engine answers it and which sources it opened.
@@ -67,7 +73,7 @@ The wp.org listing text lives in `readme.txt`; this file is the developer facing
 
 ### Step 1: Create Ayzeo Account
 1. Visit [ayzeo.com](https://ayzeo.com)
-2. Create an account (connecting the plugin needs a paid plan or the free trial)
+2. Create an account (a free account is enough for the AI draft of the AI instructions page; deep scans, AI queries and content pages need a paid plan or the free trial)
 3. Create a new project for your website
 
 ### Step 2: Generate API Token
@@ -88,7 +94,7 @@ The plugin adds an **Ayzeo** menu with six screens:
 
 - **Overview**: connection state, technical score of the latest platform scan, site audit and IndexNow status, and the GEO KPIs on Pro plans.
 - **Site Audit**: run the local audit, read page reports and apply fixes.
-- **Indexing and Crawlers**: IndexNow, the AI crawler policy and the llms.txt editor as tabs.
+- **Indexing and Crawlers**: IndexNow, the AI crawler policy and llms.txt (generator, editor, automatic updates, llms-full.txt) and the AI instructions page builder as tabs.
 - **AI Content**: AI visibility queries, content generation and post creation (connected projects).
 - **Settings**: API token, plan and daily limits, preferences, diagnostics with a copyable debug report.
 - **Help**: getting started, the external services the plugin talks to, and support contacts.
@@ -161,6 +167,14 @@ The plugin is organised in modules (`includes/Modules/*`) on top of a small foun
 
 ## Changelog
 
+### Version 1.3.0
+- Module `Llms` rebuilt: "Generate from this site" (`Generator::draft()`), automatic updates of llms.txt with a hand-edit guard (`PostWatcher`, `Scheduler`, `Rebuild`, `State`) and `/llms-full.txt` (`FullBuilder`). No account and no AI service are involved.
+- Probe design: every page is fetched from the site's own URL as an anonymous visitor (`Llms\Probe`: no cookies, no login data, no redirects), and titles, descriptions and texts of the automatic files come from that answer, never from `post_content`. A page that turns the visitor away is left out; when the server gives no answer, the run tries again and leaves the page out only while the rest of the site still answers.
+- New module `AiInstructions`: a form whose answers become the page text, converted to blocks and saved as a page draft with the slug `ai-instructions`. The plugin never publishes it.
+- "Draft with Ayzeo" calls the platform route `POST /api/ai-instructions-draft` (`Client::create_ai_instructions_draft()`). The token of a free Ayzeo account is admitted for this route, `GET /api/project-info` and `GET /api/ai-crawlers` only; every other route answers 402, and the screens show the plan message instead of the button (`ProjectInfo::is_free()`).
+- Filters: `ayzeo_llms_post_types`, `ayzeo_llms_exclude_post`, `ayzeo_llms_max_links`, `ayzeo_llms_full_page_chars`, `ayzeo_llms_full_max_bytes`.
+- Translations: the template is generated with `wp i18n make-pot --ignore-domain`, because the JavaScript wrapper passes no text domain at the call site.
+
 ### Version 1.2.6
 - Deep scan results: the platform check `has_content_in_source` is listed in the AI readiness group as "Content in Page Source" with its evidence (verdict, both word counts, share, what the source lacks); verdict `partial` is the row status `warn`, announced as "partly passed". A check the rulebook does not carry needs its group, label and evidence in `Modules/Analysis/Results.php`.
 - Audit catalogue: the copy of `has_explicit_ai_bot_policy` no longer claims that wildcard rules are not respected by every crawler (AYZEO-1130).
@@ -220,12 +234,13 @@ This plugin connects to the [Ayzeo](https://ayzeo.com) API to provide SEO analys
 
 ### What data is sent and when
 
-All requests are authenticated using an API token that the site administrator configures in the plugin settings. The following data is transmitted:
+All requests are authenticated using an API token that the site administrator configures in the plugin settings, and carry the plugin version and the site address in their headers. The following data is transmitted:
 
 - **Token validation** (when saving or testing the API token): The API token is sent to verify it is valid and to retrieve the associated project name and domain.
 - **Website analysis** (when the user clicks "Run Analysis"): The URL of the page being analyzed is sent.
 - **AI visibility query** (when the user clicks "Run AI Query"): The search query text entered by the user is sent.
 - **Content generation** (when the user clicks "Generate Content"): The content topic or keywords entered by the user are sent.
+- **AI instructions page draft** (`POST /api/ai-instructions-draft`, when the user clicks "Draft with Ayzeo"): the token, the plugin version and the site address, no page content. Ayzeo then reads the public home page of the connected project.
 - **Fetch analysis result** (when the user views a previous analysis): The analysis ID is sent to retrieve stored results.
 
 No user personal data, visitor data, or tracking information is collected or transmitted. Only project-related data explicitly entered by the site administrator is sent.

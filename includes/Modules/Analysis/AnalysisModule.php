@@ -539,7 +539,8 @@ final class AnalysisModule extends Module {
 			return $config;
 		}
 		$jobs = array();
-		foreach ( $this->jobs()->pending() as $job ) {
+		// The platform does not answer for jobs of a free project, so none is resumed.
+		foreach ( $this->project()->is_free() ? array() : $this->jobs()->pending() as $job ) {
 			$jobs[] = Jobs::for_browser( $job );
 		}
 		$config['analysis'] = array(
@@ -566,6 +567,7 @@ final class AnalysisModule extends Module {
 			return;
 		}
 		$home = home_url( '/' );
+		$free = $this->project()->is_free();
 		View::render(
 			'technical-score-card',
 			array(
@@ -573,22 +575,24 @@ final class AnalysisModule extends Module {
 				'recent'      => $this->store()->recent( 5 ),
 				'home'        => $home,
 				'link'        => $this->project()->deep_link( 'analyses' ),
-				'pending_job' => Jobs::for_browser( $this->jobs()->pending_for_url( UrlNormalizer::to_project_domain( $home, $this->project()->domain() ) ) ),
+				'pending_job' => $free ? null : Jobs::for_browser( $this->jobs()->pending_for_url( UrlNormalizer::to_project_domain( $home, $this->project()->domain() ) ) ),
 				'limits'      => $this->scan_limits(),
+				'free'        => $free,
+				'billing_url' => $this->project()->deep_link( 'billing' ),
 			),
 			__DIR__ . '/views'
 		);
 	}
 
 	/**
-	 * Adds "Deep scan with Ayzeo" to list table rows when connected.
+	 * Adds "Deep scan with Ayzeo" to list table rows when the plan includes it.
 	 *
 	 * @param array    $actions Row actions.
 	 * @param \WP_Post $post    Post.
 	 * @return array
 	 */
 	public function row_actions( $actions, $post ) {
-		if ( ! current_user_can( Ajax::capability() ) || ! $this->project()->is_connected() ) {
+		if ( ! current_user_can( Ajax::capability() ) || ! $this->project()->is_connected() || $this->project()->is_free() ) {
 			return $actions;
 		}
 		if ( 'publish' !== $post->post_status || ! is_post_type_viewable( $post->post_type ) ) {
@@ -723,6 +727,8 @@ final class AnalysisModule extends Module {
 			$payload['message'] = __( 'The scan is taking longer than ten minutes. Check the analyses on Ayzeo later.', 'ayzeo-geo-seo' );
 		} elseif ( 'skipped' === $payload['status'] ) {
 			$payload['message'] = __( 'Ayzeo skipped this scan. Try again later.', 'ayzeo-geo-seo' );
+		} elseif ( ErrorMapper::PLAN_REQUIRED === $error ) {
+			$payload['message'] = ErrorMapper::message_for_code( $error );
 		} elseif ( 'failed' === $payload['status'] && $payload['terminal'] ) {
 			$payload['message'] = __( 'The deep scan failed on Ayzeo. Try again in a few minutes.', 'ayzeo-geo-seo' );
 		} elseif ( '' !== $error && '' === $message ) {

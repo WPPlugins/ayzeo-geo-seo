@@ -168,7 +168,7 @@
 			el.__ayzeoCloseTimer = null;
 		}
 		el.hidden = false;
-		el.__ayzeoOpener = document.activeElement;
+		el.__ayzeoOpener = opts.returnFocus || document.activeElement;
 		el.__ayzeoOnClose = opts.onClose || null;
 		void el.offsetWidth; // style recalc so the open transition plays
 		el.classList.add( 'is-open' );
@@ -312,7 +312,7 @@
 					finish( button.getAttribute( 'data-ayzeo-confirm' ) === 'yes' );
 				}
 			} );
-			openOverlay( el, 'modal', { onClose: function () { finish( false ); } } );
+			openOverlay( el, 'modal', { returnFocus: opts.returnFocus, onClose: function () { finish( false ); } } );
 		} );
 	}
 
@@ -453,6 +453,11 @@
 	function errorToast( error ) {
 		var message = error && error.message ? error.message : __( 'Something went wrong.' );
 		var upgrade = error && error.data && error.data.upgradeUrl ? String( error.data.upgradeUrl ) : '';
+		var links = ( window.ayzeoConfig || {} ).deepLinks || {};
+		if ( ! upgrade && error && error.code === 'plan_required' && links.billing ) {
+			// The platform's 402 carries no link.
+			upgrade = String( links.billing );
+		}
 		if ( upgrade && /^https?:\/\//i.test( upgrade ) ) {
 			return toast( message, 'error', { html: escapeHtml( message ) + ' <a href="' + escapeHtml( upgrade ) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml( __( 'See plans' ) ) + '</a>' } );
 		}
@@ -468,6 +473,33 @@
 		el.textContent = message;
 		el.hidden = ! message;
 	}
+
+	/* ---------- Stale project info ---------- */
+
+	/**
+	 * Reads the project info again when the stored copy is old, so that an
+	 * upgrade unlocks every screen. Reloads only when the plan changed, and not
+	 * once someone started to work on the page or on a WordPress screen.
+	 */
+	function refreshStaleProject() {
+		var config = window.ayzeoConfig || {};
+		if ( ! config.connected || ! config.projectStale || ! window.ayzeoApi ) {
+			return;
+		}
+		var touched = false;
+		[ 'input', 'click' ].forEach( function ( name ) {
+			document.addEventListener( name, function () {
+				touched = true;
+			}, true );
+		} );
+		window.ayzeoApi.post( 'ayzeo_refresh_project' ).then( function ( data ) {
+			var plan = data.project && data.project.plan ? data.project.plan : '';
+			if ( config.screen && ! touched && plan && config.project && plan !== config.project.plan ) {
+				window.location.reload();
+			}
+		} ).catch( function () {} );
+	}
+	refreshStaleProject();
 
 	window.ayzeoUI = {
 		toast: toast,

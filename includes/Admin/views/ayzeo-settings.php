@@ -59,6 +59,9 @@ $diag     = $data['diagnostics'];
 							<?php if ( '' !== $data['limits']['scans'] ) : ?>
 								<span class="ayzeo-text-muted"><?php esc_html_e( 'Platform scans:', 'ayzeo-geo-seo' ); ?></span> <?php echo esc_html( $data['limits']['scans'] ); ?>
 							<?php endif; ?>
+							<?php if ( '' !== $data['limits']['drafts'] ) : ?>
+								<br><span class="ayzeo-text-muted"><?php esc_html_e( 'AI instructions page drafts:', 'ayzeo-geo-seo' ); ?></span> <?php echo esc_html( $data['limits']['drafts'] ); ?>
+							<?php endif; ?>
 						</dd>
 					<?php endif; ?>
 					<?php if ( ! empty( $data['models']['enabled'] ) ) : ?>
@@ -91,7 +94,7 @@ $diag     = $data['diagnostics'];
 				<hr class="ayzeo-hr">
 			<?php else : ?>
 				<ol class="ayzeo-steps ayzeo-steps--compact">
-					<li class="ayzeo-step"><span class="ayzeo-step__num">1</span><div class="ayzeo-step__body"><strong><?php esc_html_e( 'Create an account on ayzeo.com and add your website as a project.', 'ayzeo-geo-seo' ); ?></strong><p><?php esc_html_e( 'Connecting needs a paid plan or the free trial.', 'ayzeo-geo-seo' ); ?></p></div></li>
+					<li class="ayzeo-step"><span class="ayzeo-step__num">1</span><div class="ayzeo-step__body"><strong><?php esc_html_e( 'Create an account on ayzeo.com and add your website as a project.', 'ayzeo-geo-seo' ); ?></strong><p><?php esc_html_e( 'A free account is enough for the AI draft of your AI instructions page. Deep scans, AI queries and content pages need a paid plan or the free trial.', 'ayzeo-geo-seo' ); ?></p></div></li>
 					<li class="ayzeo-step"><span class="ayzeo-step__num">2</span><div class="ayzeo-step__body"><strong><?php esc_html_e( 'Open Project settings, API tokens and create a token.', 'ayzeo-geo-seo' ); ?></strong></div></li>
 					<li class="ayzeo-step"><span class="ayzeo-step__num">3</span><div class="ayzeo-step__body"><strong><?php esc_html_e( 'Paste the token below, test it and save.', 'ayzeo-geo-seo' ); ?></strong></div></li>
 				</ol>

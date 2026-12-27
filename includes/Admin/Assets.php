@@ -204,7 +204,8 @@ final class Assets {
 			'connected'         => $project->is_connected(),
 			'isPro'             => $project->is_pro(),
 			'knowsPlan'         => $project->knows_plan(),
-			'projectStale'      => $project->is_connected() && $project->is_stale( DAY_IN_SECONDS ),
+			// Read by shared/ui.js, which refreshes the stored project info.
+			'projectStale'      => $project->needs_refresh(),
 			'project'           => array(
 				'name'      => $info['name'],
 				'domain'    => $info['domain'],

@@ -33,6 +33,13 @@ final class ErrorMapper {
 	const SERVER_ERROR     = 'server_error';
 	const CONFLICT         = 'conflict';
 
+	// POST /ai-instructions-draft.
+	const PAGE_UNREADABLE   = 'page_unreadable';
+	const FREE_BUDGET       = 'free_budget_reached';
+	const DRAFT_FAILED      = 'draft_failed';
+	const DRAFT_IN_PROGRESS = 'draft_in_progress';
+	const EMAIL_UNVERIFIED  = 'email_unverified';
+
 	/**
 	 * Codes the platform may send in its envelope.
 	 *
@@ -45,6 +52,11 @@ final class ErrorMapper {
 		self::NOT_FOUND,
 		self::VALIDATION,
 		self::UPSTREAM,
+		self::PAGE_UNREADABLE,
+		self::FREE_BUDGET,
+		self::DRAFT_FAILED,
+		self::DRAFT_IN_PROGRESS,
+		self::EMAIL_UNVERIFIED,
 	);
 
 	/**
@@ -120,7 +132,7 @@ final class ErrorMapper {
 	public static function message_for_code( $code ) {
 		switch ( $code ) {
 			case self::PLAN_REQUIRED:
-				return __( 'Connecting needs a paid Ayzeo plan or the free trial. Start a trial or upgrade on ayzeo.com, then try again.', 'ayzeo-geo-seo' );
+				return __( 'This needs a paid Ayzeo plan or the free trial. Start a trial or upgrade on ayzeo.com, then try again.', 'ayzeo-geo-seo' );
 			case self::DAILY_LIMIT:
 				return __( 'The daily limit for this action has been reached. It resets at midnight UTC.', 'ayzeo-geo-seo' );
 			case self::DOMAIN_MISMATCH:
@@ -147,6 +159,16 @@ final class ErrorMapper {
 				return __( 'Ayzeo is already working on this. Wait for it to finish and try again.', 'ayzeo-geo-seo' );
 			case self::SERVER_ERROR:
 				return __( 'Ayzeo answered with a server error. Try again in a few minutes.', 'ayzeo-geo-seo' );
+			case self::PAGE_UNREADABLE:
+				return __( 'Ayzeo could not read your home page. It may be blocked, empty or behind a login. Check that it opens for everyone, then try again.', 'ayzeo-geo-seo' );
+			case self::FREE_BUDGET:
+				return __( 'The free drafts for today are used up across all free accounts. Try again after midnight UTC, or build the text from your own answers.', 'ayzeo-geo-seo' );
+			case self::DRAFT_FAILED:
+				return __( 'Ayzeo could not write the draft. Try again in a few minutes.', 'ayzeo-geo-seo' );
+			case self::DRAFT_IN_PROGRESS:
+				return __( 'A draft is being written for this project or was interrupted. Try again in a few minutes.', 'ayzeo-geo-seo' );
+			case self::EMAIL_UNVERIFIED:
+				return __( 'The owner of the Ayzeo account must confirm its email address first. The confirmation link is in the welcome email and can be sent again from ayzeo.com. Then try again.', 'ayzeo-geo-seo' );
 		}
 		return __( 'The request to Ayzeo failed. Try again later.', 'ayzeo-geo-seo' );
 	}
@@ -172,6 +194,11 @@ final class ErrorMapper {
 			self::INVALID_RESPONSE,
 			self::CONFLICT,
 			self::SERVER_ERROR,
+			self::PAGE_UNREADABLE,
+			self::FREE_BUDGET,
+			self::DRAFT_FAILED,
+			self::DRAFT_IN_PROGRESS,
+			self::EMAIL_UNVERIFIED,
 		);
 		$map   = array();
 		foreach ( $codes as $code ) {

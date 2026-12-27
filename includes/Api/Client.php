@@ -27,9 +27,19 @@ final class Client {
 	const DEFAULT_TIMEOUT = 30;
 
 	/**
+	 * Timeout for reading the project info again, which pages do in the background.
+	 */
+	const REFRESH_TIMEOUT = 10;
+
+	/**
 	 * Timeout for the synchronous platform scan (LLM plus Browserless).
 	 */
 	const SCAN_TIMEOUT = 300;
+
+	/**
+	 * Timeout for the AI instructions page draft (page read plus model call).
+	 */
+	const DRAFT_TIMEOUT = 240;
 
 	/**
 	 * Transient cache.
@@ -117,7 +127,7 @@ final class Client {
 	 *
 	 * @param string     $method HTTP method.
 	 * @param string     $path   Path relative to the API base, starting with "/".
-	 * @param array|null $body   JSON body for POST/PUT/PATCH.
+	 * @param array|object|null $body JSON body for POST/PUT/PATCH.
 	 * @param array      $opts   Options: timeout (int), query (array), budget (bool, default true),
 	 *                           raw (bool: a 2xx non-JSON body is returned as data.body with data.content_type).
 	 * @return Response
@@ -194,8 +204,26 @@ final class Client {
 		if ( '' === $error && isset( $decoded['message'] ) && is_string( $decoded['message'] ) ) {
 			$error = $decoded['message'];
 		}
+		if ( ErrorMapper::PLAN_REQUIRED === $code ) {
+			$this->recheck_plan( $path );
+		}
 		$this->record_call( $path, $status, $code );
 		return Response::failure( $status, $code, $error, $decoded );
+	}
+
+	/**
+	 * A call answered plan_required although the stored plan is a paid one (a
+	 * trial that ended): reads the project info again, at most once an hour.
+	 *
+	 * @param string $path Path of the refused call.
+	 * @return void
+	 */
+	private function recheck_plan( $path ) {
+		if ( null !== $this->token_override || '/project-info' === $path || ! $this->project->is_connected() || $this->project->is_free() || get_transient( ProjectInfo::PLAN_RECHECK ) ) {
+			return;
+		}
+		set_transient( ProjectInfo::PLAN_RECHECK, 1, HOUR_IN_SECONDS );
+		$this->refresh_project_info();
 	}
 
 	/**
@@ -216,25 +244,32 @@ final class Client {
 	 * GET /project-info. Does not store the result; see refresh_project_info().
 	 *
 	 * @param bool $use_cache Read through the 15 minute cache.
+	 * @param int  $timeout   Timeout in seconds of an uncached call.
 	 * @return Response
 	 */
-	public function project_info( $use_cache = true ) {
+	public function project_info( $use_cache = true, $timeout = self::DEFAULT_TIMEOUT ) {
 		if ( ! $use_cache || null !== $this->token_override ) {
-			return $this->request( 'GET', '/project-info' );
+			return $this->request( 'GET', '/project-info', null, array( 'timeout' => $timeout ) );
 		}
 		return $this->cached( 'project_info:self', Cache::TTL_PROJECT_INFO, 'GET', '/project-info' );
 	}
 
 	/**
-	 * Fetches project info from the platform and stores it.
+	 * Fetches project info from the platform and stores it. The five minute
+	 * wait starts before the call: while the platform does not answer, every
+	 * page opened meanwhile would hold another PHP worker.
 	 *
 	 * @return Response
 	 */
 	public function refresh_project_info() {
-		$response = $this->project_info( false );
+		if ( null === $this->token_override ) {
+			set_transient( ProjectInfo::RETRY_WAIT, 1, 5 * MINUTE_IN_SECONDS );
+		}
+		$response = $this->project_info( false, self::REFRESH_TIMEOUT );
 		if ( $response->ok && is_array( $response->get( 'project' ) ) ) {
 			$this->project->store( $response->get( 'project' ), (int) $response->get( 'apiVersion', 1 ) );
 			$this->cache->set( 'project_info:self', $response->data, Cache::TTL_PROJECT_INFO );
+			delete_transient( ProjectInfo::RETRY_WAIT );
 		}
 		return $response;
 	}
@@ -347,6 +382,25 @@ final class Client {
 	 */
 	public function create_content_page( $query ) {
 		return $this->request( 'POST', '/content-page', array( 'query' => sanitize_text_field( (string) $query ) ), array( 'timeout' => self::SCAN_TIMEOUT ) );
+	}
+
+	/**
+	 * POST /ai-instructions-draft: a first draft of the AI instructions page,
+	 * written from a page of the project's site. Also answers for the project
+	 * of a free Ayzeo account. The platform keeps a finished draft for 24
+	 * hours, so a call that timed out can be repeated.
+	 *
+	 * @param string $url Page to read, '' for the home page of the project.
+	 * @return Response draft (markdown, language, url, cached, generatedAt) and limits.
+	 */
+	public function create_ai_instructions_draft( $url = '' ) {
+		// An object, so that a request without an address is {} and not [].
+		$body = new \stdClass();
+		$url  = esc_url_raw( (string) $url );
+		if ( '' !== $url ) {
+			$body->url = $url;
+		}
+		return $this->request( 'POST', '/ai-instructions-draft', $body, array( 'timeout' => self::DRAFT_TIMEOUT ) );
 	}
 
 	/**

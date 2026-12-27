@@ -31,6 +31,13 @@ final class ProjectInfo {
 	const OPTION_LAST_CALL = 'ayzeo_api_last_call';
 
 	/**
+	 * Transients: a refresh failed a moment ago; the plan was read again
+	 * because a call answered plan_required.
+	 */
+	const RETRY_WAIT   = 'ayzeo_project_retry_wait';
+	const PLAN_RECHECK = 'ayzeo_plan_recheck';
+
+	/**
 	 * Generic entry points used only when the platform sent no link for a key.
 	 * Project routes are never constructed here.
 	 *
@@ -113,6 +120,7 @@ final class ProjectInfo {
 			'enabledModels'      => array(),
 			'runnableModels'     => array(),
 			'promptCount'        => 0,
+			'draftsResetAt'      => '',
 			'deepLinks'          => array(),
 			'apiVersion'         => 1,
 			'connected_at'       => '',
@@ -163,6 +171,8 @@ final class ProjectInfo {
 			}
 		}
 
+		$clean['draftsResetAt'] = isset( $project['limits']['aiInstructionsDraftsResetsAt'] ) ? self::clean_time( $project['limits']['aiInstructionsDraftsResetsAt'] ) : '';
+
 		$clean['promptCount']  = isset( $project['promptCount'] ) ? (int) $project['promptCount'] : 0;
 		$clean['apiVersion']   = max( 1, (int) $api_version );
 		$clean['updated_at']   = current_time( 'mysql', true );
@@ -199,6 +209,18 @@ final class ProjectInfo {
 	 */
 	public function is_pro() {
 		return $this->feature( 'geoDashboard' );
+	}
+
+	/**
+	 * Whether the connected project belongs to a free Ayzeo account. Its token
+	 * is only good for the project info, the AI crawler list and the AI
+	 * instructions page draft; every other route answers 402. Screens ask this
+	 * to show the plan message instead of a button that cannot work.
+	 *
+	 * @return bool
+	 */
+	public function is_free() {
+		return $this->is_connected() && 'free' === $this->plan();
 	}
 
 	/**
@@ -251,8 +273,8 @@ final class ProjectInfo {
 
 	/**
 	 * Translated summary of a daily limit, or empty when the platform did not
-	 * report it: "Unlimited", "3 of 20 used today", or "20 per day" when the
-	 * used counter is unknown.
+	 * report it: "Unlimited", "Not included in your plan" for a cap of zero,
+	 * "3 of 20 used today", or "20 per day" when the used counter is unknown.
 	 *
 	 * @param string $per_day_key Limit key, e.g. aiQueriesPerDay.
 	 * @param string $used_key    Counter key, e.g. aiQueriesUsedToday.
@@ -265,6 +287,9 @@ final class ProjectInfo {
 		$cap = $this->limit( $per_day_key );
 		if ( null === $cap ) {
 			return __( 'Unlimited', 'ayzeo-geo-seo' );
+		}
+		if ( 0 === (int) $cap ) {
+			return __( 'Not included in your plan', 'ayzeo-geo-seo' );
 		}
 		$used = $this->has_limit( $used_key ) ? $this->limit( $used_key ) : null;
 		if ( null === $used ) {
@@ -306,7 +331,7 @@ final class ProjectInfo {
 	}
 
 	/**
-	 * Plan key (starter, pro, trial, enterprise, premium) or empty when unknown.
+	 * Plan key (free, starter, pro, trial, enterprise, premium) or empty when unknown.
 	 *
 	 * @return string
 	 */
@@ -322,6 +347,8 @@ final class ProjectInfo {
 	 */
 	public function plan_label() {
 		switch ( $this->plan() ) {
+			case 'free':
+				return __( 'Free', 'ayzeo-geo-seo' );
 			case 'starter':
 				return __( 'Starter', 'ayzeo-geo-seo' );
 			case 'pro':
@@ -452,6 +479,75 @@ final class ProjectInfo {
 		}
 		$timestamp = strtotime( $updated . ' UTC' );
 		return ! $timestamp || ( time() - $timestamp ) > $max_age;
+	}
+
+	/**
+	 * Whether the stored project info should be read again now: after a day,
+	 * for a free project after an hour, so that an upgrade unlocks the plugin
+	 * soon. A failed refresh is not repeated for five minutes.
+	 *
+	 * @return bool
+	 */
+	public function needs_refresh() {
+		return $this->is_connected()
+			&& $this->is_stale( $this->is_free() ? HOUR_IN_SECONDS : DAY_IN_SECONDS )
+			&& ! get_transient( self::RETRY_WAIT );
+	}
+
+	/**
+	 * Stores the draft limits that came with an AI instructions draft, so
+	 * that the counters are right without another call.
+	 *
+	 * @param mixed $limits limits object of the draft answer (perDay, usedToday, remainingToday, resetsAt).
+	 * @return void
+	 */
+	public function store_draft_limits( $limits ) {
+		$stored = get_option( self::OPTION, array() );
+		if ( ! is_array( $stored ) || ! is_array( $limits ) ) {
+			return;
+		}
+		$keys = array(
+			'perDay'         => 'aiInstructionsDraftsPerDay',
+			'usedToday'      => 'aiInstructionsDraftsUsedToday',
+			'remainingToday' => 'aiInstructionsDraftsRemainingToday',
+		);
+		foreach ( $keys as $from => $to ) {
+			if ( isset( $limits[ $from ] ) && is_numeric( $limits[ $from ] ) ) {
+				$stored['limits'][ $to ] = (int) $limits[ $from ];
+			}
+		}
+		if ( isset( $limits['resetsAt'] ) ) {
+			$stored['draftsResetAt'] = self::clean_time( $limits['resetsAt'] );
+		}
+		update_option( self::OPTION, $stored );
+	}
+
+	/**
+	 * How many AI instructions drafts are left, as last reported.
+	 *
+	 * @return array remainingToday, resetsAt; empty when unknown or when that time has passed.
+	 */
+	public function draft_limits() {
+		$project = $this->get();
+		$left    = $this->limit( 'aiInstructionsDraftsRemainingToday' );
+		$reset   = (string) $project['draftsResetAt'];
+		if ( null === $left || '' === $reset || strtotime( $reset ) <= time() ) {
+			return array();
+		}
+		return array(
+			'remainingToday' => $left,
+			'resetsAt'       => $reset,
+		);
+	}
+
+	/**
+	 * An ISO 8601 time from the platform.
+	 *
+	 * @param mixed $time Time.
+	 * @return string '' when it is not a time.
+	 */
+	private static function clean_time( $time ) {
+		return is_string( $time ) && false !== strtotime( $time ) ? sanitize_text_field( $time ) : '';
 	}
 
 	/**

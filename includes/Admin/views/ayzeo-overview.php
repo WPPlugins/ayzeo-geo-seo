@@ -132,6 +132,9 @@ $state   = $data['state'];
 					<?php elseif ( 'pro' === $state ) : ?>
 						<a href="<?php echo esc_url( $data['deep_links']['prompts'] ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Track the prompts your customers ask', 'ayzeo-geo-seo' ); ?></a>
 						<p><?php esc_html_e( 'More tracked prompts make the visibility, mention and citation rates above more reliable.', 'ayzeo-geo-seo' ); ?></p>
+					<?php elseif ( $data['is_free'] ) : ?>
+						<a href="<?php echo esc_url( $data['ai_page_url'] ); ?>"><?php esc_html_e( 'Create your AI instructions page', 'ayzeo-geo-seo' ); ?></a>
+						<p><?php esc_html_e( 'Ayzeo writes a first draft from your home page. Your free account includes it.', 'ayzeo-geo-seo' ); ?></p>
 					<?php else : ?>
 						<a href="<?php echo esc_url( $data['content_url'] ); ?>"><?php esc_html_e( 'Ask an AI model about your market', 'ayzeo-geo-seo' ); ?></a>
 						<p><?php esc_html_e( 'See whether your site shows up in the answer and where the sources point.', 'ayzeo-geo-seo' ); ?></p>

@@ -30,6 +30,18 @@ if ( ! $data['connected'] ) {
 	return;
 }
 
+if ( $data['is_free'] ) {
+	View::partial(
+		'upgrade-banner',
+		array(
+			'title' => __( 'AI queries and content pages need a paid plan', 'ayzeo-geo-seo' ),
+			'text'  => __( 'Your free Ayzeo account includes the AI draft of your AI instructions page, under Indexing and Crawlers. AI visibility queries and content pages need a paid plan or the free trial. Already upgraded? Press "Refresh info" under Settings.', 'ayzeo-geo-seo' ),
+			'href'  => $data['billing_url'],
+			'label' => __( 'See plans', 'ayzeo-geo-seo' ),
+		)
+	);
+}
+
 if ( '' !== $data['ai_limit_text'] ) {
 	/* translators: %s: limit summary such as "3 of 20 used today" or "Unlimited" */
 	$limit_text = sprintf( __( 'AI queries: %s.', 'ayzeo-geo-seo' ), $data['ai_limit_text'] );
@@ -37,8 +49,9 @@ if ( '' !== $data['ai_limit_text'] ) {
 	$limit_text = __( 'Limited to 5 queries per day.', 'ayzeo-geo-seo' );
 }
 ?>
-<div class="ayzeo-grid ayzeo-grid--2">
+<div class="ayzeo-grid<?php echo $data['is_free'] ? '' : ' ayzeo-grid--2'; ?>">
 	<div class="ayzeo-card" id="ayzeo-ai-query-card">
+		<?php if ( ! $data['is_free'] ) : ?>
 		<div class="ayzeo-card__header">
 			<h2 class="ayzeo-card__title"><?php esc_html_e( 'AI Visibility Query', 'ayzeo-geo-seo' ); ?></h2>
 			<span class="ayzeo-text-muted"><?php echo esc_html( $limit_text ); ?></span>
@@ -55,10 +68,11 @@ if ( '' !== $data['ai_limit_text'] ) {
 			<p class="ayzeo-progress ayzeo-text-muted" data-ayzeo-progress hidden><span class="ayzeo-spinner" aria-hidden="true"></span> <?php esc_html_e( 'Asking the AI model. This can take up to a minute.', 'ayzeo-geo-seo' ); ?></p>
 		</form>
 		<div id="ayzeo-ai-query-result" class="ayzeo-result" hidden></div>
+		<?php endif; ?>
 
 		<h3 class="ayzeo-card__subtitle"><?php esc_html_e( 'Recent queries', 'ayzeo-geo-seo' ); ?></h3>
 		<?php if ( empty( $data['recent_queries'] ) ) : ?>
-			<p class="ayzeo-text-muted"><?php esc_html_e( 'No queries yet. Run your first one above.', 'ayzeo-geo-seo' ); ?></p>
+			<p class="ayzeo-text-muted"><?php $data['is_free'] ? esc_html_e( 'No queries are stored on this site.', 'ayzeo-geo-seo' ) : esc_html_e( 'No queries yet. Run your first one above.', 'ayzeo-geo-seo' ); ?></p>
 		<?php else : ?>
 			<ul class="ayzeo-list" id="ayzeo-recent-queries">
 				<?php foreach ( $data['recent_queries'] as $row ) : ?>
@@ -88,6 +102,7 @@ if ( '' !== $data['ai_limit_text'] ) {
 		<?php endif; ?>
 	</div>
 
+	<?php if ( ! $data['is_free'] ) : ?>
 	<div class="ayzeo-card" id="ayzeo-content-card">
 		<div class="ayzeo-card__header">
 			<h2 class="ayzeo-card__title"><?php esc_html_e( 'Generate AI content', 'ayzeo-geo-seo' ); ?></h2>
@@ -106,6 +121,7 @@ if ( '' !== $data['ai_limit_text'] ) {
 		</form>
 		<div class="ayzeo-notice ayzeo-notice--info ayzeo-mt-16"><?php Icons::render( 'info' ); ?> <span><?php esc_html_e( 'Generated pages are drafts of Ayzeo. Check facts and tone before you publish.', 'ayzeo-geo-seo' ); ?></span></div>
 	</div>
+	<?php endif; ?>
 </div>
 
 <div class="ayzeo-card" id="ayzeo-content-list">
@@ -119,7 +135,7 @@ if ( '' !== $data['ai_limit_text'] ) {
 			array(
 				'icon'  => 'file',
 				'title' => __( 'No content pages yet', 'ayzeo-geo-seo' ),
-				'text'  => __( 'Generate your first page above. It appears here with its markdown, SEO tags and advice.', 'ayzeo-geo-seo' ),
+				'text'  => $data['is_free'] ? '' : __( 'Generate your first page above. It appears here with its markdown, SEO tags and advice.', 'ayzeo-geo-seo' ),
 			)
 		);
 		?>

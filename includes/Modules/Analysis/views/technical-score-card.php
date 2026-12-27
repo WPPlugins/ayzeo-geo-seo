@@ -3,7 +3,7 @@
  * Technical score card (Overview): latest deep scan, async "Run new scan".
  *
  * @package AyzeoGeoSeo
- * @var array $data latest, recent, home, link, pending_job, limits
+ * @var array $data latest, recent, home, link, pending_job, limits, free, billing_url
  */
 
 use Ayzeo\WP\Admin\Icons;
@@ -51,7 +51,9 @@ $used    = isset( $limits['usedToday'] ) && is_numeric( $limits['usedToday'] ) ?
 				</p>
 				<div class="ayzeo-actions">
 					<button type="button" class="ayzeo-btn ayzeo-btn--secondary" data-ayzeo-action="view-analysis" data-analysis-id="<?php echo esc_attr( $latest['ayzeo_id'] ); ?>"><?php esc_html_e( 'View results', 'ayzeo-geo-seo' ); ?></button>
-					<button type="button" class="ayzeo-btn ayzeo-btn--primary" data-ayzeo-action="scan-home" data-url="<?php echo esc_url( $data['home'] ); ?>"<?php echo $pending ? ' disabled' : ''; ?>><?php esc_html_e( 'Run new scan', 'ayzeo-geo-seo' ); ?></button>
+					<?php if ( ! $data['free'] ) : ?>
+						<button type="button" class="ayzeo-btn ayzeo-btn--primary" data-ayzeo-action="scan-home" data-url="<?php echo esc_url( $data['home'] ); ?>"<?php echo $pending ? ' disabled' : ''; ?>><?php esc_html_e( 'Run new scan', 'ayzeo-geo-seo' ); ?></button>
+					<?php endif; ?>
 					<?php if ( ! empty( $latest['iframe_url'] ) ) : ?>
 						<a class="ayzeo-btn ayzeo-btn--ghost" href="<?php echo esc_url( $latest['iframe_url'] ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Open on Ayzeo', 'ayzeo-geo-seo' ); ?> <?php Icons::render( 'external' ); ?></a>
 					<?php endif; ?>
@@ -59,12 +61,25 @@ $used    = isset( $limits['usedToday'] ) && is_numeric( $limits['usedToday'] ) ?
 			<?php else : ?>
 				<p class="ayzeo-score-row__lead"><?php esc_html_e( 'No deep scan stored yet.', 'ayzeo-geo-seo' ); ?></p>
 				<p class="ayzeo-text-muted"><?php esc_html_e( 'A deep scan checks SEO basics, structured data, AI readiness and performance of your home page on Ayzeo and suggests fixes. It runs in the background and takes one to a few minutes.', 'ayzeo-geo-seo' ); ?></p>
-				<div class="ayzeo-actions">
-					<button type="button" class="ayzeo-btn ayzeo-btn--primary" data-ayzeo-action="scan-home" data-url="<?php echo esc_url( $data['home'] ); ?>"<?php echo $pending ? ' disabled' : ''; ?>><?php esc_html_e( 'Scan home page', 'ayzeo-geo-seo' ); ?></button>
-				</div>
+				<?php if ( ! $data['free'] ) : ?>
+					<div class="ayzeo-actions">
+						<button type="button" class="ayzeo-btn ayzeo-btn--primary" data-ayzeo-action="scan-home" data-url="<?php echo esc_url( $data['home'] ); ?>"<?php echo $pending ? ' disabled' : ''; ?>><?php esc_html_e( 'Scan home page', 'ayzeo-geo-seo' ); ?></button>
+					</div>
+				<?php endif; ?>
 			<?php endif; ?>
+			<?php
+			if ( $data['free'] ) {
+				View::partial(
+					'plan-note',
+					array(
+						'text' => __( 'Deep scans need a paid plan or the free trial.', 'ayzeo-geo-seo' ),
+						'href' => $data['billing_url'],
+					)
+				);
+			}
+			?>
 			<p class="ayzeo-progress ayzeo-text-muted" role="status" data-ayzeo-scan-progress<?php echo $pending ? '' : ' hidden'; ?>><span class="ayzeo-spinner" aria-hidden="true"></span> <span data-ayzeo-scan-status><?php esc_html_e( 'Scan in progress on Ayzeo. You can leave this page; the result is stored when it finishes.', 'ayzeo-geo-seo' ); ?></span></p>
-			<?php if ( null !== $per_day ) : ?>
+			<?php if ( null !== $per_day && ! $data['free'] ) : ?>
 				<p class="ayzeo-text-muted ayzeo-text-small ayzeo-mt-8">
 					<?php
 					/* translators: 1: scans used today, 2: daily scan limit */

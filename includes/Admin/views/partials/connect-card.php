@@ -27,5 +27,5 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<a class="ayzeo-btn ayzeo-btn--primary" href="<?php echo esc_url( $data['settings_url'] ); ?>"><?php esc_html_e( 'Add API token', 'ayzeo-geo-seo' ); ?></a>
 		<a class="ayzeo-btn ayzeo-btn--secondary" href="<?php echo esc_url( $data['trial_url'] ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Start free trial', 'ayzeo-geo-seo' ); ?> <?php Icons::render( 'external' ); ?></a>
 	</div>
-	<p class="ayzeo-text-muted ayzeo-mt-8"><?php esc_html_e( 'Connecting needs a paid plan or the free trial. Tokens are created under Project settings, API tokens on ayzeo.com.', 'ayzeo-geo-seo' ); ?></p>
+	<p class="ayzeo-text-muted ayzeo-mt-8"><?php esc_html_e( 'A free account is enough for the AI draft of your AI instructions page. Deep scans, AI queries and content pages need a paid plan or the free trial.', 'ayzeo-geo-seo' ); ?> <?php esc_html_e( 'Tokens are created under Project settings, API tokens on ayzeo.com.', 'ayzeo-geo-seo' ); ?></p>
 </div>

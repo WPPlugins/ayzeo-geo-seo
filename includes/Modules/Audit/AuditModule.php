@@ -333,6 +333,10 @@ final class AuditModule extends Module {
 			wp_clear_scheduled_hook( Runner::HOOK_WEEKLY );
 			return;
 		}
+		// An upgrade since the last visit: the run may use Search Console data then.
+		if ( $this->project()->is_free() && $this->project()->needs_refresh() ) {
+			$this->api()->refresh_project_info();
+		}
 		$progress = $this->runner()->start( 'weekly' );
 		if ( ! empty( $progress['already_running'] ) ) {
 			// A manual run is active: retry in an hour instead of skipping the week.
@@ -399,7 +403,7 @@ final class AuditModule extends Module {
 			'isRunning'          => $progress['is_running'],
 			'runId'              => $progress['run_id'],
 			'connected'          => $this->project()->is_connected(),
-			'deepScanAvailable'  => $this->project()->is_connected() && has_action( 'ayzeo_analysis_request_scan' ),
+			'deepScanAvailable'  => $this->can_deep_scan(),
 		);
 		return $config;
 	}
@@ -648,7 +652,7 @@ final class AuditModule extends Module {
 				'has_rows'      => ! empty( $pages ),
 				'last_run'      => '' !== $summary['scanned_at'] ? $this->format_gmt( $summary['scanned_at'] ) : '',
 				'connected'     => $this->project()->is_connected(),
-				'deep_scan'     => $this->project()->is_connected() && has_action( 'ayzeo_analysis_request_scan' ),
+				'deep_scan'     => $this->can_deep_scan(),
 				'settings'      => array(
 					'audit_page_count'   => (int) $settings->get( 'audit_page_count', 20 ),
 					'weekly_audit'       => (bool) $settings->get( 'weekly_audit', false ),
@@ -800,6 +804,15 @@ final class AuditModule extends Module {
 	}
 
 	/**
+	 * Whether the plan and the installed modules allow a platform deep scan.
+	 *
+	 * @return bool
+	 */
+	private function can_deep_scan() {
+		return $this->project()->is_connected() && ! $this->project()->is_free() && has_action( 'ayzeo_analysis_request_scan' );
+	}
+
+	/**
 	 * Report payload for the browser: rendered HTML plus the numbers the
 	 * caller updates in place.
 	 *
@@ -811,10 +824,12 @@ final class AuditModule extends Module {
 			'html'       => View::capture(
 				'audit-report',
 				array(
-					'report'    => $report,
-					'deep_scan' => $this->project()->is_connected() && has_action( 'ayzeo_analysis_request_scan' ),
-					'connected' => $this->project()->is_connected(),
-					'scanned'   => $this->format_gmt( $report['scanned_at'] ),
+					'report'      => $report,
+					'deep_scan'   => $this->can_deep_scan(),
+					'connected'   => $this->project()->is_connected(),
+					'free'        => $this->project()->is_free(),
+					'billing_url' => $this->project()->deep_link( 'billing' ),
+					'scanned'     => $this->format_gmt( $report['scanned_at'] ),
 				),
 				__DIR__ . '/views'
 			),

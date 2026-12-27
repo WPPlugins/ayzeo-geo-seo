@@ -405,12 +405,12 @@ final class PageSelector {
 
 	/**
 	 * Search Console ranks from the platform: post id => rank (1 = most clicks).
-	 * The posts index is keyed 0. Empty when not connected or without data.
+	 * The posts index is keyed 0. Empty when not connected, on the free plan or without data.
 	 *
 	 * @return array
 	 */
 	private function gsc_ranks() {
-		if ( null === $this->api || null === $this->project || ! $this->project->is_connected() ) {
+		if ( null === $this->api || null === $this->project || ! $this->project->is_connected() || $this->project->is_free() ) {
 			return array();
 		}
 		$response = $this->api->top_pages( self::GSC_PAGES );

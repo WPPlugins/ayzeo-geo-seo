@@ -209,6 +209,7 @@ final class RobotsModule extends Module {
 			'block_note'    => $block_note,
 			'robots_url'    => home_url( '/robots.txt' ),
 			'connected'     => $connected,
+			'health_check'  => $connected && ! $this->project()->is_free(),
 			'refreshed_at'  => (string) $settings->all()['refreshed_at'],
 			'verdict'       => array(
 				'allows_ai'         => (bool) $ai['allowed'],

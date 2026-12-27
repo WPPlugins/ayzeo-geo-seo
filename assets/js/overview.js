@@ -77,17 +77,6 @@
 	var arrowDown = '<svg class="ayzeo-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>';
 	var externalIcon = '<svg class="ayzeo-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>';
 
-	/* ---------- Stale project info (existing installs after the 1.2 upgrade) ---------- */
-
-	if ( config.connected && config.projectStale ) {
-		api.post( 'ayzeo_refresh_project', {}, { retry: true } ).then( function ( data ) {
-			var plan = data.project && data.project.plan ? data.project.plan : '';
-			if ( plan && config.project && plan !== config.project.plan ) {
-				window.location.reload();
-			}
-		} ).catch( function () {} );
-	}
-
 	/* ---------- Delta pill ---------- */
 
 	function deltaHtml( delta ) {
@@ -212,8 +201,6 @@
 		}
 		showError( '' );
 		geo.removeAttribute( 'aria-busy' );
-		// The stored plan is out of date: refresh it so the next load renders the right state.
-		api.post( 'ayzeo_refresh_project', {}, { retry: true } ).catch( function () {} );
 	}
 
 	function isPlanError( error ) {

@@ -179,7 +179,8 @@ final class Jobs {
 		$response = $this->client->get_job( $job_id );
 		if ( ! $response instanceof Response || ! $response->ok ) {
 			$code = $response instanceof Response ? $response->code : ErrorMapper::INVALID_RESPONSE;
-			if ( ErrorMapper::NOT_FOUND === $code ) {
+			// A plan that no longer includes scans never answers for the job again.
+			if ( ErrorMapper::NOT_FOUND === $code || ErrorMapper::PLAN_REQUIRED === $code ) {
 				$this->forget( $job_id );
 				return $this->result(
 					'failed',
@@ -255,7 +256,7 @@ final class Jobs {
 		$response = $this->client->get_analysis( $job['analysis_id'] );
 		if ( ! $response instanceof Response || ! $response->ok ) {
 			$code = $response instanceof Response ? $response->code : ErrorMapper::INVALID_RESPONSE;
-			if ( ErrorMapper::NOT_FOUND === $code ) {
+			if ( ErrorMapper::NOT_FOUND === $code || ErrorMapper::PLAN_REQUIRED === $code ) {
 				$this->forget( $job['id'] );
 				return $this->result(
 					'failed',
