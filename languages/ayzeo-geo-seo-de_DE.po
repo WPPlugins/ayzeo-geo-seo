@@ -3,9 +3,9 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ayzeo GEO 1.3.1\n"
+"Project-Id-Version: Ayzeo GEO 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ayzeo-wordpress-plugin\n"
-"POT-Creation-Date: 2026-12-27T15:53:34+00:00\n"
+"POT-Creation-Date: 2026-12-30T10:42:11+00:00\n"
 "PO-Revision-Date: 2026-10-31 12:00+0000\n"
 "Last-Translator: Ayzeo <support@ayzeo.com>\n"
 "Language-Team: Deutsch <de@li.org>\n"
@@ -1129,6 +1129,7 @@ msgid "Premium"
 msgstr "Premium"
 
 #: includes/Modules/AiInstructions/AiInstructionsModule.php:82
+#: includes/Modules/Analysis/Results.php:314
 msgid "AI instructions page"
 msgstr "KI-Anweisungsseite"
 
@@ -1662,336 +1663,356 @@ msgstr "llms.txt vorhanden"
 msgid "Valid llms.txt"
 msgstr "llms.txt gültig"
 
-#: includes/Modules/Analysis/Results.php:314
+#: includes/Modules/Analysis/Results.php:315
 msgid "Content in Page Source"
 msgstr "Inhalt im Seitenquelltext"
 
-#: includes/Modules/Analysis/Results.php:315
+#: includes/Modules/Analysis/Results.php:316
 msgid "Search engine access"
 msgstr "Zugriff für Suchmaschinen"
 
-#: includes/Modules/Analysis/Results.php:316
+#: includes/Modules/Analysis/Results.php:317
 msgid "AI crawler access"
 msgstr "Zugriff für KI-Crawler"
 
-#: includes/Modules/Analysis/Results.php:317
+#: includes/Modules/Analysis/Results.php:318
 msgid "Valid sitemap"
 msgstr "Sitemap gültig"
 
-#: includes/Modules/Analysis/Results.php:318
+#: includes/Modules/Analysis/Results.php:319
 msgid "Sitemap declared in robots.txt"
 msgstr "Sitemap in der robots.txt deklariert"
 
-#: includes/Modules/Analysis/Results.php:319
+#: includes/Modules/Analysis/Results.php:320
 #: includes/Modules/Audit/Catalogue.php:141
 msgid "Valid JSON-LD URLs"
 msgstr "JSON-LD-URLs gültig"
 
-#: includes/Modules/Analysis/Results.php:320
+#: includes/Modules/Analysis/Results.php:321
 msgid "Complete product schema"
 msgstr "Product-Schema vollständig"
 
-#: includes/Modules/Analysis/Results.php:321
+#: includes/Modules/Analysis/Results.php:322
 msgid "OG type match"
 msgstr "og:type passend"
 
-#: includes/Modules/Analysis/Results.php:322
+#: includes/Modules/Analysis/Results.php:323
 msgid "sameAs consistency"
 msgstr "sameAs konsistent"
 
-#: includes/Modules/Analysis/Results.php:323
+#: includes/Modules/Analysis/Results.php:324
 msgid "Author attribution"
 msgstr "Autorenangabe"
 
-#: includes/Modules/Analysis/Results.php:324
+#: includes/Modules/Analysis/Results.php:325
 msgid "No duplicate meta"
 msgstr "Keine doppelten Meta-Tags"
 
-#: includes/Modules/Analysis/Results.php:325
+#: includes/Modules/Analysis/Results.php:326
 msgid "Valid canonical"
 msgstr "Canonical gültig"
 
-#: includes/Modules/Analysis/Results.php:326
+#: includes/Modules/Analysis/Results.php:327
 msgid "Valid heading hierarchy"
 msgstr "Überschriftenhierarchie gültig"
 
-#: includes/Modules/Analysis/Results.php:327
+#: includes/Modules/Analysis/Results.php:328
 msgid "Valid meta lengths"
 msgstr "Meta-Längen gültig"
 
-#: includes/Modules/Analysis/Results.php:328
+#: includes/Modules/Analysis/Results.php:329
 msgid "Image alt coverage"
 msgstr "Alt-Abdeckung der Bilder"
 
-#: includes/Modules/Analysis/Results.php:329
+#: includes/Modules/Analysis/Results.php:330
 msgid "Content freshness"
 msgstr "Aktualität der Inhalte"
 
-#: includes/Modules/Analysis/Results.php:330
+#: includes/Modules/Analysis/Results.php:331
 #: includes/Modules/Robots/views/robots-tab.php:154
 msgid "Explicit AI bot policy"
 msgstr "Explizite Richtlinie für KI-Bots"
 
-#: includes/Modules/Analysis/Results.php:331
+#: includes/Modules/Analysis/Results.php:332
 msgid "HTTPS enforced"
 msgstr "HTTPS erzwungen"
 
-#: includes/Modules/Analysis/Results.php:332
+#: includes/Modules/Analysis/Results.php:333
 msgid "No mixed content"
 msgstr "Kein Mixed Content"
 
-#: includes/Modules/Analysis/Results.php:333
+#: includes/Modules/Analysis/Results.php:334
 msgid "Security headers"
 msgstr "Security-Header"
 
-#: includes/Modules/Analysis/Results.php:334
+#: includes/Modules/Analysis/Results.php:335
 msgid "No broken links"
 msgstr "Keine defekten Links"
 
-#: includes/Modules/Analysis/Results.php:335
+#: includes/Modules/Analysis/Results.php:336
 msgid "Clean redirects"
 msgstr "Saubere Weiterleitungen"
 
-#: includes/Modules/Analysis/Results.php:336
+#: includes/Modules/Analysis/Results.php:337
 msgid "No render-blocking resources"
 msgstr "Keine renderblockierenden Ressourcen"
 
-#: includes/Modules/Analysis/Results.php:337
+#: includes/Modules/Analysis/Results.php:338
 msgid "Performance rating"
 msgstr "Performance-Bewertung"
 
-#: includes/Modules/Analysis/Results.php:338
+#: includes/Modules/Analysis/Results.php:339
 msgid "Largest Contentful Paint"
 msgstr "Largest Contentful Paint"
 
-#: includes/Modules/Analysis/Results.php:339
+#: includes/Modules/Analysis/Results.php:340
 msgid "Cumulative Layout Shift"
 msgstr "Cumulative Layout Shift"
 
-#: includes/Modules/Analysis/Results.php:340
+#: includes/Modules/Analysis/Results.php:341
 msgid "Total Blocking Time"
 msgstr "Total Blocking Time"
 
-#: includes/Modules/Analysis/Results.php:341
+#: includes/Modules/Analysis/Results.php:342
 msgid "DOM nodes"
 msgstr "DOM-Knoten"
 
-#: includes/Modules/Analysis/Results.php:359
+#: includes/Modules/Analysis/Results.php:360
 msgid "Foundation"
 msgstr "Basis"
 
-#: includes/Modules/Analysis/Results.php:361
+#: includes/Modules/Analysis/Results.php:362
 #: includes/Modules/Audit/Catalogue.php:92
 msgid "AI readiness"
 msgstr "KI-Bereitschaft"
 
-#: includes/Modules/Analysis/Results.php:363
+#: includes/Modules/Analysis/Results.php:364
 msgid "Content quality"
 msgstr "Inhaltsqualität"
 
-#: includes/Modules/Analysis/Results.php:388
+#: includes/Modules/Analysis/Results.php:389
 #: includes/Modules/Audit/Report.php:397
 msgid "No title tag found."
 msgstr "Kein Title-Tag gefunden."
 
 #. translators: 1: yes or no, 2: yes or no, 3: yes or no
-#: includes/Modules/Analysis/Results.php:396
+#: includes/Modules/Analysis/Results.php:397
 #, php-format
 msgid "Description: %1$s, robots: %2$s, og:description: %3$s"
 msgstr "Description: %1$s, robots: %2$s, og:description: %3$s"
 
 #. translators: 1: title length, 2: description length
-#: includes/Modules/Analysis/Results.php:408
+#: includes/Modules/Analysis/Results.php:409
 #, php-format
 msgid "Title %1$s characters (30 to 60), description %2$s characters (max. 160)"
 msgstr "Titel %1$s Zeichen (30 bis 60), Description %2$s Zeichen (max. 160)"
 
 #. translators: 1: title tag count, 2: description tag count, 3: robots tag count
-#: includes/Modules/Analysis/Results.php:419
+#: includes/Modules/Analysis/Results.php:420
 #, php-format
 msgid "%1$s title, %2$s description and %3$s robots tags"
 msgstr "%1$s title-, %2$s description- und %3$s robots-Tags"
 
-#: includes/Modules/Analysis/Results.php:429
+#: includes/Modules/Analysis/Results.php:430
 #: includes/Modules/Audit/Report.php:432
 msgid "No canonical link found."
 msgstr "Kein Canonical-Link gefunden."
 
 #. translators: 1: number of H1 headings, 2: number of skipped heading levels
-#: includes/Modules/Analysis/Results.php:438
+#: includes/Modules/Analysis/Results.php:439
 #, php-format
 msgid "%1$s H1, %2$s skipped levels"
 msgstr "%1$s H1, %2$s übersprungene Ebenen"
 
 #. translators: 1: number of images, 2: images without alt attribute, 3: coverage in percent
-#: includes/Modules/Analysis/Results.php:449
+#: includes/Modules/Analysis/Results.php:450
 #, php-format
 msgid "%1$s images, %2$s without alt, %3$s%% covered"
 msgstr "%1$s Bilder, %2$s ohne alt, %3$s%% abgedeckt"
 
 #. translators: 1: blocking scripts, 2: blocking stylesheets
-#: includes/Modules/Analysis/Results.php:461
+#: includes/Modules/Analysis/Results.php:462
 #, php-format
 msgid "%1$s blocking scripts, %2$s blocking stylesheets in the head"
 msgstr "%1$s blockierende Skripte, %2$s blockierende Stylesheets im Head"
 
 #. translators: 1: number of JSON-LD blocks, 2: comma separated types
-#: includes/Modules/Analysis/Results.php:472
+#: includes/Modules/Analysis/Results.php:473
 #, php-format
 msgid "%1$s JSON-LD blocks: %2$s"
 msgstr "%1$s JSON-LD-Blöcke: %2$s"
 
-#: includes/Modules/Analysis/Results.php:472
+#: includes/Modules/Analysis/Results.php:473
 msgid "no types"
 msgstr "keine Typen"
 
 #. translators: %s: comma separated URLs
-#: includes/Modules/Analysis/Results.php:477
+#: includes/Modules/Analysis/Results.php:478
 #, php-format
 msgid "Pointing to another host: %s"
 msgstr "Zeigt auf einen anderen Host: %s"
 
 #. translators: %s: number of URLs
-#: includes/Modules/Analysis/Results.php:481
+#: includes/Modules/Analysis/Results.php:482
 #, php-format
 msgid "%s URLs in structured data"
 msgstr "%s URLs in den strukturierten Daten"
 
 #. translators: %s: og:type value
-#: includes/Modules/Analysis/Results.php:486
+#: includes/Modules/Analysis/Results.php:487
 #: includes/Modules/Audit/Report.php:483
 #, php-format
 msgid "og:type is \"%s\""
 msgstr "og:type ist „%s“"
 
-#: includes/Modules/Analysis/Results.php:488
+#: includes/Modules/Analysis/Results.php:489
 msgid "No og:type tag."
 msgstr "Kein og:type-Tag."
 
 #. translators: %s: comma separated profile URLs
-#: includes/Modules/Analysis/Results.php:493
+#: includes/Modules/Analysis/Results.php:494
 #, php-format
 msgid "Missing from sameAs: %s"
 msgstr "Fehlt in sameAs: %s"
 
 #. translators: %s: number of social profile links
-#: includes/Modules/Analysis/Results.php:497
+#: includes/Modules/Analysis/Results.php:498
 #, php-format
 msgid "%s social profile links found"
 msgstr "%s Links zu Social-Profilen gefunden"
 
-#: includes/Modules/Analysis/Results.php:505
+#: includes/Modules/Analysis/Results.php:506
 msgid "No publication or modification date found."
 msgstr "Kein Veröffentlichungs- oder Änderungsdatum gefunden."
 
 #. translators: 1: date, 2: days since modification
-#: includes/Modules/Analysis/Results.php:508
+#: includes/Modules/Analysis/Results.php:509
 #, php-format
 msgid "Last modified %1$s (%2$s days ago)"
 msgstr "Zuletzt geändert %1$s (vor %2$s Tagen)"
 
 #. translators: %s: number of security headers
-#: includes/Modules/Analysis/Results.php:512
+#: includes/Modules/Analysis/Results.php:513
 #, php-format
 msgid "%s of 6 recommended headers present"
 msgstr "%s von 6 empfohlenen Headern vorhanden"
 
-#: includes/Modules/Analysis/Results.php:519
+#: includes/Modules/Analysis/Results.php:520
 msgid "No sitemap found."
 msgstr "Keine Sitemap gefunden."
 
+#. translators: %s: URL of the AI instructions page
+#. translators: %s: sitemap URL
+#: includes/Modules/Analysis/Results.php:543
+#: includes/Modules/Audit/Report.php:534 includes/Modules/Audit/Report.php:589
+#, php-format
+msgid "Found at %s"
+msgstr "Gefunden unter %s"
+
+#. translators: %s: reason
+#: includes/Modules/Analysis/Results.php:548
+#: includes/Modules/Audit/Report.php:596
+#, php-format
+msgid "No AI instructions page (%s)"
+msgstr "Keine KI-Anweisungsseite (%s)"
+
+#: includes/Modules/Analysis/Results.php:548
+#: includes/Modules/Audit/Report.php:580 includes/Modules/Audit/Report.php:596
+msgid "not found"
+msgstr "nicht gefunden"
+
 #. translators: %s: share of the text in percent
-#: includes/Modules/Analysis/Results.php:554
+#: includes/Modules/Analysis/Results.php:569
 #, php-format
 msgid "In the page source (%s%% of the text)."
 msgstr "Im Seitenquelltext (%s%% des Textes)."
 
 #. translators: %s: share of the text in percent
-#: includes/Modules/Analysis/Results.php:558
+#: includes/Modules/Analysis/Results.php:573
 #, php-format
 msgid "Partly loaded by JavaScript: %s%% of the text is in the page source."
 msgstr "Teilweise per JavaScript geladen: %s%% des Textes im Seitenquelltext."
 
 #. translators: %s: share of the text in percent
-#: includes/Modules/Analysis/Results.php:562
+#: includes/Modules/Analysis/Results.php:577
 #, php-format
 msgid "Loaded by JavaScript only: %s%% of the text is in the page source."
 msgstr "Nur per JavaScript geladen: %s%% des Textes im Seitenquelltext."
 
 #. translators: 1: words in the page source, 2: words after JavaScript ran
-#: includes/Modules/Analysis/Results.php:571
+#: includes/Modules/Analysis/Results.php:586
 #, php-format
 msgid "Words of main text: %1$s in the page source, %2$s after JavaScript ran."
 msgstr "Wörter im Haupttext: %1$s im Seitenquelltext, %2$s nach dem Ausführen von JavaScript."
 
-#: includes/Modules/Analysis/Results.php:580
+#: includes/Modules/Analysis/Results.php:595
 msgid "headings"
 msgstr "Überschriften"
 
-#: includes/Modules/Analysis/Results.php:582
+#: includes/Modules/Analysis/Results.php:597
 msgid "prices"
 msgstr "Preise"
 
 #. translators: %s: comma separated page parts, for example H1, headings, FAQ
-#: includes/Modules/Analysis/Results.php:589
+#: includes/Modules/Analysis/Results.php:604
 #, php-format
 msgid "Missing in the page source: %s."
 msgstr "Fehlt im Seitenquelltext: %s."
 
 #. translators: %s: comma separated template placeholders, for example {{price}}
-#: includes/Modules/Analysis/Results.php:595
+#: includes/Modules/Analysis/Results.php:610
 #, php-format
 msgid "Unfilled in the page source: %s."
 msgstr "Im Seitenquelltext nicht ausgefüllt: %s."
 
 #. translators: %s: number of items
-#: includes/Modules/Analysis/Results.php:632
+#: includes/Modules/Analysis/Results.php:647
 #, php-format
 msgid "%s item"
 msgid_plural "%s items"
 msgstr[0] "%s Eintrag"
 msgstr[1] "%s Einträge"
 
-#: includes/Modules/Analysis/Results.php:685
+#: includes/Modules/Analysis/Results.php:700
 msgid "Suggested meta tags"
 msgstr "Vorgeschlagene Meta-Tags"
 
-#: includes/Modules/Analysis/Results.php:686
+#: includes/Modules/Analysis/Results.php:701
 msgid "Suggested JSON-LD"
 msgstr "Vorgeschlagenes JSON-LD"
 
-#: includes/Modules/Analysis/Results.php:687
+#: includes/Modules/Analysis/Results.php:702
 msgid "Suggested llms.txt"
 msgstr "Vorgeschlagene llms.txt"
 
 #. translators: %s: milliseconds
-#: includes/Modules/Analysis/Results.php:749
+#: includes/Modules/Analysis/Results.php:764
 #, php-format
 msgid "%s ms"
 msgstr "%s ms"
 
-#: includes/Modules/Analysis/Results.php:791
+#: includes/Modules/Analysis/Results.php:806
 msgid "Good"
 msgstr "Gut"
 
-#: includes/Modules/Analysis/Results.php:793
+#: includes/Modules/Analysis/Results.php:808
 msgid "Needs improvement"
 msgstr "Verbesserungswürdig"
 
-#: includes/Modules/Analysis/Results.php:795
+#: includes/Modules/Analysis/Results.php:810
 msgid "Poor"
 msgstr "Schlecht"
 
-#: includes/Modules/Analysis/Results.php:947
+#: includes/Modules/Analysis/Results.php:962
 msgid "yes"
 msgstr "ja"
 
-#: includes/Modules/Analysis/Results.php:947
+#: includes/Modules/Analysis/Results.php:962
 msgid "no"
 msgstr "nein"
 
 #. translators: %s: number of further items
-#: includes/Modules/Analysis/Results.php:999
+#: includes/Modules/Analysis/Results.php:1014
 #, php-format
 msgid "and %s more"
 msgstr "und %s weitere"
@@ -2996,13 +3017,6 @@ msgstr "Kein KI-Crawler ist blockiert."
 msgid "No sitemap answered at the usual locations."
 msgstr "An den üblichen Orten hat keine Sitemap geantwortet."
 
-#. translators: %s: sitemap URL
-#. translators: %s: URL of the AI instructions page
-#: includes/Modules/Audit/Report.php:534 includes/Modules/Audit/Report.php:589
-#, php-format
-msgid "Found at %s"
-msgstr "Gefunden unter %s"
-
 #: includes/Modules/Audit/Report.php:538
 msgid "No sitemap to validate."
 msgstr "Keine Sitemap zum Prüfen vorhanden."
@@ -3093,10 +3107,6 @@ msgstr "llms.txt gefunden, %d Zeichen"
 msgid "No llms.txt (%s)"
 msgstr "Keine llms.txt (%s)"
 
-#: includes/Modules/Audit/Report.php:580 includes/Modules/Audit/Report.php:596
-msgid "not found"
-msgstr "nicht gefunden"
-
 #. translators: %s: reason the probe could not be measured
 #: includes/Modules/Audit/Report.php:593
 #, php-format
@@ -3106,12 +3116,6 @@ msgstr "Konnte nicht geprüft werden (%s)"
 #: includes/Modules/Audit/Report.php:593
 msgid "Could not be checked."
 msgstr "Konnte nicht geprüft werden."
-
-#. translators: %s: reason
-#: includes/Modules/Audit/Report.php:596
-#, php-format
-msgid "No AI instructions page (%s)"
-msgstr "Keine KI-Anweisungsseite (%s)"
 
 #. translators: %s: list
 #: includes/Modules/Audit/Report.php:624

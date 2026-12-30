@@ -261,7 +261,7 @@ final class Results {
 				}
 			}
 			if ( 'ai_readiness' === $group['key'] ) {
-				foreach ( array( 'has_ai_llmstxt', 'is_llmstxt_valid', 'has_ai_links', 'has_content_in_source' ) as $field ) {
+				foreach ( array( 'has_ai_llmstxt', 'is_llmstxt_valid', 'has_ai_links', 'has_ai_instructions_page', 'has_content_in_source' ) as $field ) {
 					if ( ! isset( $known[ $field ] ) ) {
 						$fields[]        = $field;
 						$known[ $field ] = true;
@@ -311,6 +311,7 @@ final class Results {
 			'has_valid_og_meta_attrs'      => __( 'Valid Open Graph attributes', 'ayzeo-geo-seo' ),
 			'has_ai_llmstxt'               => __( 'llms.txt present', 'ayzeo-geo-seo' ),
 			'is_llmstxt_valid'             => __( 'Valid llms.txt', 'ayzeo-geo-seo' ),
+			'has_ai_instructions_page'     => __( 'AI instructions page', 'ayzeo-geo-seo' ),
 			'has_content_in_source'        => __( 'Content in Page Source', 'ayzeo-geo-seo' ),
 			'robots_allows_search_engines' => __( 'Search engine access', 'ayzeo-geo-seo' ),
 			'robots_allows_ai_crawlers'    => __( 'AI crawler access', 'ayzeo-geo-seo' ),
@@ -533,6 +534,20 @@ final class Results {
 				return self::summarize( isset( $sd['productCompleteness'] ) ? $sd['productCompleteness'] : null );
 			case 'has_author_attribution':
 				return self::summarize( isset( $sd['authorAttribution'] ) ? $sd['authorAttribution'] : null );
+			case 'has_ai_instructions_page':
+				$passed = isset( $checks[ $field ] ) ? $checks[ $field ] : null;
+				$url    = self::path( $details, 'aiInstructionsPage.finalUrl' );
+				$reason = self::path( $details, 'aiInstructionsPage.details' );
+				if ( true === $passed ) {
+					/* translators: %s: URL of the AI instructions page */
+					return is_string( $url ) && '' !== $url ? sprintf( __( 'Found at %s', 'ayzeo-geo-seo' ), self::truncate( $url, 120 ) ) : '';
+				}
+				if ( false === $passed ) {
+					// The reason is the platform's own untranslated string, as in Audit\Report::evidence_text().
+					/* translators: %s: reason */
+					return sprintf( __( 'No AI instructions page (%s)', 'ayzeo-geo-seo' ), is_string( $reason ) && '' !== $reason ? self::truncate( $reason, 120 ) : __( 'not found', 'ayzeo-geo-seo' ) );
+				}
+				return '';
 			case 'has_content_in_source':
 				return self::content_source_evidence( isset( $details['contentSource'] ) && is_array( $details['contentSource'] ) ? $details['contentSource'] : array() );
 		}

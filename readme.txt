@@ -4,7 +4,7 @@ Tags: geo, llms-txt, ai-crawlers, indexnow, ai-visibility
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.1
+Stable tag: 1.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -121,12 +121,12 @@ Used only after you switch IndexNow on. The plugin sends the URLs you publish, u
 
 == Changelog ==
 
-= 1.3.1 =
-* Fixed: "Get the Ayzeo draft" no longer shows an error when the llms.txt of your site is already valid. It now says that Ayzeo suggests no changes, and nothing is replaced.
+= 1.3.2 =
+* Changed: with a connected Ayzeo project, the deep scan results list "AI instructions page" under AI readiness, with the address the page was found at or the reason it is missing.
 
 Older versions: see changelog.txt in the plugin folder.
 
 == Upgrade Notice ==
 
-= 1.3.1 =
-Fixes the message of "Get the Ayzeo draft" for a valid llms.txt. Version 1.3 generates llms.txt and llms-full.txt from your site and adds the AI instructions page.
+= 1.3.2 =
+The deep scan results name the AI instructions page check. Version 1.3 generates llms.txt and llms-full.txt from your site and adds the AI instructions page.
